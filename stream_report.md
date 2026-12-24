@@ -26,7 +26,7 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
 - ❌ **Quran TV (Pakistan) (576p)** — connection error: timed out  
   `http://103.250.28.74:8000/play/a03e/index.m3u8`
 
-## English - Entertainment (1850/2161 working)
+## English - Entertainment (1853/2161 working)
 - ❌ **Blue Sky** — got HTML/error page instead of stream  
   `https://www.youtube.com/channel/UCBuEruzW_f-Qpj_sABmuYSg/live`
 - ❌ **WION Ⓨ** — got HTML/error page instead of stream  
@@ -43,6 +43,8 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `http://92.114.85.87:8014/play/a004/index.m3u8`
 - ❌ **Fox (Poland) (576i) Ⓢ** — connection error: timed out  
   `http://92.114.85.87:8015/play/a00a/index.m3u8`
+- ❌ **CGTN Español (1080p)** — timeout/os error: The read operation timed out  
+  `https://espanol-livews.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8`
 - ❌ **Bloomberg TV US (1080p)** — connection error: [Errno -2] Name or service not known  
   `https://bloomberg-bloomberg-3-br.samsung.wurl.tv/manifest/playlist.m3u8`
 - ❌ **CBS East (720p)** — connection error: [Errno -2] Name or service not known  
@@ -53,8 +55,6 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://fl1.moveonjoy.com/FOX_SOUL/index.m3u8`
 - ❌ **FOX Business (1080p)** — HTTP 404  
   `http://41.205.93.154/FOXBUSINESS/index.m3u8`
-- ❌ **CGTN Español (1080p)** — timeout/os error: The read operation timed out  
-  `https://espanol-livews.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8`
 - ❌ **CNBC Indonesia** — connection error: _ssl.c:994: The handshake operation timed out  
   `https://live.cnbcindonesia.com/livecnbc/smil:cnbctv.smil/playlist.m3u8`
 - ❌ **CBS 22 South Bend IN (WSBT) (1080p)** — HTTP 500  
@@ -63,16 +63,16 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://aegis-cloudfront-1.tubi.video/8d1f164d-34ef-4f70-b948-ae33826a0aaa/playlist.m3u8`
 - ❌ **CNBC Europe HD (1080p)** — timeout/os error: The read operation timed out  
   `https://viamotionhsi.netplus.ch/live/eds/cnbc/browser-HLS8/cnbc.m3u8`
-- ❌ **Access Sacramento Channel 17** — HTTP 403  
-  `https://reflect-access-sacramento.cablecast.tv/live-7/live/live.m3u8`
-- ❌ **Access 19 (1080p)** — HTTP 403  
-  `https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8`
-- ❌ **Access 4 PAC (480p)** — HTTP 403  
-  `https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-16/live/stream-4/live.m3u8`
-- ❌ **Access Tuolumne (720p)** — HTTP 403  
-  `https://reflect-tuolumne.cablecast.tv/live-3/live/stream-1/live.m3u8`
 - ❌ **ABC (1080p)** — HTTP 403  
   `https://cache0.wonvt.st/live/01qdodh1lghijw0ls22qa/master.m3u8`
+- ❌ **Access 4 PAC (480p)** — HTTP 403  
+  `https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-16/live/stream-4/live.m3u8`
+- ❌ **Access 19 (1080p)** — HTTP 403  
+  `https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8`
+- ❌ **Access Sacramento Channel 17** — HTTP 403  
+  `https://reflect-access-sacramento.cablecast.tv/live-7/live/live.m3u8`
+- ❌ **Access Tuolumne (720p)** — HTTP 403  
+  `https://reflect-tuolumne.cablecast.tv/live-3/live/stream-1/live.m3u8`
 - ❌ **Afrique Media (720p)** — HTTP 403  
   `https://cloud.odysee.live/content/fe06b3cdc9412e359368b2455b6ea5e93856e382/master.m3u8`
 - ❌ **Afrique54 TV (720p)** — HTTP 404  
@@ -81,40 +81,40 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://59nyqg8elwap-hls-live.5centscdn.com/APTV/85c20905211659d143febd7c32592ee0.sdp/playlist.m3u8`
 - ❌ **Asia TV (720p)** — connection error: [Errno -2] Name or service not known  
   `https://stream.asiatvnet.com/1/live/master.m3u8`
-- ❌ **Apna Channel (576p)** — HTTP 400  
-  `http://115.42.65.142:9981/stream/channelid/1273966657`
-- ❌ **ArubaTV +** — HTTP 404  
-  `https://rtmpcontrol.com:1936/atvplus/ngrp:atvplus_all/playlist.m3u8`
 - ❌ **Asian Food Network Vietnam (1080p)** — HTTP 502  
   `https://freem3u.xyz/api/live/play.m3u8?vid=215`
+- ❌ **Apna Channel (576p)** — HTTP 400  
+  `http://115.42.65.142:9981/stream/channelid/1273966657`
 - ❌ **AuroraTV (720p)** — HTTP 403  
   `https://reflect-aurora.cablecast.tv/live-8/live/live.m3u8`
+- ❌ **ArubaTV +** — HTTP 404  
+  `https://rtmpcontrol.com:1936/atvplus/ngrp:atvplus_all/playlist.m3u8`
 - ❌ **AXN CEE Romania** — got HTML/error page instead of stream  
   `https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8`
 - ❌ **AXN Black (United States) Romania (576i)** — HTTP 403  
   `http://92.83.151.161:8808/play/a053/index.m3u8`
 - ❌ **AXN CEE Romania HD (1080i)** — HTTP 403  
   `http://92.83.151.161:8808/play/a049/index.m3u8`
-- ❌ **BATV Government TV (480p)** — HTTP 403  
-  `https://reflect-batv.cablecast.tv/live-3/live/live.m3u8`
 - ❌ **BATV (480p)** — HTTP 403  
   `https://reflect-batv.cablecast.tv/live-5/live/live.m3u8`
+- ❌ **BATV Government TV (480p)** — HTTP 403  
+  `https://reflect-batv.cablecast.tv/live-3/live/live.m3u8`
 - ❌ **AXS TV (576p)** — HTTP 404  
   `https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8`
-- ❌ **AXN CEE Bulgary** — connection error: timed out  
-  `http://85.11.144.9:4222/AXN`
 - ❌ **AXN Black (United States)** — connection error: timed out  
   `http://85.14.32.26:8800/udp/239.100.10.17:5000`
 - ❌ **AXN White (United States) Bulgaria** — connection error: timed out  
   `http://85.14.32.26:8800/udp/239.100.10.18:5000`
+- ❌ **AXN CEE Bulgary** — connection error: timed out  
+  `http://85.11.144.9:4222/AXN`
 - ❌ **Afaq TV** — connection error: timed out  
   `https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8`
 - ❌ **ACW UG TV (480p)** — connection error: timed out  
   `https://live.acwugtv.com/hls/stream.m3u8`
-- ❌ **BIG Community Channel (1080p)** — HTTP 403  
-  `https://reflect-brookline-interactive-group.cablecast.tv/live-4/live/stream-1/live.m3u8`
 - ❌ **BIG Civic Channel (1080p)** — HTTP 403  
   `https://reflect-brookline-interactive-group.cablecast.tv/live-5/live/stream-2/live.m3u8`
+- ❌ **BIG Community Channel (1080p)** — HTTP 403  
+  `https://reflect-brookline-interactive-group.cablecast.tv/live-4/live/stream-1/live.m3u8`
 - ❌ **BNN Bloomberg** — HTTP 400  
   `https://pe-ak-lp01a-9c9media.akamaized.net/live/News1BNNDigi/p/dash/00000001/1bba52dc66e4c68e/manifest.mpd`
 - ❌ **BPTV (360p)** — HTTP 403  
@@ -125,18 +125,18 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8`
 - ❌ **BX Inform (1080p)** — HTTP 403  
   `https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8`
-- ❌ **BX Arts (720p)** — HTTP 403  
-  `https://reflect-stream-bronxnet.cablecast.tv/live-19/live/stream-2/live.m3u8`
 - ❌ **BX Culture (720p)** — HTTP 403  
   `https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8`
 - ❌ **BX Inspire (720p)** — HTTP 403  
   `https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8`
+- ❌ **BX Arts (720p)** — HTTP 403  
+  `https://reflect-stream-bronxnet.cablecast.tv/live-19/live/stream-2/live.m3u8`
 - ❌ **BX Omni (720p)** — HTTP 403  
   `https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8`
-- ❌ **ATL 26** — connection error: timed out  
-  `https://securestream11.champds.com/LIVE/AtlantaGALIVE/AtlantaGALIVE.m3u8`
 - ❌ **Cartoon Network Asia Thailand** — connection error: [Errno 111] Connection refused  
   `http://103.148.210.190:8000/play/a14r`
+- ❌ **ATL 26** — connection error: timed out  
+  `https://securestream11.champds.com/LIVE/AtlantaGALIVE/AtlantaGALIVE.m3u8`
 - ❌ **aurLife HD (614p)** — connection error: timed out  
   `http://124.109.47.101/hls/stream1.m3u8`
 - ❌ **Aviation TV (480p)** — connection error: timed out  
@@ -161,18 +161,18 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://whittier.cablecast.tv/live/stream-1/live.m3u8`
 - ❌ **Cloudflare TV (720p)** — HTTP 403  
   `https://cloudflare.tv/hls/live.m3u8`
-- ❌ **cLoveworld TV (480p)** — HTTP 400  
-  `https://live-hls-5rxy.livepush.io/live_cdn/em_LJ5aZjqp0LdiQ/index.m3u8`
-- ❌ **CMAC 3 (720p)** — HTTP 403  
-  `https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-3/live.m3u8`
 - ❌ **CMAC 2 (720p)** — HTTP 403  
   `https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8`
 - ❌ **CMAC 1 (720p)** — HTTP 403  
   `https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-1/live.m3u8`
-- ❌ **CNA International (1080p)** — HTTP 502  
-  `https://freem3u.xyz/api/live/play.m3u8?vid=112`
+- ❌ **CMAC 3 (720p)** — HTTP 403  
+  `https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-3/live.m3u8`
+- ❌ **cLoveworld TV (480p)** — HTTP 400  
+  `https://live-hls-5rxy.livepush.io/live_cdn/em_LJ5aZjqp0LdiQ/index.m3u8`
 - ❌ **Collier TV (720p)** — HTTP 403  
   `https://reflect-collier-countyboc.cablecast.tv/live-4/live/stream-1/live.m3u8`
+- ❌ **CNA International (1080p)** — HTTP 502  
+  `https://freem3u.xyz/api/live/play.m3u8?vid=112`
 - ❌ **CNBC Asia HD (1080p)** — HTTP 502  
   `https://freem3u.xyz/api/live/play.m3u8?vid=9855`
 - ❌ **Concord TV (720p)** — HTTP 403  
@@ -183,28 +183,28 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://irctv.cablecast.tv/live/stream-1/live.m3u8`
 - ❌ **CPAC English (720p)** — HTTP 503  
   `https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8`
+- ❌ **CreaTV Channel 27 (720p)** — HTTP 403  
+  `https://reflect-creatv.cablecast.tv/live-19/live/stream-4/live.m3u8`
 - ❌ **CreaTV Channel 15 (720p)** — HTTP 403  
   `https://reflect-creatv.cablecast.tv/live-13/live/stream-1/live.m3u8`
 - ❌ **CreaTV Channel 28 (720p)** — HTTP 403  
   `https://reflect-creatv.cablecast.tv/live-14/live/stream-2/live.m3u8`
-- ❌ **CreaTV Channel 27 (720p)** — HTTP 403  
-  `https://reflect-creatv.cablecast.tv/live-19/live/stream-4/live.m3u8`
 - ❌ **CreaTV Channel 30 (720p)** — HTTP 403  
   `https://reflect-creatv.cablecast.tv/live-16/live/stream-3/live.m3u8`
 - ❌ **CTB Perth (720p)** — connection error: [Errno 111] Connection refused  
   `https://live.ctbperth.net.au/hls/0/stream.m3u8`
-- ❌ **Detroit Channel 22 (720p)** — HTTP 403  
-  `https://reflect-detroit-vod.cablecast.tv/live-3/live/stream-3/live.m3u8`
-- ❌ **Detroit Channel 21 (720p)** — HTTP 403  
-  `https://reflect-detroit-vod.cablecast.tv/live-9/live/stream-4/live.m3u8`
-- ❌ **Detroit Channel 68 (720p)** — HTTP 403  
-  `https://reflect-detroit-vod.cablecast.tv/live-10/live/stream-5/live.m3u8`
 - ❌ **Detroit Channel 10 (720p)** — HTTP 403  
   `https://reflect-detroit-vod.cablecast.tv/live-2/live/stream-6/live.m3u8`
-- ❌ **DanceTV Minimal Tech (1080p)** — HTTP 404  
-  `https://mbit1.worldcast.tv/dancetelevisionsix/multibit.m3u8`
+- ❌ **Detroit Channel 21 (720p)** — HTTP 403  
+  `https://reflect-detroit-vod.cablecast.tv/live-9/live/stream-4/live.m3u8`
+- ❌ **Detroit Channel 22 (720p)** — HTTP 403  
+  `https://reflect-detroit-vod.cablecast.tv/live-3/live/stream-3/live.m3u8`
+- ❌ **Detroit Channel 68 (720p)** — HTTP 403  
+  `https://reflect-detroit-vod.cablecast.tv/live-10/live/stream-5/live.m3u8`
 - ❌ **DanceTV EDM Mainstage (1080p)** — HTTP 404  
   `https://mbit1.worldcast.tv/dancetelevisionseven/multibit.m3u8`
+- ❌ **DanceTV Minimal Tech (1080p)** — HTTP 404  
+  `https://mbit1.worldcast.tv/dancetelevisionsix/multibit.m3u8`
 - ❌ **Distrito Comedia (1080p)** — HTTP 400  
   `http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8`
 - ❌ **Diva (1080i)** — HTTP 403  
@@ -217,90 +217,88 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://reflect-fcpublicmedia.cablecast.tv/live-5/live/stream-1/live.m3u8`
 - ❌ **FCTV (1080p)** — HTTP 403  
   `https://reflect-vod-fcgov.cablecast.tv/live-9/live/stream-1/live.m3u8`
-- ❌ **Fight Network (1080p)** — HTTP 403  
-  `https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8`
 - ❌ **City 41 (576p)** — connection error: timed out  
   `http://163.61.227.29:8000/play/a02r/index.m3u8`
-- ❌ **FORT TV (480p)** — HTTP 404  
-  `https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8`
+- ❌ **Fight Network (1080p)** — HTTP 403  
+  `https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8`
 - ❌ **Food Network (Romania) HD (1080i)** — HTTP 403  
   `http://92.83.151.161:8808/play/a050/index.m3u8`
-- ❌ **For You TV** — HTTP 404  
-  `https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8`
 - ❌ **Fox Business Network (576p)** — HTTP 404  
   `https://tvsen6.aynaott.com/foxbusiness/index.m3u8`
-- ❌ **G10TV (1080p)** — HTTP 403  
-  `https://reflect-jacksonville.cablecast.tv/live-8/live/live.m3u8`
+- ❌ **For You TV** — HTTP 404  
+  `https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8`
 - ❌ **Crime and Evidence (720p)** — connection error: timed out  
   `https://afxporigin.telemedia.co.za/afxp/abr_crimeandevidence/playlist.m3u8`
+- ❌ **G10TV (1080p)** — HTTP 403  
+  `https://reflect-jacksonville.cablecast.tv/live-8/live/live.m3u8`
+- ❌ **Da Vinci Asia Vietnam (1080p)** — timeout/os error: The read operation timed out  
+  `https://vmttv.dpdns.org/tv360?id=davinci-hd`
 - ❌ **GCO.tv (1080p)** — HTTP 403  
   `https://reflect-golden-co.cablecast.tv/live-3/live/live.m3u8`
-- ❌ **FYI (1080p)** — HTTP 502  
-  `https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NjUiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjIxN18xODFfOTVfMTMyXzEzMzkiLCJ0cyI6MTc5NjkzMzM0NTkwMH0`
-- ❌ **Gex TV (1080p)** — connection error: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)  
-  `https://live20.bozztv.com/akamaissh101/ssh101/gextvaccess/playlist.m3u8`
 - ❌ **Disney Channel (Japan)** — connection error: timed out  
   `http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun`
-- ❌ **GNF TV (576p)** — HTTP 404  
-  `https://oqgdrb8my4rm-hls-live.5centscdn.com/GNF02/bcea197d8b00f79cb716c6288a861000.sdp/playlist.m3u8`
+- ❌ **Gex TV (1080p)** — connection error: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)  
+  `https://live20.bozztv.com/akamaissh101/ssh101/gextvaccess/playlist.m3u8`
+- ❌ **FYI (1080p)** — HTTP 403  
+  `https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NjUiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjIxN18xODFfOTVfMTMyXzEzMzkiLCJ0cyI6MTc5NjkzMzM0NTkwMH0`
 - ❌ **Giggle Mug (576p)** — HTTP 404  
   `https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8`
+- ❌ **GNF TV (576p)** — HTTP 404  
+  `https://oqgdrb8my4rm-hls-live.5centscdn.com/GNF02/bcea197d8b00f79cb716c6288a861000.sdp/playlist.m3u8`
 - ❌ **GTV (Ghana) (540p)** — HTTP 403  
   `https://g2qd3exjy7an-hls-live.5centscdn.com/gtvghana/ghanaweb.stream/playlist.m3u8`
-- ❌ **Gugudde TV (480p)** — HTTP 404  
-  `https://jk3lzqq4lw79-hls-live.5centscdn.com/gugudde/c9a1fdac6e082dd89e7173244f34d7b3.sdp/chunks.m3u8`
 - ❌ **Great Commission TV** — HTTP 404  
   `https://stream-server9-jupiter.muxlive.com/hls/gctvghana/index.m3u8`
-- ❌ **DreamWorks Channel Asia (1080p)** — timeout/os error: The read operation timed out  
-  `https://cdn12.178.indevs.in/163189/dreamworks`
-- ❌ **Da Vinci Asia Vietnam (1080p)** — connection error: [Errno 101] Network is unreachable  
-  `https://vmttv.dpdns.org/tv360?id=davinci-hd`
 - ❌ **English Class (1080p)** — connection error: timed out  
   `http://31.148.48.15/English_club_TV_HD/index.m3u8`
+- ❌ **Gugudde TV (480p)** — HTTP 404  
+  `https://jk3lzqq4lw79-hls-live.5centscdn.com/gugudde/c9a1fdac6e082dd89e7173244f34d7b3.sdp/chunks.m3u8`
+- ❌ **DreamWorks Channel Asia (1080p)** — timeout/os error: The read operation timed out  
+  `https://cdn12.178.indevs.in/163189/dreamworks`
 - ❌ **HBO Asia SD (576p)** — connection error: [Errno 111] Connection refused  
   `http://103.148.210.190:8000/play/a0s8/index.m3u8`
 - ❌ **HBTV (720p)** — HTTP 403  
   `https://reflect-huntingtonbeach.cablecast.tv/live-4/live/stream-1/live.m3u8`
+- ❌ **Europa Europa (1080p)** — connection error: timed out  
+  `http://38.252.238.18:8000/play/a01d/index.m3u8`
 - ❌ **HCTV Educational Access Channel** — HTTP 403  
   `https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8`
 - ❌ **HCTV Government Channel** — HTTP 403  
   `https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-2/live.m3u8`
 - ❌ **HCTV Public Access Channel** — HTTP 403  
   `https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8`
-- ❌ **Europa Europa (1080p)** — connection error: timed out  
-  `http://38.252.238.18:8000/play/a01d/index.m3u8`
 - ❌ **HBO Signature Latin America** — HTTP 403  
   `https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8`
 - ❌ **HGTV Asia (1080p)** — HTTP 502  
   `https://freem3u.xyz/api/live/play.m3u8?vid=99`
 - ❌ **FGTV (United States)** — connection error: timed out  
   `https://securestream11.champds.com/LIVE/FultonCoGALIVE/FultonCoGALIVE.m3u8`
-- ❌ **Hope4Life TV (720p)** — HTTP 404  
-  `http://144.217.14.88/hls/hope4life.m3u8`
 - ❌ **Hope Channel Australia (1080p)** — empty response body  
   `https://videodelivery.net/9fb3596948ddf463fde0ec4b85625b24/manifest/video.m3u8`
 - ❌ **Hope Channel Ghana (480p)** — empty response body  
   `https://videodelivery.net/dfbdca87f2a6291aa4fdc8fe3290769b/manifest/video.m3u8`
-- ❌ **IBN TV Africa (720p)** — HTTP 404  
-  `http://68.183.41.209:8080/live/5d9a537c64b9c/index.m3u8`
+- ❌ **Hope4Life TV (720p)** — HTTP 404  
+  `http://144.217.14.88/hls/hope4life.m3u8`
+- ❌ **HSTV (720p)** — HTTP 404  
+  `https://live.castmaxcloud.com/live/hstv.m3u8`
 - ❌ **Hype Visual Radio (1080p)** — HTTP 404  
   `https://streammix.alsolnet.com/hyperadio/live/playlist.m3u8`
 - ❌ **Iris HD (1080p)** — HTTP 403  
   `https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8`
 - ❌ **Iran Press** — connection error: [Errno -2] Name or service not known  
   `https://live.presstv.ir/hls/presstv_5_482/index.m3u8`
-- ❌ **Kaloopy TV (1080p)** — HTTP 400  
-  `https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPY/index.m3u8`
-- ❌ **KBRI-8 (720p)** — HTTP 403  
-  `https://brightonco.cablecast.tv/live-4/live/live.m3u8`
-- ❌ **KCAT (1080p)** — HTTP 403  
-  `https://reflect-kcat-live.cablecast.tv/live-2/live/live.m3u8`
-- ❌ **KBEV (1080p)** — HTTP 403  
-  `https://s3-us-west-2.amazonaws.com/beverly-hills-high-school.castus-vod/live/ch1/video.m3u8`
-- ❌ **CTV 2 Atlantic (720p)** — connection error: timed out  
-  `http://stream.cammonitorplus.net/1731/index.m3u8`
 - ❌ **CTV (Canada) CFTO-DT (720p)** — connection error: timed out  
   `http://stream.cammonitorplus.net/1712/index.m3u8`
+- ❌ **CTV 2 Atlantic (720p)** — connection error: timed out  
+  `http://stream.cammonitorplus.net/1731/index.m3u8`
+- ❌ **KBRI-8 (720p)** — HTTP 403  
+  `https://brightonco.cablecast.tv/live-4/live/live.m3u8`
+- ❌ **KBEV (1080p)** — HTTP 403  
+  `https://s3-us-west-2.amazonaws.com/beverly-hills-high-school.castus-vod/live/ch1/video.m3u8`
+- ❌ **Kaloopy TV (1080p)** — HTTP 400  
+  `https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPY/index.m3u8`
+- ❌ **KCAT (1080p)** — HTTP 403  
+  `https://reflect-kcat-live.cablecast.tv/live-2/live/live.m3u8`
 - ❌ **KIIO-LD 10.4 (480p)** — HTTP 503  
   `https://streamer1.connectto.com/AABC_WEB_1201/index.m3u8`
 - ❌ **KIX (1080p)** — HTTP 502  
@@ -321,66 +319,62 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://live.esteem.africa/kstv/hls/0/stream.m3u8`
 - ❌ **KTV 2 (1080p)** — HTTP 403  
   `https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8`
-- ❌ **KRC TV** — HTTP 404  
-  `https://channels.ad-ug.com/live/ch03/index.m3u8`
 - ❌ **LakeFront TV (720p)** — HTTP 403  
   `https://reflect-lakefront-leesburgflorida.cablecast.tv/live-6/live/live.m3u8`
 - ❌ **Lakewood Channel 8 (720p)** — HTTP 404  
   `https://live8fd.lakewood.org/live-2/live/live.m3u8`
-- ❌ **Legislative Assembly of Ontario** — connection error: [Errno -2] Name or service not known  
-  `https://temp3.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8`
 - ❌ **Legislative Assembly TV Nunavut** — connection error: [Errno -2] Name or service not known  
   `http://temp2.isilive.ca/live/nunavut/live-eng/index.m3u8`
+- ❌ **Legislative Assembly of Ontario** — connection error: [Errno -2] Name or service not known  
+  `https://temp3.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8`
 - ❌ **Lex TV (720p)** — HTTP 404  
   `https://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/lfucg/G0264_005/playlist.m3u8`
+- ❌ **Littleton 8 TV (1080p)** — HTTP 404  
+  `https://ch8.littletongov.org/live-2/live/live.m3u8`
 - ❌ **Living Faith TV (540p)** — HTTP 404  
   `https://cdn-unified-hls.streamspot.com/ingest1/0b5c0f18e9/playlist.m3u8?origin=1`
 - ❌ **Little Guyana TV (1080p)** — HTTP 404  
   `https://video1.getstreamhosting.com:1936/8122/8122/playlist.m3u8`
 - ❌ **LLBN His Light (720p)** — HTTP 404  
   `https://brightstar-hislight-pull-secure.akamaized.net/brightstarhislight/stream.m3u8`
-- ❌ **Littleton 8 TV (1080p)** — HTTP 404  
-  `https://ch8.littletongov.org/live-2/live/live.m3u8`
-- ❌ **Lixdof TV (720p)** — HTTP 404  
-  `https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8`
 - ❌ **Lost Cartoon Treasures (480p)** — HTTP 404  
   `https://playout.vidiyo.com/api/v1/streams/5102dc262c0f002feeae12cb460b930e92c05996e6aab9a08d48a72b103759df/playlist/480p.m3u8`
-- ❌ **Lindell TV (720p)** — HTTP 404  
-  `https://rumble.com/live-hls/6v67mu/playlist.m3u8`
 - ❌ **HBO Asia Taiwan (1080p)** — connection error: timed out  
   `http://125.227.210.55:1003/VideoInput/play.ts`
+- ❌ **Lindell TV (720p)** — HTTP 404  
+  `https://rumble.com/live-hls/6v67mu/playlist.m3u8`
 - ❌ **M Entertainment Channel (720p)** — HTTP 404  
   `https://mmtvs.exliatycl.online/mchannel/stream.m3u8`
 - ❌ **Lucas & Friends** — HTTP 404  
   `https://app.viloud.tv/hls/channel/01e3b17a3605b7c0389411ae3d5dfd6e.m3u8`
+- ❌ **Maldives TV (720p)** — HTTP 403  
+  `https://lana.psm.mv/live/mtv.m3u8`
 - ❌ **MBC Loud** — HTTP 403  
   `https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8`
 - ❌ **Master's TV (720p)** — timeout/os error: Remote end closed connection without response  
   `https://mn-nl.mncdn.com/commectv_live/masterstv/index.m3u8`
-- ❌ **Maldives TV (720p)** — HTTP 403  
-  `https://lana.psm.mv/live/mtv.m3u8`
+- ❌ **Mega Extreno HD (720p)** — timeout/os error: Remote end closed connection without response  
+  `https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_extremo.flv`
 - ❌ **MOGPA TV** — HTTP 404  
   `https://bk7l2r2nyx53-hls-live.5centscdn.com/ablazetv/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8`
 - ❌ **MOGPA TV Plus** — HTTP 404  
   `https://bk7l2r2nyx53-hls-live.5centscdn.com/mogpatvplus/2567a5ec9705eb7ac2c984033e06189d.sdp/playlist.m3u8`
-- ❌ **MOF TV** — HTTP 404  
-  `https://goliveafrica.media:9998/live/6425a6efa15c8/index.m3u8`
-- ❌ **MISA TV English (576i)** — HTTP 404  
-  `https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8`
 - ❌ **Monroe Community Media Education Channel (1080p)** — HTTP 403  
   `https://reflect-monroe-public-access.cablecast.tv/live-4/live/stream-2/live.m3u8`
 - ❌ **Monroe Community Media Public Access Channel (1080p)** — HTTP 403  
   `https://reflect-monroe-public-access.cablecast.tv/live-3/live/stream-1/live.m3u8`
+- ❌ **MISA TV English (576i)** — HTTP 404  
+  `https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8`
 - ❌ **Montgomery Channel (1080p)** — HTTP 403  
   `https://reflect-montgomerycommunitymedia.cablecast.tv/live-11/live/stream-4/live.m3u8`
+- ❌ **MOF TV** — HTTP 404  
+  `https://goliveafrica.media:9998/live/6425a6efa15c8/index.m3u8`
 - ❌ **Motorvision** — HTTP 404  
   `https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8`
 - ❌ **Fox West (720p)** — connection error: timed out  
   `http://stream.cammonitorplus.net/1799/index.m3u8`
 - ❌ **MSTV (1080p)** — HTTP 403  
   `https://reflect-mcsb-vod.cablecast.tv/live-16/live/live.m3u8`
-- ❌ **Mega Extreno HD (720p)** — timeout/os error: The read operation timed out  
-  `https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_extremo.flv`
 - ❌ **Munnaaru** — empty response body  
   `https://customer-ujex1meek7koqd9x.cloudflarestream.com/6a46f90ca384c7419efdbef3ff1892a9/manifest/video.m3u8`
 - ❌ **MS NOW (432p)** — HTTP 404  
@@ -391,10 +385,10 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `http://31.148.48.15/KBS_World/index.m3u8`
 - ❌ **Kids Zone (720p)** — connection error: timed out  
   `http://103.250.28.74:8000/play/a04m/index.m3u8`
-- ❌ **KOCT Channel 19 (720p)** — connection error: timed out  
-  `https://securestream10.champds.com/LIVE/KOCTCALIVE2/KOCTCALIVE2.m3u8`
 - ❌ **KOCT Channel 18 (720p)** — connection error: timed out  
   `https://securestream10.champds.com/LIVE/KOCTCALIVE/KOCTCALIVE.m3u8`
+- ❌ **KOCT Channel 19 (720p)** — connection error: timed out  
+  `https://securestream10.champds.com/LIVE/KOCTCALIVE2/KOCTCALIVE2.m3u8`
 - ❌ **NCM Educational & Kids Channel** — HTTP 403  
   `https://reflect-npa.cablecast.tv/live-9/live/live.m3u8`
 - ❌ **NCM Government & Politics Channel** — HTTP 403  
@@ -403,10 +397,6 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://reflect-npa.cablecast.tv/live-6/live/live.m3u8`
 - ❌ **NESN (1080p)** — HTTP 404  
   `http://23.237.104.106:8080/USA_NESN/index.m3u8`
-- ❌ **Nevis Television (720p)** — HTTP 404  
-  `https://media.slactech.com:1936/NTvDirect/ngrp:NTvDirect_all/playlist.m3u8`
-- ❌ **Latest TV (480p)** — connection error: timed out  
-  `https://5a0e89631aa14.streamlock.net/live/LatestTelevision/playlist.m3u8`
 - ❌ **Legislative Assembly of British Columbia** — timeout/os error: The read operation timed out  
   `https://cdn3.wowza.com/5/YldIU1hsTlljRWZF/hbs-prim-house-httpo/HouseP.smil/playlist.m3u8`
 - ❌ **Legislative Assembly of British Columbia Committee A** — timeout/os error: The read operation timed out  
@@ -415,32 +405,32 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_027/Stream/playlist.m3u8`
 - ❌ **LTN Family SD (576p)** — connection error: timed out  
   `http://103.250.28.74:8000/play/a02j/index.m3u8`
-- ❌ **NHK World-Japan HD (1080p)** — HTTP 502  
-  `https://freem3u.xyz/api/live/play.m3u8?vid=106`
 - ❌ **Luxe TV (1080p)** — connection error: timed out  
   `http://103.154.3.101:5001/live/1736.m3u8`
-- ❌ **Nick Jr. (Germany)** — HTTP 403  
-  `http://94.130.48.67:8042/stream/111/index.m3u8`
-- ❌ **Nick Jr. (Italy) (720p)** — HTTP 404  
-  `http://102.129.186.182:81/nick/index.m3u8`
+- ❌ **NHK World-Japan HD (1080p)** — HTTP 502  
+  `https://freem3u.xyz/api/live/play.m3u8?vid=106`
 - ❌ **Mehran TV (576p)** — connection error: timed out  
   `http://103.250.28.74:8000/play/a00m/index.m3u8`
+- ❌ **Nick Jr. (Germany)** — HTTP 403  
+  `http://94.130.48.67:8042/stream/111/index.m3u8`
 - ❌ **MMA TV (576p)** — connection error: timed out  
   `http://31.148.48.15/M1_Global/index.m3u8`
-- ❌ **Nickelodeon (Netherlands) HD (1080i)** — HTTP 403  
-  `https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071`
+- ❌ **Myanmar International TV** — connection error: _ssl.c:994: The handshake operation timed out  
+  `https://mrtvott.com/cache/MITV/master.m3u8`
+- ❌ **MuzzOne** — connection error: timed out  
+  `https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8`
 - ❌ **NW Info 2 (576p)** — HTTP 403  
   `https://hls.newworldtv.com/nw-info-2/video/live.m3u8`
 - ❌ **NYXT (1080p)** — HTTP 403  
   `https://reflect-stream-bronxnet.cablecast.tv/live-10/live/live.m3u8`
 - ❌ **Oireachtas TV Committee Room 1 (720p)** — HTTP 403  
   `https://d33zah5htxvoxb.cloudfront.net/el/live/cr1/hls.m3u8`
-- ❌ **Ogun State TV (576p)** — HTTP 410  
-  `https://hls-live-media-gc.cdn01.net/mpegts/232076_1278310/gNLf8P8wQsQG5Xo6J_cBuA/1796195571/media_mpegts_0.m3u8`
 - ❌ **Oireachtas TV Committee Room 2 (720p)** — HTTP 403  
   `https://d33zah5htxvoxb.cloudfront.net/el/live/cr2/hls.m3u8`
 - ❌ **Oireachtas TV Committee Room 3 (720p)** — HTTP 403  
   `https://d33zah5htxvoxb.cloudfront.net/el/live/cr3/hls.m3u8`
+- ❌ **Ogun State TV (576p)** — HTTP 410  
+  `https://hls-live-media-gc.cdn01.net/mpegts/232076_1278310/gNLf8P8wQsQG5Xo6J_cBuA/1796195571/media_mpegts_0.m3u8`
 - ❌ **Oireachtas TV Committee Room 4 (720p)** — HTTP 403  
   `https://d33zah5htxvoxb.cloudfront.net/el/live/cr4/hls.m3u8`
 - ❌ **Oireachtas TV Dail Eireann (720p)** — HTTP 403  
@@ -449,48 +439,52 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://d33zah5htxvoxb.cloudfront.net/el/live/seanad/hls.m3u8`
 - ❌ **OSBC TV (480p)** — HTTP 403  
   `https://cloud.odysee.live/content/0edfb4b7fb52d2d5ae30e052ce6b61d376fcd662/master.m3u8`
-- ❌ **MuzzOne** — connection error: timed out  
-  `https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8`
 - ❌ **Overcomers TV (720p)** — HTTP 404  
   `https://glorystartv.live/Overcomers/index.m3u8`
-- ❌ **Overtime (1080p)** — HTTP 502  
-  `https://d1a8aq6t30gkqj.cloudfront.net/v1/amc_overtime_1/samsungheadend_us/latest/main/hls/playlist_hd.m3u8`
-- ❌ **One 31 (720p)** — HTTP 403  
-  `https://lb1-live-mv.v2h-cdn.com/hls/ffba/yogvfi/yogvfi.m3u8`
 - ❌ **Outdoor Channel Vietnam (1080p)** — HTTP 502  
   `https://freem3u.xyz/api/live/play.m3u8?vid=216`
+- ❌ **One 31 (720p)** — HTTP 403  
+  `https://lb1-live-mv.v2h-cdn.com/hls/ffba/yogvfi/yogvfi.m3u8`
+- ❌ **Overtime (1080p)** — HTTP 502  
+  `https://d1a8aq6t30gkqj.cloudfront.net/v1/amc_overtime_1/samsungheadend_us/latest/main/hls/playlist_hd.m3u8`
 - ❌ **PBC TV Channel 20 (720p)** — HTTP 404  
   `https://pbcvideostreams1.pbc.gov/memfs/1af49f9a-6b90-4ec2-a640-7f65ceebed4a.m3u8`
+- ❌ **Nickelodeon (Netherlands) HD (1080i)** — timeout/os error: timed out  
+  `https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071`
 - ❌ **Pomona Internet Streaming Channel (720p)** — HTTP 403  
   `https://reflect-pomona.cablecast.tv/live-1/live/live.m3u8`
-- ❌ **Press TV (720p)** — HTTP 403  
-  `https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/master.m3u8`
-- ❌ **PTL TV Network (1080p)** — HTTP 403  
-  `https://storage.sardius.media/archives/-KyMV-J0vDqnClcSXs8p/events/site_1a4721d3BA/playlist.m3u8`
 - ❌ **PSD TV (720p)** — HTTP 403  
   `https://reflect-broadcast-psdschools.cablecast.tv/live-6/live/live.m3u8`
+- ❌ **PTL TV Network (1080p)** — HTTP 403  
+  `https://storage.sardius.media/archives/-KyMV-J0vDqnClcSXs8p/events/site_1a4721d3BA/playlist.m3u8`
+- ❌ **Press TV (720p)** — HTTP 403  
+  `https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/master.m3u8`
+- ❌ **Nickelodeon (Netherlands)** — connection error: timed out  
+  `http://185.77.12.179:9981/stream/channelid/788918401?profile=pass`
+- ❌ **Nickelodeon Asia HD (1080i)** — connection error: timed out  
+  `http://217.131.2.164:9999/stream/test/nickth/master.m3u8`
+- ❌ **Nickelodeon Asia Indonesia (720p)** — connection error: timed out  
+  `http://103.165.207.108:8000/play/a00v/index.m3u8`
 - ❌ **Radio Tele Puissance** — HTTP 403  
   `https://video1.getstreamhosting.com:1936/8560/8560/playlist.m3u8`
 - ❌ **Real America's Voice (1080p)** — connection error: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)  
   `https://stream.weathernationtv.com/RAVStirr_poekxujeisurekugzezyg/O1/playlistSCTE35.m3u8`
 - ❌ **RFD-TV** — HTTP 503  
   `https://rfdtv-jw.cdn.vustreams.com/live/7cba1a3b-318a-4097-8492-374478370b91/live.isml/7cba1a3b-318a-4097-8492-374478370b91.m3u8`
-- ❌ **Nickelodeon (Netherlands)** — connection error: timed out  
-  `http://185.77.12.179:9981/stream/channelid/788918401?profile=pass`
-- ❌ **Rocky Hill Channel 16 (480p)** — HTTP 404  
-  `https://securestream9.champds.com/LIVE/RockyHillCTLIVE/RockyHillCTLIVE.m3u8`
-- ❌ **Nickelodeon Asia Indonesia (720p)** — connection error: timed out  
-  `http://103.165.207.108:8000/play/a00v/index.m3u8`
-- ❌ **Nickelodeon Asia HD (1080i)** — connection error: timed out  
-  `http://217.131.2.164:9999/stream/test/nickth/master.m3u8`
 - ❌ **RTB Go (720p)** — HTTP 403  
   `https://d1211whpimeups.cloudfront.net/smil:rtbgo/playlist.m3u8`
 - ❌ **RTB Sukmaindera (720p)** — HTTP 403  
   `https://d1211whpimeups.cloudfront.net/smil:rtb1/playlist.m3u8`
-- ❌ **Radio Stad den Haag (720p)** — HTTP 523  
-  `https://rsdh.cloud-streams.com/rsdh/rsdh/playlist.m3u8`
+- ❌ **Rocky Hill Channel 16 (480p)** — HTTP 404  
+  `https://securestream9.champds.com/LIVE/RockyHillCTLIVE/RockyHillCTLIVE.m3u8`
+- ❌ **NBC (1080p)** — connection error: timed out  
+  `http://stream.cammonitorplus.net/1785/index.m3u8`
 - ❌ **Salt TV** — HTTP 403  
   `https://stream.salttelevision.com/hls/stream.m3u8`
+- ❌ **NBC West (720p)** — connection error: timed out  
+  `http://stream.cammonitorplus.net/1800/index.m3u8`
+- ❌ **Radio Stad den Haag (720p)** — HTTP 523  
+  `https://rsdh.cloud-streams.com/rsdh/rsdh/playlist.m3u8`
 - ❌ **SCVTV (1080p)** — HTTP 403  
   `https://reflect-scvtv.cablecast.tv/live-2/live/live.m3u8`
 - ❌ **SF Commons 29 (480p)** — HTTP 403  
@@ -501,30 +495,26 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://live.seminolecountyfl.gov/live-2/live/stream-1/live.m3u8`
 - ❌ **Shin-chan (720p)** — connection error: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)  
   `https://live20.bozztv.com/giatvplayout7/giatv-210780/index.m3u8`
-- ❌ **NBC (1080p)** — connection error: timed out  
-  `http://stream.cammonitorplus.net/1785/index.m3u8`
 - ❌ **Soundcity TV** — HTTP 403  
   `https://cs2.push2stream.com/SOUNDCITY/playlist.m3u8`
 - ❌ **Smash TV (720p)** — HTTP 406  
   `https://stream.smashmalta.com:25463/live/webplayer/livestream/47.m3u8`
-- ❌ **NBC West (720p)** — connection error: timed out  
-  `http://stream.cammonitorplus.net/1800/index.m3u8`
+- ❌ **Phenomenal Life TV (1080p)** — connection error: timed out  
+  `https://5be80bd118c27.streamlock.net:433/phenomenaltv/phenomenal/playlist.m3u8`
 - ❌ **St Lucie Public Schools** — HTTP 403  
   `https://reflect-stlucie-ps-fl.cablecast.tv/live-1/live/stream-1/WIFI-1896k-720p.m3u8`
 - ❌ **Stryk TV (1080p)** — connection error: [Errno -2] Name or service not known  
   `https://fffffff110156200.tvustream.com:8298/ryfy.m3u8`
-- ❌ **Phenomenal Life TV (1080p)** — connection error: timed out  
-  `https://5be80bd118c27.streamlock.net:433/phenomenaltv/phenomenal/playlist.m3u8`
 - ❌ **Talkin Live Classics TV (480p)** — HTTP 404  
   `https://2-fss-1.streamhoster.com/pl_122/206338-3120682-1/playlist.m3u8`
 - ❌ **TBCN (480p)** — HTTP 403  
   `https://reflect-tampa-bay-community.cablecast.tv/live-16/live/live.m3u8`
 - ❌ **Tanzania Safari Channel (1080p)** — HTTP 404  
   `https://stream-134630.castr.net/5fe35eae8c53540cab83659a/live_12bb7dc0590211f1951119e8afeb4224/index.m3u8`
-- ❌ **TCT (1080p)** — HTTP 404  
-  `https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8`
 - ❌ **PRO TV International (576p)** — connection error: timed out  
   `http://85.14.32.26:8800/udp/239.100.10.209:5000`
+- ❌ **TCT (1080p)** — HTTP 404  
+  `https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8`
 - ❌ **Tele Pam (1080p)** — connection error: [Errno -2] Name or service not known  
   `https://watch.haitilive.net/app/2020/telepam/index.fmp4.m3u8`
 - ❌ **TELE 5 (576p)** — HTTP 441  
@@ -533,52 +523,54 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://reflect-temecula.cablecast.tv/live-2/live/stream-1/live.m3u8`
 - ❌ **The Burbank Channel (720p)** — HTTP 404  
   `https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/burbank/G0240_009/playlist.m3u8`
-- ❌ **Thornton 8 (1080p)** — HTTP 403  
-  `https://reflect-thornton.cablecast.tv/live-4/live/live.m3u8`
-- ❌ **Toon Time (576p)** — HTTP 404  
-  `https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8`
 - ❌ **RT HD (1080p)** — connection error: timed out  
   `http://31.148.48.15/RT_HD/index.m3u8`
+- ❌ **Thornton 8 (1080p)** — HTTP 403  
+  `https://reflect-thornton.cablecast.tv/live-4/live/live.m3u8`
+- ❌ **RTG TV (720p)** — connection error: timed out  
+  `http://31.148.48.15/RTG_HD/index.m3u8`
+- ❌ **Toon Time (576p)** — HTTP 404  
+  `https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8`
 - ❌ **TODAY All Day (1080p)** — HTTP 502  
   `https://d37kx062o4ii0p.cloudfront.net/master.m3u8`
+- ❌ **Thrill (540p)** — HTTP 403  
+  `https://cdn10jtedge.indihometv.com/atm/DASH/thrill/manifest.mpd`
+- ❌ **TNN16 (720p)** — HTTP 403  
+  `https://lb1-live-mv.v2h-cdn.com/hls/ffdc/mugvhogvho/mugvhogvho.m3u8`
+- ❌ **Trace Gospel Nigeria and East Africa (1080p)** — HTTP 403  
+  `https://channels.trace.plus/Traceprod/GOSPEL_ROA_hd/index.m3u8`
+- ❌ **Trace UK (1080p)** — HTTP 403  
+  `https://channels.trace.plus/Traceprod/UK_FAST_hd/index.m3u8`
+- ❌ **Trace Ngoma (1080p)** — HTTP 403  
+  `https://channels.trace.plus/Traceprod/AFRICA_EN_hd/index.m3u8`
+- ❌ **Trace Mziki (1080p)** — HTTP 403  
+  `https://channels.trace.plus/Traceprod/MZIKI_hd/index.m3u8`
 - ❌ **Trace Jama (1080p)** — HTTP 403  
   `https://channels.trace.plus/Traceprod/JAMA_hd/index.m3u8`
 - ❌ **Trace Africa (1080p)** — HTTP 403  
   `https://channels.trace.plus/Traceprod/AFRICA_FR_hd/index.m3u8`
-- ❌ **Trace Mziki (1080p)** — HTTP 403  
-  `https://channels.trace.plus/Traceprod/MZIKI_hd/index.m3u8`
-- ❌ **Trace Gospel Nigeria and East Africa (1080p)** — HTTP 403  
-  `https://channels.trace.plus/Traceprod/GOSPEL_ROA_hd/index.m3u8`
-- ❌ **TNN16 (720p)** — HTTP 403  
-  `https://lb1-live-mv.v2h-cdn.com/hls/ffdc/mugvhogvho/mugvhogvho.m3u8`
-- ❌ **Thrill (540p)** — HTTP 403  
-  `https://cdn10jtedge.indihometv.com/atm/DASH/thrill/manifest.mpd`
-- ❌ **Trace Naija (1080p)** — HTTP 403  
-  `https://channels.trace.plus/Traceprod/NAIJA_hd/index.m3u8`
-- ❌ **Trace Ngoma (1080p)** — HTTP 403  
-  `https://channels.trace.plus/Traceprod/AFRICA_EN_hd/index.m3u8`
-- ❌ **RTG TV (720p)** — connection error: timed out  
-  `http://31.148.48.15/RTG_HD/index.m3u8`
-- ❌ **Trace UK (1080p)** — HTTP 403  
-  `https://channels.trace.plus/Traceprod/UK_FAST_hd/index.m3u8`
 - ❌ **Trace Urban HD (1080p)** — HTTP 403  
   `https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8`
+- ❌ **Trace Naija (1080p)** — HTTP 403  
+  `https://channels.trace.plus/Traceprod/NAIJA_hd/index.m3u8`
 - ❌ **Trace Urban International HD (1080p)** — HTTP 403  
   `https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8`
 - ❌ **TRT Belgesel (720p)** — HTTP 403  
   `https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8`
-- ❌ **TV Maldives** — empty response body  
-  `https://customer-ujex1meek7koqd9x.cloudflarestream.com/9e93379c0d46ee588b99263d95bd9c42/manifest/video.m3u8`
 - ❌ **Silver Screen (576p)** — connection error: timed out  
   `http://103.250.28.74:8000/play/a044/index.m3u8`
 - ❌ **Sindh TV (Pakistan) (1080p)** — connection error: timed out  
   `http://103.250.28.74:8000/play/a00u/index.m3u8`
-- ❌ **TVSN Beauty (1080p)** — got HTML/error page instead of stream  
-  `https://live-tvsn.simplestreamcdn.com/live12/tvsnbeauty/bitrate1.isml/.m3u8`
-- ❌ **UTV Africa (720p)** — HTTP 403  
-  `https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestreamUTV/8f263182c36c7e5c56a986bf770091e3.sdp/playlist.m3u8`
+- ❌ **TV Maldives** — empty response body  
+  `https://customer-ujex1meek7koqd9x.cloudflarestream.com/9e93379c0d46ee588b99263d95bd9c42/manifest/video.m3u8`
+- ❌ **Star Asia (720p)** — connection error: timed out  
+  `http://103.250.28.74:8000/play/a010/index.m3u8`
 - ❌ **Uvagut TV (1080p)** — HTTP 403  
   `https://hls.uvagut.tv/hls/uvagut/playlist.m3u8`
+- ❌ **UTV Africa (720p)** — HTTP 403  
+  `https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestreamUTV/8f263182c36c7e5c56a986bf770091e3.sdp/playlist.m3u8`
+- ❌ **TVSN Beauty (1080p)** — got HTML/error page instead of stream  
+  `https://live-tvsn.simplestreamcdn.com/live12/tvsnbeauty/bitrate1.isml/.m3u8`
 - ❌ **Universal Comedy (1080p)** — HTTP 403  
   `http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8`
 - ❌ **Universal Crime (1080p)** — HTTP 403  
@@ -587,44 +579,44 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://cdn-backup.lulzy.eu/vclassic_stream/index.m3u8`
 - ❌ **Vantage Dance (720p)** — connection error: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)  
   `https://cdn-backup.lulzy.eu/vdance_stream/index.m3u8`
-- ❌ **Star Asia (720p)** — connection error: timed out  
-  `http://103.250.28.74:8000/play/a010/index.m3u8`
 - ❌ **VSCTV (1080p)** — HTTP 403  
   `https://reflect-vsctv.cablecast.tv/live-3/live/live.m3u8`
-- ❌ **VIP TV (720p)** — HTTP 404  
-  `https://ed5ov1.live.opencaster.com/bkyqeDgfaukC/index.m3u8`
-- ❌ **Viasat Kino (Ukraine)** — HTTP 500  
-  `http://138.201.201.47/playlist.php?id=viasat_kino`
 - ❌ **TVSA Public Channel (720p)** — HTTP 404  
   `https://edge-f.swagit.com/live/sanantoniotx/live-2-a/playlist.m3u8`
-- ❌ **Viasat Kino Comedy** — HTTP 500  
-  `http://138.201.201.47/playlist.php?id=viasat_comedy`
-- ❌ **Viasat Kino Action** — HTTP 500  
-  `http://138.201.201.47/playlist.php?id=viasat_action`
-- ❌ **Viasat Kino (Ukraine) Balkan (1080p)** — HTTP 403  
-  `http://176.61.157.250/TV1000/index.m3u8`
 - ❌ **Vantage Xmas** — HTTP 404  
   `https://hls.lulzy.eu/vxmas_1080/index.m3u8`
+- ❌ **Viasat Kino (Ukraine)** — HTTP 500  
+  `http://138.201.201.47/playlist.php?id=viasat_kino`
+- ❌ **Viasat Kino (Ukraine) Balkan (1080p)** — HTTP 403  
+  `http://176.61.157.250/TV1000/index.m3u8`
+- ❌ **Viasat Kino Action** — HTTP 500  
+  `http://138.201.201.47/playlist.php?id=viasat_action`
+- ❌ **VIP TV (720p)** — HTTP 404  
+  `https://ed5ov1.live.opencaster.com/bkyqeDgfaukC/index.m3u8`
+- ❌ **Viasat Kino Comedy** — HTTP 500  
+  `http://138.201.201.47/playlist.php?id=viasat_comedy`
 - ❌ **Willamette Falls Media Center (1080p)** — HTTP 403  
   `https://reflect-greater-clackamas-county-tv.cablecast.tv/live-7/live/stream-4/live.m3u8`
 - ❌ **Whole Word TV (720p)** — timeout/os error: Remote end closed connection without response  
   `https://mn-nl.mncdn.com/wholewordtv/wholewordtv/index.m3u8`
 - ❌ **WPLG 10.1 (720p)** — HTTP 404  
   `https://pubads.g.doubleclick.net/ssai/event/tQD6w9OJQVOobcyV3Dammw/master.m3u8`
-- ❌ **Yobe TV (720p)** — HTTP 403  
-  `https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestream24/60414fd886a863e5851f4559fb86e7f6.sdp/playlist.m3u8`
 - ❌ **Willow (720p)** — HTTP 404  
   `https://tvsen5.aynaott.com/willowhd/index.m3u8`
-- ❌ **AXN Black (Germany)** — HTTP 404  
-  `http://46.244.99.71:8181/stream/35/index.m3u8`
+- ❌ **Yobe TV (720p)** — HTTP 403  
+  `https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestream24/60414fd886a863e5851f4559fb86e7f6.sdp/playlist.m3u8`
 - ❌ **AXN White (Germany)** — HTTP 404  
   `http://46.244.99.71:8181/stream/50/index.m3u8`
+- ❌ **AXN Black (Germany)** — HTTP 404  
+  `http://46.244.99.71:8181/stream/35/index.m3u8`
+- ❌ **Zainabia Channel** — HTTP 404  
+  `https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8`
+- ❌ **Trigger** — connection error: [Errno -3] Temporary failure in name resolution  
+  `https://origin2.afxp.telemedia.co.za/abr/trigger/playlist.m3u8`
 - ❌ **TV5Monde Pacific** — connection error: timed out  
   `http://103.190.232.129/stream/tvb/pacifique/master.m3u8?p=967e33767f592e1aaf3d4019f38f380bf784e113b193d89c412d047059d6300d&u=Oleg`
 - ❌ **TV Today (576p)** — connection error: timed out  
   `http://103.250.28.74:8000/play/a06e/index.m3u8`
-- ❌ **Trigger** — connection error: [Errno -3] Temporary failure in name resolution  
-  `https://origin2.afxp.telemedia.co.za/abr/trigger/playlist.m3u8`
 - ❌ **USA Network (720p)** — connection error: timed out  
   `http://200.32.231.178/USA_NETWORK/index.m3u8`
 - ❌ **VCAT (480p)** — connection error: timed out  
@@ -643,46 +635,46 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `http://125.227.210.55:4050/VideoInput/play.ts`
 - ❌ **AXN (Portugal) (1080p)** — connection error: timed out  
   `http://188.115.15.121:8000/play/a02z`
-- ❌ **HBO Mundi Latin America** — HTTP 403  
-  `https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cinemax.stream/chunks.m3u8`
 - ❌ **AXN White (United States) Portugal (576p)** — connection error: timed out  
   `http://188.115.15.121:8000/play/a01u`
+- ❌ **HBO Mundi Latin America** — HTTP 403  
+  `https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cinemax.stream/chunks.m3u8`
+- ❌ **AXN Asia Vietnam (720p)** — empty response body  
+  `http://antm.dynu.net:14285/rtp/232.84.1.14:8058`
 - ❌ **HBO Xtreme Latin America** — connection error: timed out  
   `http://181.78.61.202:8000/play/a02a`
 
-## English - Lifestyle (197/289 working)
-- ❌ **Nat Geo** — connection error: timed out  
-  `http://141.94.193.53:80/Nat_Geo_HD/index.m3u8`
+## English - Lifestyle (196/289 working)
+- ❌ **CS History** — HTTP 404  
+  `https://sktv.mxnticek.eu/new/stream.php?ch=CS%20History`
 - ❌ **Viasat History** — connection error: timed out  
   `http://141.94.193.53:80/Viasat_History_HD/index.m3u8`
+- ❌ **Nat Geo** — connection error: timed out  
+  `http://141.94.193.53:80/Nat_Geo_HD/index.m3u8`
 - ❌ **History (Poland) (576i) Ⓢ** — connection error: timed out  
   `http://92.114.85.87:8015/play/a00c/index.m3u8`
 - ❌ **Nat Geo People (576i) Ⓢ** — connection error: timed out  
   `http://92.114.85.87:8016/play/a003/index.m3u8`
 - ❌ **Military History** — connection error: [Errno -2] Name or service not known  
   `https://fl3.moveonjoy.com/Military_History/index.m3u8`
-- ❌ **9Go! (720p) [Geo-blocked]** — HTTP 400  
-  `https://9now-livestreams.akamaized.net/hls/live/2008312/go-syd/master.m3u8`
 - ❌ **9Gem (720p) [Geo-blocked]** — HTTP 400  
   `https://9now-livestreams.akamaized.net/hls/live/2008311/gem-syd/master.m3u8`
+- ❌ **9Go! (720p) [Geo-blocked]** — HTTP 400  
+  `https://9now-livestreams.akamaized.net/hls/live/2008312/go-syd/master.m3u8`
 - ❌ **9Life (720p) [Geo-blocked]** — HTTP 400  
   `https://9now-livestreams.akamaized.net/hls/live/2008313/life-syd/master.m3u8`
-- ❌ **Discovery Kids Latin America (1080p)** — connection error: timed out  
-  `http://181.224.200.5:2277/play/a00o/index.m3u8`
-- ❌ **Discovery Theater Latin America (1080p)** — connection error: timed out  
-  `http://181.224.200.5:2277/play/a0bj/index.m3u8`
 - ❌ **Blaze (576p) [Geo-blocked]** — HTTP 403  
   `https://live-blaze-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-live-broadcast-scte/index.m3u8`
 - ❌ **ANIMAL KINGDOM (720p)** — connection error: timed out  
   `https://cdn6.goprimetime.info/feed/202306140918/LC18/index.m3u8`
-- ❌ **CBC Television CBAT-DT (720p) [Geo-blocked]** — HTTP 403  
-  `https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8`
 - ❌ **CBC Television CBCT-DT (720p) [Geo-blocked]** — HTTP 403  
   `https://cbcrclinear-tor.akamaized.net/hls/live/2042756/CBCRCLINEAR_TOR_2/master5.m3u8`
-- ❌ **CBC Television CBET-DT (720p) [Geo-blocked]** — HTTP 403  
-  `https://cbcrclinear-tor.akamaized.net/hls/live/2042759/CBCRCLINEAR_TOR_5/master5.m3u8`
+- ❌ **CBC Television CBAT-DT (720p) [Geo-blocked]** — HTTP 403  
+  `https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8`
 - ❌ **CBC Television CBHT-DT (720p) [Geo-blocked]** — HTTP 403  
   `https://cbcrclinear-tor.akamaized.net/hls/live/2042758/CBCRCLINEAR_TOR_4/master5.m3u8`
+- ❌ **CBC Television CBET-DT (720p) [Geo-blocked]** — HTTP 403  
+  `https://cbcrclinear-tor.akamaized.net/hls/live/2042759/CBCRCLINEAR_TOR_5/master5.m3u8`
 - ❌ **CBC Television CBKT-DT (720p) [Geo-blocked]** — HTTP 403  
   `https://cbcrclinear-tor.akamaized.net/hls/live/2042764/CBCRCLINEAR_TOR_10/master5.m3u8`
 - ❌ **CBC Television CBLT-DT (720p) [Geo-blocked]** — HTTP 403  
@@ -705,14 +697,14 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://cbcrclinear-tor.akamaized.net/hls/live/2042766/CBCRCLINEAR_TOR_12/master5.m3u8`
 - ❌ **CBeebies (United Kingdom) (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/iptv_hd_abr_v1.mpd`
-- ❌ **Channel 9 (Australia) Perth (720p) [Geo-blocked]** — got HTML/error page instead of stream  
-  `https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/per/ch9/hls/r1/index.m3u8`
-- ❌ **Channel 9 (Australia) (720p) [Geo-blocked]** — got HTML/error page instead of stream  
-  `https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/syd/ch9/hls/r1/index.m3u8`
 - ❌ **Channel 9 (Australia) Adelaide (720p) [Geo-blocked]** — got HTML/error page instead of stream  
   `https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/adl/ch9/hls/r1/index.m3u8`
 - ❌ **Channel 9 (Australia) Brisbane (720p) [Geo-blocked]** — got HTML/error page instead of stream  
   `https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/bne/ch9/hls/r1/index.m3u8`
+- ❌ **Channel 9 (Australia) (720p) [Geo-blocked]** — got HTML/error page instead of stream  
+  `https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/syd/ch9/hls/r1/index.m3u8`
+- ❌ **Channel 9 (Australia) Perth (720p) [Geo-blocked]** — got HTML/error page instead of stream  
+  `https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/per/ch9/hls/r1/index.m3u8`
 - ❌ **CHCO-TV (720p) [Geo-blocked]** — connection error: [Errno -2] Name or service not known  
   `https://temp4.isilive.ca/live/CHCOTV/live/index.m3u8`
 - ❌ **City of Fairfield Channel 26 (720p) [Geo-blocked]** — HTTP 403  
@@ -733,14 +725,14 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `http://125.227.210.55:1004/VideoInput/play.ts`
 - ❌ **Glendale TV (720p) [Geo-blocked]** — HTTP 403  
   `https://reflect-gtv6-glendale.cablecast.tv/live-2/live/live.m3u8`
-- ❌ **Fashion&LifeStyle (1080p)** — connection error: timed out  
-  `http://31.148.48.15/Fashion_One_HD/index.m3u8`
 - ❌ **HKTV (1080p) [Geo-blocked]** — HTTP 403  
   `https://reflect-hktv.cablecast.tv/live-3/live/live.m3u8`
-- ❌ **Hong Kong International Business Channel (1080p) [Geo-blocked]** — HTTP 403  
-  `https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8`
+- ❌ **Fashion&LifeStyle (1080p)** — connection error: timed out  
+  `http://31.148.48.15/Fashion_One_HD/index.m3u8`
 - ❌ **History Asia (720p)** — HTTP 502  
   `https://freem3u.xyz/api/live/play.m3u8?vid=9856`
+- ❌ **Hong Kong International Business Channel (1080p) [Geo-blocked]** — HTTP 403  
+  `https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8`
 - ❌ **Iris [Geo-blocked]** — connection error: [Errno -2] Name or service not known  
   `https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(ki)/index.m3u8`
 - ❌ **KFON TV (720p) [Geo-blocked]** — HTTP 403  
@@ -779,10 +771,10 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-dvb.mpd`
 - ❌ **SABC 1 (720p) [Geo-blocked]** — HTTP 403  
   `https://sabconeta.cdn.mangomolo.com/sabc1/smil:sabc1.stream.smil/master.m3u8`
-- ❌ **SABC 2 [Geo-blocked]** — HTTP 403  
-  `https://sabctwota.cdn.mangomolo.com/sabc2/smil:sabc2.stream.smil/master.m3u8`
 - ❌ **SABC 3 (576i) [Geo-blocked]** — HTTP 403  
   `https://sabctreta.cdn.mangomolo.com/sabc3/smil:sabc3.stream.smil/master.m3u8`
+- ❌ **SABC 2 [Geo-blocked]** — HTTP 403  
+  `https://sabctwota.cdn.mangomolo.com/sabc2/smil:sabc2.stream.smil/master.m3u8`
 - ❌ **Shalom World Australia (1080p) [Geo-blocked]** — HTTP 403  
   `https://broadcaster-1.cclouds.in/srt-3/channel3_abr/playlist.m3u8`
 - ❌ **Sky Racing 2 (720p) [Geo-blocked]** — HTTP 403  
@@ -805,16 +797,16 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://d2ce82tpc3p734.cloudfront.net/v1/master/b1f4432f8f95be9e629d97baabfed15b8cacd1f8/TVNZ_1/master.m3u8`
 - ❌ **TVNZ 2 [Geo-blocked]** — connection error: [Errno -5] No address associated with hostname  
   `https://duoak7vltfob0.cloudfront.net/v1/master/b1f4432f8f95be9e629d97baabfed15b8cacd1f8/TVNZ_2/master.m3u8`
-- ❌ **TVM (Malta) [Geo-blocked]** — HTTP 401  
-  `http://80.79.6.221:25461/smash/public/19`
 - ❌ **TVNZ DUKE [Geo-blocked]** — connection error: [Errno -5] No address associated with hostname  
   `https://dayqb844napyo.cloudfront.net/v1/master/b1f4432f8f95be9e629d97baabfed15b8cacd1f8/TVNZ_Duke/master.m3u8`
+- ❌ **TVM (Malta) [Geo-blocked]** — HTTP 401  
+  `http://80.79.6.221:25461/smash/public/19`
 - ❌ **Investigation Discovery (France)** — HTTP 404  
   `http://192.99.186.30/stream/81/index.m3u8`
-- ❌ **TLC (Germany) (576p)** — HTTP 441  
-  `https://wer.hopslan.com/tlcX/index.m3u8`
 - ❌ **Travel+Adventure (1080p)** — connection error: timed out  
   `http://31.148.48.15/Travel_Adventure_HD/index.m3u8`
+- ❌ **TLC (Germany) (576p)** — HTTP 441  
+  `https://wer.hopslan.com/tlcX/index.m3u8`
 - ❌ **viju History (576p)** — HTTP 400  
   `http://178.124.179.122:8080/HistoryHD/index.m3u8`
 - ❌ **HBO 3 Central Europe HD (1080p) [Geo-blocked]** — connection error: timed out  
@@ -831,18 +823,22 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://cdn15.live-tv.cloud/suspilne/suspkrop-abr/playlist.m3u8`
 - ❌ **History (Slovenia) (1080p)** — connection error: timed out  
   `https://streamer12.xploretv.si/__cl/cg:prod/__c/A1_SI_HISTORYHD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true`
-- ❌ **History2 Ukraine (360p)** — connection error: timed out  
-  `http://dtv.vol.net.ua/H2-HD/index.m3u8`
+- ❌ **Discovery Kids Latin America (1080p)** — connection error: timed out  
+  `http://181.224.200.5:2277/play/a00o/index.m3u8`
+- ❌ **Discovery Theater Latin America (1080p)** — connection error: timed out  
+  `http://181.224.200.5:2277/play/a0bj/index.m3u8`
 - ❌ **History Ukraine** — connection error: timed out  
   `http://dtv.vol.net.ua/History_HD/index.m3u8`
+- ❌ **History2 Ukraine (360p)** — connection error: timed out  
+  `http://dtv.vol.net.ua/H2-HD/index.m3u8`
 
-## English - Movies (89/107 working)
-- ❌ **Movies Now HD (576p)** — HTTP 404  
-  `http://27.124.71.27/Movies_Now/index.m3u8`
+## English - Movies (88/107 working)
+- ❌ **ANTENNA History Movies** — HTTP 503  
+  `https://live.antenna-tv.com/istoriya/index.m3u8`
 - ❌ **CND Film Discovery Channel (576p)** — connection error: timed out  
   `http://125.210.152.18:9090/live/FXZL_750.m3u8`
-- ❌ **Cinemax Asia Vietnam (720p)** — empty response body  
-  `http://antm.dynu.net:14285/rtp/232.84.1.20:8094`
+- ❌ **CinemaWorld Vietnam (720p)** — HTTP 401  
+  `http://antm.dynu.net:14285/rtp/232.84.1.44:8244`
 - ❌ **Cinemax 2 Central Europe** — connection error: timed out  
   `http://193.33.39.108:9009/play/a024`
 - ❌ **Cinemax Asia Taiwan (1080p)** — connection error: timed out  
@@ -855,6 +851,8 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `http://103.250.28.74:8000/play/a02k/index.m3u8`
 - ❌ **Movies! (480p)** — HTTP 403  
   `https://bozztv.com/dvrfl03/hdirect/hdirect-ovair1-movies!/index.m3u8`
+- ❌ **Movies Now HD (576p)** — HTTP 404  
+  `http://27.124.71.27/Movies_Now/index.m3u8`
 - ❌ **My Cinema [Geo-blocked]** — connection error: [Errno -5] No address associated with hostname  
   `https://op-group1-swiftservehd-1.dens.tv/h/h192/index.m3u8`
 - ❌ **My Cinema Europe [Geo-blocked]** — connection error: [Errno -5] No address associated with hostname  
@@ -863,38 +861,36 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8`
 - ❌ **Sky Cinema Action** — HTTP 403  
   `http://109.169.87.42:8080/stream/26/index.m3u8`
-- ❌ **Sky Cinema Collection** — HTTP 403  
-  `http://109.169.87.42:8080/stream/18/index.m3u8`
 - ❌ **Sky Cinema Due** — HTTP 403  
   `http://109.169.87.42:8080/stream/10/index.m3u8`
+- ❌ **Sky Cinema Collection** — HTTP 403  
+  `http://109.169.87.42:8080/stream/18/index.m3u8`
 - ❌ **Sky Cinema Family** — HTTP 403  
   `http://109.169.87.42:8080/stream/22/index.m3u8`
-- ❌ **Sky Cinema Uno** — HTTP 403  
-  `http://109.169.87.42:8080/stream/2/index.m3u8`
 - ❌ **Sky Cinema Suspense** — HTTP 403  
   `http://109.169.87.42:8080/stream/30/index.m3u8`
+- ❌ **Sky Cinema Uno** — HTTP 403  
+  `http://109.169.87.42:8080/stream/2/index.m3u8`
 
 ## English - Music (107/125 working)
 - ❌ **MTV Azerbaijan Ⓢ Ⓨ** — got HTML/error page instead of stream  
   `https://www.youtube.com/@MTVAzerbaijan/live`
-- ❌ **MTV3** — HTTP 404  
-  `https://live-fi.tvkaista.net/mtv3/live.m3u8?src=freetv`
-- ❌ **MTV3 (720p)** — HTTP 404  
-  `https://live-fi.tvkaista.net/mtv3/live.m3u8`
+- ❌ **MTV Sub** — HTTP 403  
+  `https://live-fi.tvkaista.net/sub/live.m3u8?src=freetv`
+- ❌ **MTV Sub (720p)** — HTTP 403  
+  `https://live-fi.tvkaista.net/sub/live.m3u8`
 - ❌ **MTV2 (720p)** — connection error: [Errno -2] Name or service not known  
   `https://fl5.moveonjoy.com/MTV_2/index.m3u8`
-- ❌ **MTV Classic (360p)** — connection error: [Errno -2] Name or service not known  
-  `https://fl5.moveonjoy.com/MTV_CLASSIC/index.m3u8`
-- ❌ **MTV East** — connection error: [Errno -2] Name or service not known  
-  `https://fl3.moveonjoy.com/MTV/index.m3u8`
 - ❌ **GMTV (1080p)** — HTTP 404  
   `https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341`
+- ❌ **MTV East** — connection error: [Errno -2] Name or service not known  
+  `https://fl3.moveonjoy.com/MTV/index.m3u8`
+- ❌ **MTV Classic (360p)** — connection error: [Errno -2] Name or service not known  
+  `https://fl5.moveonjoy.com/MTV_CLASSIC/index.m3u8`
 - ❌ **MTV Live (720p)** — connection error: [Errno -2] Name or service not known  
   `https://fl5.moveonjoy.com/MTV_LIVE/index.m3u8`
 - ❌ **mtvU (480p)** — connection error: [Errno -2] Name or service not known  
   `https://fl5.moveonjoy.com/MTV_U/index.m3u8`
-- ❌ **Amazing Discoveries TV (720p)** — HTTP 404  
-  `https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/playlist.m3u8`
 - ❌ **AMusic Channel (720p)** — timeout/os error: [Errno 104] Connection reset by peer  
   `http://mn-nl.mncdn.com/amusictv/amusicsrt.stream/playlist.m3u8`
 - ❌ **MTV Hits Europe** — connection error: timed out  
@@ -911,6 +907,8 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://cdn-backup.lulzy.eu/vmusic_stream/index.m3u8`
 - ❌ **MTV Uutiset (720p)** — HTTP 404  
   `https://live.streaming.a2d.tv/asset/20025962.isml/.m3u8`
+- ❌ **MTV (Italy)** — timeout/os error: The read operation timed out  
+  `https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622`
 
 ## English - News (250/433 working)
 - ❌ **CNN-News18** — HTTP 451  
@@ -919,16 +917,16 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/12221/web/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556`
 - ❌ **CNN Indonesia** — timeout/os error: Remote end closed connection without response  
   `http://live.cnnindonesia.com/livecnn/smil:cnntv.smil/playlist.m3u8`
-- ❌ **BBC Alba Ⓖ** — HTTP 403  
-  `https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/iptv_hd_abr_v1.m3u8`
 - ❌ **BBC One Ⓖ** — HTTP 403  
   `https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_yorks/iptv_hd_abr_v1.m3u8`
 - ❌ **BBC Two Ⓖ** — HTTP 403  
   `https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_hd/iptv_hd_abr_v1.m3u8`
-- ❌ **BBC Scotland Ⓢ Ⓖ** — HTTP 403  
-  `https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/pc_hd_abr_v2.m3u8`
+- ❌ **BBC Alba Ⓖ** — HTTP 403  
+  `https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/iptv_hd_abr_v1.m3u8`
 - ❌ **BBC Four Ⓖ** — HTTP 403  
   `https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/iptv_hd_abr_v1.m3u8`
+- ❌ **BBC Scotland Ⓢ Ⓖ** — HTTP 403  
+  `https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/pc_hd_abr_v2.m3u8`
 - ❌ **BBC Three Ⓖ** — HTTP 403  
   `https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/iptv_hd_abr_v1.m3u8`
 - ❌ **CBBC Ⓖ** — HTTP 403  
@@ -943,10 +941,10 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ/live`
 - ❌ **WION Ⓨ** — got HTML/error page instead of stream  
   `https://www.youtube.com/channel/UC_gUM8rL-Lrg6O3adPW9K1g/live`
-- ❌ **BBC News Ⓖ** — HTTP 403  
-  `https://vs-hls-push-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/iptv_hd_abr_v1.m3u8`
 - ❌ **Sky News Now (AU)** — HTTP 404  
   `https://i.mjh.nz/sky-news-now.m3u8`
+- ❌ **BBC News Ⓖ** — HTTP 403  
+  `https://vs-hls-push-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/iptv_hd_abr_v1.m3u8`
 - ❌ **BBC Doctor Who** — connection error: [Errno -2] Name or service not known  
   `https://bbceu-doctorwho-1-it.samsung.wurl.tv/playlist.m3u8`
 - ❌ **I24 News English (720p)** — HTTP 400  
@@ -957,8 +955,6 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/africanews/africanews-en.m3u8`
 - ❌ **BBC News (1080p)** — HTTP 404  
   `https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/iptv_mse_v0_hevc.mpd`
-- ❌ **CGTN العربية** — timeout/os error: The read operation timed out  
-  `https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8`
 - ❌ **BBC America** — HTTP 403  
   `https://dvrfl04.tulix.tv/teleup-bbca/index.m3u8`
 - ❌ **CBS News Chicago (720p)** — HTTP 403  
@@ -969,6 +965,8 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://cbsn-pit.cbsnstream.cbsnews.com/out/v1/6966dabf8150405ab26f854e3cd6a2b8/master.m3u8`
 - ❌ **Fox News Channel (720p)** — HTTP 404  
   `http://23.237.104.106:8080/USA_FOX_NEWS/index.m3u8`
+- ❌ **CGTN العربية** — timeout/os error: The read operation timed out  
+  `https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8`
 - ❌ **CGTN Français (1080p) [Not 24/7]** — timeout/os error: The read operation timed out  
   `https://francais-livews.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8`
 - ❌ **BBC News Asia Pacific (1080p)** — connection error: timed out  
@@ -985,10 +983,10 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://d9quh89lh7dtw.cloudfront.net/public-output/index.m3u8`
 - ❌ **BBC One East (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east/pc_hd_abr_v2.mpd`
-- ❌ **BBC One Channel Islands (720p) [Geo-blocked]** — HTTP 403  
-  `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_channel_islands/pc_hd_abr_v2.mpd`
 - ❌ **BBC One East Midlands (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east_midlands/pc_hd_abr_v2.mpd`
+- ❌ **BBC One Channel Islands (720p) [Geo-blocked]** — HTTP 403  
+  `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_channel_islands/pc_hd_abr_v2.mpd`
 - ❌ **BBC One East Midlands HD [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east_midlands/hevc_iptv_mse_v0.mpd`
 - ❌ **BBC One North East & Cumbria (720p) [Geo-blocked]** — HTTP 403  
@@ -1003,20 +1001,20 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_northern_ireland_hd/pc_hd_abr_v2.mpd`
 - ❌ **BBC One Northern Ireland HD [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_northern_ireland_hd/hevc_iptv_mse_v0.mpd`
-- ❌ **BBC One Scotland (540p) [Geo-blocked]** — HTTP 403  
-  `https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_scotland_hd/pc_hd_abr_v2.m3u8`
 - ❌ **BBC One Scotland HD (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_scotland_hd/pc_hd_abr_v2.mpd`
 - ❌ **BBC One South (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_south/pc_hd_abr_v2.mpd`
+- ❌ **BBC One Scotland (540p) [Geo-blocked]** — HTTP 403  
+  `https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_scotland_hd/pc_hd_abr_v2.m3u8`
 - ❌ **BBC One South East (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_south_east/pc_hd_abr_v2.mpd`
 - ❌ **BBC One South West (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_south_west/pc_hd_abr_v2.mpd`
-- ❌ **BBC One West (720p) [Geo-blocked]** — HTTP 403  
-  `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_west/pc_hd_abr_v2.mpd`
 - ❌ **BBC One Wales (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_wales_hd/pc_hd_abr_v2.mpd`
+- ❌ **BBC One West (720p) [Geo-blocked]** — HTTP 403  
+  `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_west/pc_hd_abr_v2.mpd`
 - ❌ **BBC One West Midlands (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_west_midlands/pc_hd_abr_v2.mpd`
 - ❌ **BBC One Yorkshire (720p) [Geo-blocked]** — HTTP 403  
@@ -1027,14 +1025,14 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_parliament/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 1 (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:red_button_one/iptv_hd_abr_v1.mpd`
-- ❌ **BBC Red Button 2 (720p) [Geo-blocked]** — HTTP 403  
-  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_002/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 3 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_003/iptv_hd_abr_v1.mpd`
-- ❌ **BBC Red Button 5 (720p) [Geo-blocked]** — HTTP 403  
-  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_005/iptv_hd_abr_v1.mpd`
+- ❌ **BBC Red Button 2 (720p) [Geo-blocked]** — HTTP 403  
+  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_002/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 4 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_004/iptv_hd_abr_v1.mpd`
+- ❌ **BBC Red Button 5 (720p) [Geo-blocked]** — HTTP 403  
+  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_005/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 6 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_006/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 7 (720p) [Geo-blocked]** — HTTP 403  
@@ -1047,44 +1045,44 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_010/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 11 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_011/iptv_hd_abr_v1.mpd`
-- ❌ **BBC Red Button 13 (720p) [Geo-blocked]** — HTTP 403  
-  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_013/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 12 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_012/iptv_hd_abr_v1.mpd`
-- ❌ **3ABN TV Uganda (720p) [Not 24/7]** — timeout/os error: The read operation timed out  
-  `https://3abn.bozztv.com/3abn/3abn_uganda_live/index.m3u8`
+- ❌ **BBC Red Button 13 (720p) [Geo-blocked]** — HTTP 403  
+  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_013/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 14 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_014/iptv_hd_abr_v1.mpd`
-- ❌ **BBC Red Button 16 (720p) [Geo-blocked]** — HTTP 403  
-  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_016/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 15 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_015/iptv_hd_abr_v1.mpd`
-- ❌ **BBC Red Button 17 (720p) [Geo-blocked]** — HTTP 403  
-  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_017/iptv_hd_abr_v1.mpd`
+- ❌ **BBC Red Button 16 (720p) [Geo-blocked]** — HTTP 403  
+  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_016/iptv_hd_abr_v1.mpd`
+- ❌ **3ABN TV Uganda (720p) [Not 24/7]** — timeout/os error: The read operation timed out  
+  `https://3abn.bozztv.com/3abn/3abn_uganda_live/index.m3u8`
 - ❌ **BBC Red Button 18 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_018/iptv_hd_abr_v1.mpd`
-- ❌ **BBC Red Button 19 (720p) [Geo-blocked]** — HTTP 403  
-  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_019/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 20 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_020/iptv_hd_abr_v1.mpd`
+- ❌ **BBC Red Button 19 (720p) [Geo-blocked]** — HTTP 403  
+  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_019/iptv_hd_abr_v1.mpd`
+- ❌ **BBC Red Button 17 (720p) [Geo-blocked]** — HTTP 403  
+  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_017/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 21 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_021/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 22 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_022/iptv_hd_abr_v1.mpd`
-- ❌ **BBC Red Button 24 (720p) [Geo-blocked]** — HTTP 403  
-  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_024/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 23 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_023/iptv_hd_abr_v1.mpd`
-- ❌ **BBC Scotland (720p) [Geo-blocked]** — HTTP 403  
-  `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/iptv_hd_abr_v1.mpd`
-- ❌ **BBC Two Northern Ireland HD (720p) [Geo-blocked]** — HTTP 403  
-  `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_northern_ireland_hd/iptv_hd_abr_v1.mpd`
+- ❌ **BBC Red Button 24 (720p) [Geo-blocked]** — HTTP 403  
+  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_024/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Three (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/iptv_hd_abr_v1.mpd`
+- ❌ **BBC Scotland (720p) [Geo-blocked]** — HTTP 403  
+  `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Two Northern Ireland (540p) [Geo-blocked]** — HTTP 403  
   `https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_northern_ireland_hd/pc_hd_abr_v2.m3u8`
 - ❌ **BBC Two Wales (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_wales_digital/iptv_hd_abr_v1.mpd`
+- ❌ **BBC Two Northern Ireland HD (720p) [Geo-blocked]** — HTTP 403  
+  `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_northern_ireland_hd/iptv_hd_abr_v1.mpd`
 - ❌ **BEK News (720p)** — HTTP 421  
   `https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/playlist.m3u8`
 - ❌ **BTM TV (480p) [Not 24/7]** — connection error: [Errno -2] Name or service not known  
@@ -1095,14 +1093,16 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://webstreaming-3.viewmedia.tv/web_031/Stream/playlist.m3u8`
 - ❌ **CBBC (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/iptv_hd_abr_v1.mpd`
+- ❌ **CAtv (1080p) [Not 24/7]** — HTTP 403  
+  `https://video2.getstreamhosting.com:19360/8216/8216.m3u8`
 - ❌ **Channels 24** — connection error: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)  
   `https://live20.bozztv.com/dvrfl06/astv/astv-channel24africa/index.m3u8`
 - ❌ **Clergy TV (720p) [Not 24/7]** — HTTP 404  
   `https://goliveafrica.media:9998/live/650452cf2ddb2/index.m3u8`
-- ❌ **CMTv Kenya (576p) [Not 24/7]** — HTTP 404  
-  `https://goliveafrica.media:9998/live/64ede813cfe1a/index.m3u8`
 - ❌ **CNN (720p)** — HTTP 404  
   `https://tvsen6.aynaott.com/cnn/index.m3u8`
+- ❌ **CMTv Kenya (576p) [Not 24/7]** — HTTP 404  
+  `https://goliveafrica.media:9998/live/64ede813cfe1a/index.m3u8`
 - ❌ **CP24 (576p)** — HTTP 404  
   `https://tvsen6.aynaott.com/cp24/index.m3u8`
 - ❌ **100% Auto Moto TV (406p) [Not 24/7]** — connection error: [Errno 101] Network is unreachable  
@@ -1121,10 +1121,10 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://webstreaming-3.viewmedia.tv/web_033/Stream/playlist.m3u8`
 - ❌ **Fox News Channel** — HTTP 403  
   `https://p14.usnlive.com/stream/foxnews.m3u8`
-- ❌ **France 24 English (1080p)** — HTTP 502  
-  `https://freem3u.xyz/api/live/play.m3u8?vid=96`
 - ❌ **Free Stuff (576p) [Not 24/7]** — connection error: [Errno -2] Name or service not known  
   `https://31u.duckdns.org/hls/stream.m3u8`
+- ❌ **France 24 English (1080p)** — HTTP 502  
+  `https://freem3u.xyz/api/live/play.m3u8?vid=96`
 - ❌ **Galaxy TV (Uganda) (720p) [Not 24/7]** — HTTP 403  
   `https://stream.castr.com/6463248048d6cd3e143655b2/live_43351ad0f3b411ed81c78fcc31887c54/index.fmp4.m3u8`
 - ❌ **GBS TV (720p) [Not 24/7]** — HTTP 404  
@@ -1137,8 +1137,6 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-SportsTribal/121.m3u8`
 - ❌ **Heaven Bound TV (480p) [Not 24/7]** — HTTP 404  
   `https://goliveafrica.media:9998/live/62580b337c021/index.m3u8`
-- ❌ **HGPTV (720p) [Not 24/7]** — HTTP 404  
-  `https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/8424fb7f-99a9-87ae-3861-f0620849d11c/source/index.m3u8`
 - ❌ **HLC TV (480p) [Not 24/7]** — HTTP 404  
   `https://goliveafrica.media:9998/live/627d06e001aaf/index.m3u8`
 - ❌ **ICTV (480p) [Not 24/7]** — HTTP 404  
@@ -1161,8 +1159,6 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://goliveafrica.media:9998/live/62580e144eb43/index.m3u8`
 - ❌ **Mashariki TV (720p) [Not 24/7]** — HTTP 404  
   `https://goliveafrica.media:9998/live/634adc0806f2b/index.m3u8`
-- ❌ **MERU TV (720p) [Not 24/7]** — HTTP 404  
-  `https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8`
 - ❌ **Ignite Television (1080p) [Not 24/7]** — timeout/os error: The read operation timed out  
   `https://rpn.bozztv.com/ignitelive/ignitetv/ignitetv/tracks-v1a1/mono.m3u8`
 - ❌ **More Grace TV (410p) [Not 24/7]** — HTTP 404  
@@ -1173,30 +1169,30 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index.m3u8`
 - ❌ **Nice TV Kenya (720p) [Not 24/7]** — HTTP 404  
   `https://goliveafrica.media:9998/live/64ada04aa7678/index.m3u8`
-- ❌ **News12 New Jersey (1080p) [Geo-blocked]** — HTTP 408  
-  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12JH_CENT_A1/index_new.m3u8?omap=https`
 - ❌ **Njata TV (576p) [Not 24/7]** — HTTP 404  
   `https://goliveafrica.media:9998/live/625816e585a2b/index.m3u8`
-- ❌ **NTA International (576p) [Not 24/7]** — HTTP 404  
-  `https://api.visionip.tv/live/ASHTTP/visiontvuk-entertainment-ntai-hsslive-25f-4x3-MB/playlist.m3u8`
+- ❌ **News12+ New York (1080p) [Geo-blocked]** — HTTP 408  
+  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NYC_A1/index_new.m3u8`
 - ❌ **News12+ Hudson Valley (1080p) [Geo-blocked]** — HTTP 408  
   `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_WC_A1/index_new.m3u8`
-- ❌ **News12+ New Jersey (1080p) [Geo-blocked]** — HTTP 408  
-  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NJ_A1/index_new.m3u8`
-- ❌ **News12 Hudson Valley (1080p) [Geo-blocked]** — HTTP 408  
-  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12HH_A1/index_new.m3u8?omap=https`
-- ❌ **News12+ Connecticut (1080p) [Geo-blocked]** — HTTP 408  
-  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_CT_A1/index_new.m3u8`
-- ❌ **News12+ New York (1080p) [Geo-blocked]** — HTTP 400  
-  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NYC_A1/index_new.m3u8`
 - ❌ **News12 Bronx (1080p) [Geo-blocked]** — HTTP 408  
   `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12XH_A1/index_new.m3u8?omap=https`
-- ❌ **News12 Conneticut (1080p) [Geo-blocked]** — HTTP 408  
-  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12CH_FFLD_MILF_A1/index_new.m3u8?omap=https`
+- ❌ **NTA International (576p) [Not 24/7]** — HTTP 404  
+  `https://api.visionip.tv/live/ASHTTP/visiontvuk-entertainment-ntai-hsslive-25f-4x3-MB/playlist.m3u8`
+- ❌ **News12+ Connecticut (1080p) [Geo-blocked]** — HTTP 408  
+  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_CT_A1/index_new.m3u8`
+- ❌ **News12+ New Jersey (1080p) [Geo-blocked]** — HTTP 408  
+  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NJ_A1/index_new.m3u8`
 - ❌ **News12 Brooklyn (720p) [Geo-blocked]** — HTTP 408  
   `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12KH_A1/index_new.m3u8?omap=https`
 - ❌ **News12 Long Island (1080p) [Geo-blocked]** — HTTP 408  
   `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8?omap=https`
+- ❌ **News12 Hudson Valley (1080p) [Geo-blocked]** — HTTP 408  
+  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12HH_A1/index_new.m3u8?omap=https`
+- ❌ **News12 Conneticut (1080p) [Geo-blocked]** — HTTP 408  
+  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12CH_FFLD_MILF_A1/index_new.m3u8?omap=https`
+- ❌ **News12 New Jersey (1080p) [Geo-blocked]** — HTTP 408  
+  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12JH_CENT_A1/index_new.m3u8?omap=https`
 - ❌ **News12 Westchester (1080p) [Geo-blocked]** — HTTP 408  
   `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12WH_A1/index_new.m3u8?omap=https`
 - ❌ **PBS KHET (1080p) [Not 24/7]** — empty response body  
@@ -1229,36 +1225,38 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://backend-server-dot-telearuba-app.appspot.com/media/livestream13/playlist.m3u8`
 - ❌ **QTV Gambia (720p) [Not 24/7]** — connection error: timed out  
   `https://player.qtv.gm/hls/live.stream.m3u8`
-- ❌ **The Parliamentary Channel (720p) [Not 24/7]** — HTTP 404  
-  `https://zns-edge1.streamcomedia.cloud/abr_parliamentarychannel/abr-parliament_streams/playlist.m3u8`
 - ❌ **Roze News (576p)** — connection error: timed out  
   `http://103.250.28.74:8000/play/a01k/index.m3u8`
+- ❌ **The Parliamentary Channel (720p) [Not 24/7]** — HTTP 404  
+  `https://zns-edge1.streamcomedia.cloud/abr_parliamentarychannel/abr-parliament_streams/playlist.m3u8`
+- ❌ **ticker News (1080p)** — HTTP 404  
+  `https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8`
 - ❌ **Trinity TV (480p) [Not 24/7]** — connection error: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)  
   `https://5d00db0e0fcd5.streamlock.net/7410/7410/playlist.m3u8`
+- ❌ **Shine Star TV (720p) [Not 24/7]** — timeout/os error: The read operation timed out  
+  `https://f-tx-edge-87.christianworldmedia.com/shinetvpak2/mp4:shinetvpak2/playlist.m3u8`
 - ❌ **TV3 (Samoa) (720p) [Not 24/7]** — HTTP 404  
   `https://customer-ezarl905qqr949qs.cloudflarestream.com/856e914abd09e036ce9ce4fa649278b2/manifest/video.m3u8`
+- ❌ **Sindh TV News (1080p)** — connection error: timed out  
+  `http://103.250.28.74:8000/play/a00v/index.m3u8`
 - ❌ **TV-WEST (720p) [Not 24/7]** — connection error: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)  
   `https://tv-west.lg.mncdn.com/tv_west/tv_west.stream/playlist.m3u8`
 - ❌ **TVCARiB (720p) [Not 24/7]** — HTTP 404  
   `https://cdn.mycloudstream.io/hls/live/broadcast/s6nitpvn/index.m3u8`
-- ❌ **Shine Star TV (720p) [Not 24/7]** — timeout/os error: The read operation timed out  
-  `https://f-tx-edge-87.christianworldmedia.com/shinetvpak2/mp4:shinetvpak2/playlist.m3u8`
-- ❌ **Sindh TV News (1080p)** — connection error: timed out  
-  `http://103.250.28.74:8000/play/a00v/index.m3u8`
 - ❌ **Urejesho TV Africa (360p) [Not 24/7]** — HTTP 404  
   `https://goliveafrica.media:9998/live/64a26e4dd21a3/index.m3u8`
 - ❌ **UTV (Kenya) (240p) [Not 24/7]** — HTTP 404  
   `https://goliveafrica.media:9998/live/62580d78ac508/index.m3u8`
-- ❌ **Waffi TV (240p)** — HTTP 403  
-  `https://oqgdro3xd4rm-hls-live.5centscdn.com/waffiitvstreaminglivetfmediacast/e0885d428bea69e372309657f3bd895f.sdp/playlist.m3u8`
 - ❌ **Tele Haiti (1088p) [Not 24/7]** — connection error: timed out  
   `http://66.175.238.147:1935/live/myStream/playlist.m3u8`
+- ❌ **Waffi TV (240p)** — HTTP 403  
+  `https://oqgdro3xd4rm-hls-live.5centscdn.com/waffiitvstreaminglivetfmediacast/e0885d428bea69e372309657f3bd895f.sdp/playlist.m3u8`
+- ❌ **Wairarapa TV (1080p) [Not 24/7]** — got HTML/error page instead of stream  
+  `https://stream1.np.co.nz/WAITVABR/WAITVABR/playlist.m3u8`
 - ❌ **WIMN-TV (1080p) [Not 24/7]** — HTTP 404  
   `https://video2.getstreamhosting.com:1936/8040/8040/playlist.m3u8`
 - ❌ **WITN22 (1080p) [Not 24/7]** — HTTP 404  
   `https://witn.cablecast.tv/live-4/live/live.m3u8`
-- ❌ **Wairarapa TV (1080p) [Not 24/7]** — got HTML/error page instead of stream  
-  `https://stream1.np.co.nz/WAITVABR/WAITVABR/playlist.m3u8`
 - ❌ **BBC Alba [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/hevc_iptv_mse_v0.mpd`
 - ❌ **Sky Sport News** — HTTP 403  
@@ -1280,29 +1278,31 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
 - ❌ **Sky News Urdu (720p)** — connection error: [Errno -2] Name or service not known  
   `https://lbgo.bozztv.com/ssh101/ssh101/skynews/playlist.m3u8`
 
-## English - Sports (59/79 working)
+## English - Sports (58/79 working)
 - ❌ **CBS Sports Network USA** — connection error: [Errno -2] Name or service not known  
   `https://fl3.moveonjoy.com/CBS_SPORTS_NETWORK/index.m3u8`
+- ❌ **Fox Sports 2 (720p)** — HTTP 404  
+  `http://23.237.104.106:8080/USA_FS2/index.m3u8`
 - ❌ **CBS Sports Golazo Network** — HTTP 404  
   `https://dai.google.com/linear/hls/event/GxrCGmwST0ixsrc_QgB6qw/master.m3u8`
 - ❌ **Fox Sports en Espanol (720p)** — connection error: [Errno -2] Name or service not known  
   `https://apollo.production-public.tubi.io/live/fox-sports-espanol.m3u8`
-- ❌ **Fox Sports 2 (720p)** — HTTP 404  
-  `http://23.237.104.106:8080/USA_FS2/index.m3u8`
 - ❌ **Fox Sports Premium (1080p)** — connection error: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)  
   `https://live20.bozztv.com/akamaissh101/ssh101/foxsports/playlist.m3u8`
 - ❌ **BEK Sports West (720p)** — HTTP 421  
   `https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8`
+- ❌ **Fubo Sports Network HD (1080p)** — HTTP 403  
+  `http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test`
 - ❌ **Golf Channel (United States) (576p)** — HTTP 404  
   `https://tvsen6.aynaott.com/golfchannel/index.m3u8`
 - ❌ **KTV Sport (1080p)** — HTTP 403  
   `https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8`
 - ❌ **Marquee Sports Network (576p)** — HTTP 404  
   `https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8`
-- ❌ **Sharjah Sports (1080p) [Geo-blocked]** — HTTP 403  
-  `https://svs.itworkscdn.net/smc4sportslive/smc4tv.smil/playlist.m3u8`
 - ❌ **One Golf (720p)** — connection error: timed out  
   `http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8`
+- ❌ **Sharjah Sports (1080p) [Geo-blocked]** — HTTP 403  
+  `https://svs.itworkscdn.net/smc4sportslive/smc4tv.smil/playlist.m3u8`
 - ❌ **Trace Sport Stars SD** — HTTP 403  
   `https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_sd/index.m3u8`
 - ❌ **Ten Sports Pakistan** — connection error: timed out  
@@ -1326,41 +1326,45 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
 - ❌ **God Stands TV Hindi** — empty response body  
   `https://online.godstands.tv:5443/WebRTCApp/streams/HindiStreaming.m3u8`
 
-## Hindi - Entertainment (318/372 working)
-- ❌ **CStar** — HTTP 403  
-  `http://145.239.5.177/361/index.m3u8`
+## Hindi - Entertainment (316/372 working)
 - ❌ **DD National Ⓨ** — got HTML/error page instead of stream  
   `https://www.youtube.com/doordarshan/live`
 - ❌ **DD India Ⓨ** — got HTML/error page instead of stream  
   `https://www.youtube.com/DDIndia/live`
 - ❌ **DD Kisan Ⓨ** — got HTML/error page instead of stream  
   `https://www.youtube.com/@DDKisan/live`
-- ❌ **India Today Ⓨ** — got HTML/error page instead of stream  
-  `https://www.youtube.com/watch?v=sYZtOFzM78M`
+- ❌ **CStar** — HTTP 403  
+  `http://145.239.5.177/361/index.m3u8`
 - ❌ **DD Urdu Ⓨ** — got HTML/error page instead of stream  
   `https://www.youtube.com/@DDUrdu/live`
 - ❌ **India TV Ⓨ** — got HTML/error page instead of stream  
   `https://www.youtube.com/watch?v=e1FIApIafWE`
+- ❌ **India Today Ⓨ** — got HTML/error page instead of stream  
+  `https://www.youtube.com/watch?v=sYZtOFzM78M`
+- ❌ **Star Channel Finland** — HTTP 403  
+  `https://live-fi.tvkaista.net/star-channel/live.m3u8?src=freetv`
 - ❌ **Video Star Tv Sicilia** — HTTP 404  
   `https://stream9.xdevel.com/video0s976556-1321/stream/playlist.m3u8`
 - ❌ **Zee One (720p)** — HTTP 504  
   `https://89ec2d15e090480bb419d940b8793b9c.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_ZeeWorld-1/playlist.m3u8`
 - ❌ **Stars TV (1080p)** — connection error: timed out  
   `http://92.114.85.87:8001/play/a00o/index.m3u8`
-- ❌ **Sony Canal Novelas** — HTTP 504  
-  `https://a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/CanelaTV_SonyCanalNovelas/playlist.m3u8`
-- ❌ **Shemaroo Bollywood (1080p)** — HTTP 500  
-  `https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8`
-- ❌ **Sony Kal (1080p)** — connection error: [Errno -2] Name or service not known  
-  `https://spt-sonykal-1-us.lg.wurl.tv/playlist.m3u8`
+- ❌ **STAR Channel (720p)** — HTTP 403  
+  `https://live-fi.tvkaista.net/star-channel/live.m3u8`
 - ❌ **Start TV** — connection error: [Errno -2] Name or service not known  
   `https://fl3.moveonjoy.com/Start_Tv/index.m3u8`
 - ❌ **Starz East** — connection error: [Errno -2] Name or service not known  
   `https://fl3.moveonjoy.com/STARZ/index.m3u8`
+- ❌ **Sony Kal (1080p)** — connection error: [Errno -2] Name or service not known  
+  `https://spt-sonykal-1-us.lg.wurl.tv/playlist.m3u8`
 - ❌ **Starz Encore Classic East** — connection error: [Errno -2] Name or service not known  
   `https://fl5.moveonjoy.com/STARZ_ENCORE_CLASSIC/index.m3u8`
 - ❌ **Starz West** — connection error: [Errno -2] Name or service not known  
   `https://fl3.moveonjoy.com/STARZ_WEST/index.m3u8`
+- ❌ **Shemaroo Bollywood (1080p)** — HTTP 500  
+  `https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8`
+- ❌ **Sony Canal Novelas** — HTTP 504  
+  `https://a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/CanelaTV_SonyCanalNovelas/playlist.m3u8`
 - ❌ **Sony Channel** — connection error: [Errno -2] Name or service not known  
   `https://fl3.moveonjoy.com/Sony_Movie_Channel/index.m3u8`
 - ❌ **The Q India (1080p)** — HTTP 504  
@@ -1383,12 +1387,12 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://techtraveleat.in/stream.m3u8?id=foodxp`
 - ❌ **LLBN TV South Asia (480p)** — HTTP 404  
   `https://brightstar-southasia-pull-secure.akamaized.net/brightstarsouthasia/stream.m3u8`
-- ❌ **Sindh TV (India) (720p)** — HTTP 404  
-  `https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8`
-- ❌ **Soham TV (576p)** — HTTP 403  
-  `https://mumt03.tangotv.in/Dsly5z3HSOHAMTV/index.m3u8`
 - ❌ **SRK TV (1080p)** — HTTP 404  
   `https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8`
+- ❌ **Soham TV (576p)** — HTTP 403  
+  `https://mumt03.tangotv.in/Dsly5z3HSOHAMTV/index.m3u8`
+- ❌ **Sindh TV (India) (720p)** — HTTP 404  
+  `https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8`
 - ❌ **Zee Cine Classic (1080p)** — HTTP 403  
   `https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c8-amgplt0173/playlist.m3u8`
 - ❌ **Zee Comedy Nation (1080p)** — HTTP 403  
@@ -1401,32 +1405,32 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8`
 - ❌ **9XM (1080p)** — timeout/os error: The read operation timed out  
   `https://wiselp.wiseplayout.com/9XM/master.m3u8`
-- ❌ **Jus Hindi (1080p)** — connection error: timed out  
-  `http://103.154.3.101:5001/live/960.m3u8`
 - ❌ **Jus One (1080p)** — connection error: timed out  
   `http://103.154.3.101:5001/live/961.m3u8`
+- ❌ **Jus Hindi (1080p)** — connection error: timed out  
+  `http://103.154.3.101:5001/live/960.m3u8`
 - ❌ **START Air (1080p)** — HTTP 404  
   `http://176.118.197.101/START_AIR/index.m3u8`
 - ❌ **Start Triumf (1080p)** — HTTP 403  
   `https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8`
-- ❌ **Movistar Deportes (1080p)** — HTTP 403  
-  `http://195.178.110.110/movistar/index.m3u8`
 - ❌ **Star Channel (Portugal)** — connection error: timed out  
   `http://znty.dyndns.org:5010/hls/fox.m3u8`
 - ❌ **Star Comedy** — connection error: timed out  
   `http://znty.dyndns.org:5010/hls/foxcomedy.m3u8`
-- ❌ **Star Crime (Portugal)** — connection error: timed out  
-  `http://znty.dyndns.org:5010/hls/foxcrime.m3u8`
+- ❌ **Movistar Deportes (1080p)** — HTTP 403  
+  `http://195.178.110.110/movistar/index.m3u8`
 - ❌ **Star Life (Portugal)** — connection error: timed out  
   `http://znty.dyndns.org:5010/hls/foxlife.m3u8`
-- ❌ **Telecentro (Dominican Republic) (1080p)** — HTTP 403  
-  `https://live2.telemicro.com.do/live/telecentrocast_1080p/playlist.m3u8`
+- ❌ **Star Crime (Portugal)** — connection error: timed out  
+  `http://znty.dyndns.org:5010/hls/foxcrime.m3u8`
 - ❌ **Republica TV (720p)** — HTTP 404  
   `https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8`
-- ❌ **STAR RADIO SHOW TV (1080p)** — HTTP 403  
-  `https://novacasthd.com/hls/straradioshowtv/index.m3u8`
+- ❌ **Telecentro (Dominican Republic) (1080p)** — HTTP 403  
+  `https://live2.telemicro.com.do/live/telecentrocast_1080p/playlist.m3u8`
 - ❌ **India (576p)** — connection error: timed out  
   `http://31.148.48.15/Zee_TV_Russia/index.m3u8`
+- ❌ **STAR RADIO SHOW TV (1080p)** — HTTP 403  
+  `https://novacasthd.com/hls/straradioshowtv/index.m3u8`
 - ❌ **TV Stara Tura (540p)** — connection error: timed out  
   `http://95.105.193.219:88/hls/tvst.m3u8`
 - ❌ **Movistar Plus (576p)** — connection error: timed out  
@@ -1443,10 +1447,10 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8`
 
 ## Hindi - Movies (26/31 working)
-- ❌ **Goldmines Bollywood (576p)** — HTTP 403  
-  `https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8`
 - ❌ **Goldmines 2 (576p)** — HTTP 403  
   `https://mumt03.tangotv.in/Dsly5z3HGOLDMINES2/index.m3u8`
+- ❌ **Goldmines Bollywood (576p)** — HTTP 403  
+  `https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8`
 - ❌ **Shemaroo Filmi Gaane (1080p)** — HTTP 403  
   `https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8`
 - ❌ **Sony Movies (Brazil) (720p)** — connection error: timed out  
@@ -1458,7 +1462,7 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
 - ❌ **9X Jalwa (1080p)** — timeout/os error: The read operation timed out  
   `https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8`
 
-## Hindi - News (126/152 working)
+## Hindi - News (128/152 working)
 - ❌ **DD News Ⓨ** — got HTML/error page instead of stream  
   `https://www.youtube.com/c/ddnews/live`
 - ❌ **DD Bharati Ⓨ** — got HTML/error page instead of stream  
@@ -1477,8 +1481,6 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://www.youtube.com/channel/UCZFMm1mMw0F81Z37aaEzTUA/live`
 - ❌ **DD India Ⓨ** — got HTML/error page instead of stream  
   `https://www.youtube.com/channel/UCGDQNvybfDDeGTf4GtigXaw/live`
-- ❌ **Bharat AtoZ (720p)** — HTTP 404  
-  `https://live.ekamraott.com/4tv/bharata2z/index.m3u8`
 - ❌ **Aaj Tak (720p)** — HTTP 404  
   `https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-791258/master.m3u8`
 - ❌ **Bharat Samachar (576p)** — HTTP 403  
@@ -1505,8 +1507,6 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
   `https://cdn2.in/SteelbirdMusicTVhls/live.m3u8`
 - ❌ **Star Plus Televizija (1080p) [Not 24/7]** — connection error: [Errno -2] Name or service not known  
   `https://live.muzickatv.mk/live/StarMusic2.m3u8`
-- ❌ **TNP News (1080p)** — timeout/os error: The read operation timed out  
-  `https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8`
 - ❌ **Telefuturo (Dominican Republic) (480p) [Not 24/7]** — HTTP 424  
   `https://canalesdominicanos.live/s.php?c=023&f=stream.m3u8`
 - ❌ **NDTV LANKA (1080p)** — HTTP 404  
@@ -1521,10 +1521,10 @@ Checked **3943** streams — **3179 working**, **764 dead** (19.4% dead).
 ## Nepali - Entertainment (47/65 working)
 - ❌ **NTV Kenya Ⓨ** — got HTML/error page instead of stream  
   `https://www.youtube.com/c/NTVKenyaOnline/live`
-- ❌ **CGNTV South Korea (1080p)** — connection error: [Errno -5] No address associated with hostname  
-  `https://du35ivadp6cxj.cloudfront.net/out/v1/81781d23cbbf490990b2aa9181d4ce19/CGNWebLiveKR.m3u8`
 - ❌ **UnionTV** — HTTP 404  
   `https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8`
+- ❌ **CGNTV South Korea (1080p)** — connection error: [Errno -5] No address associated with hostname  
+  `https://du35ivadp6cxj.cloudfront.net/out/v1/81781d23cbbf490990b2aa9181d4ce19/CGNWebLiveKR.m3u8`
 - ❌ **NTV** — connection error: timed out  
   `http://152.89.62.111:8080/nXyAiP3DNp/QgOuvocpGv/223012`
 - ❌ **NTV Ⓖ** — connection error: timed out  
