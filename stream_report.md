@@ -1,6 +1,6 @@
 # Stream Check Report
 
-Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
+Checked **3864** streams — **2690 working**, **1174 dead** (30.4% dead).
 
 ## Bhojpuri - Entertainment (12/12 working)
 - ✅ all working
@@ -12,21 +12,19 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
 ## Bhojpuri - Movies (3/3 working)
 - ✅ all working
 
-## English - Devotional (19/25 working)
-- ❌ **God Stands TV English** — empty response body  
+## English - Devotional (20/25 working)
+- ❌ **God Stands TV English** — connection error: timed out  
   `https://online.godstands.tv:5443/WebRTCApp/streams/EnglishStreaming.m3u8`
-- ❌ **God Stands Kids Club TV** — empty response body  
+- ❌ **God Stands Kids Club TV** — connection error: timed out  
   `https://online.godstands.tv:5443/WebRTCApp/streams/kidsenglish.m3u8`
-- ❌ **God Stands TV** — empty response body  
+- ❌ **God Stands TV** — connection error: timed out  
   `https://online.godstands.tv:5443/WebRTCApp/streams/mainlive.m3u8`
-- ❌ **NCIS: Los Angeles** — HTTP 429  
-  `https://jmp2.uk/plu-66a106c8a79dea0008aa5ef3.m3u8`
 - ❌ **TBN (1080p)** — HTTP 404  
   `https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/fCGf6ROk/live.isml/.m3u8`
 - ❌ **TBN Inspire (1080p)** — HTTP 404  
   `https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/yfFI83Xz/live.isml/.m3u8`
 
-## English - Entertainment (1531/2106 working)
+## English - Entertainment (1450/2106 working)
 - ❌ **Blue Sky** — got HTML/error page instead of stream  
   `https://www.youtube.com/channel/UCBuEruzW_f-Qpj_sABmuYSg/live`
 - ❌ **WION Ⓨ** — got HTML/error page instead of stream  
@@ -43,20 +41,20 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `http://92.114.85.87:8014/play/a004/index.m3u8`
 - ❌ **Fox (Poland) (576i) Ⓢ** — connection error: timed out  
   `http://92.114.85.87:8015/play/a00a/index.m3u8`
-- ❌ **Bloomberg TV US (1080p)** — connection error: [Errno -2] Name or service not known  
-  `https://bloomberg-bloomberg-3-br.samsung.wurl.tv/manifest/playlist.m3u8`
 - ❌ **CBS East (720p)** — connection error: [Errno -2] Name or service not known  
   `https://fl3.moveonjoy.com/CBS_News/index.m3u8`
+- ❌ **Bloomberg TV US (1080p)** — connection error: [Errno -2] Name or service not known  
+  `https://bloomberg-bloomberg-3-br.samsung.wurl.tv/manifest/playlist.m3u8`
 - ❌ **CNBC** — connection error: [Errno -2] Name or service not known  
   `https://fl3.moveonjoy.com/CNBC/index.m3u8`
 - ❌ **Fox Soul** — connection error: [Errno 111] Connection refused  
   `https://fl1.moveonjoy.com/FOX_SOUL/index.m3u8`
 - ❌ **FOX Business (1080p)** — HTTP 404  
   `http://41.205.93.154/FOXBUSINESS/index.m3u8`
-- ❌ **CGTN Español (1080p)** — timeout/os error: The read operation timed out  
-  `https://espanol-livews.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8`
 - ❌ **CNBC Indonesia** — connection error: _ssl.c:994: The handshake operation timed out  
   `https://live.cnbcindonesia.com/livecnbc/smil:cnbctv.smil/playlist.m3u8`
+- ❌ **CGTN Español (1080p)** — timeout/os error: The read operation timed out  
+  `https://espanol-livews.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8`
 - ❌ **CBS 22 South Bend IN (WSBT) (1080p)** — HTTP 500  
   `https://linear-693.frequency.stream/dist/stirr/693/hls/master/playlist.m3u8`
 - ❌ **CBS KCCI (720p)** — HTTP 404  
@@ -65,30 +63,38 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://viamotionhsi.netplus.ch/live/eds/cnbc/browser-HLS8/cnbc.m3u8`
 - ❌ **5 Cops** — HTTP 429  
   `https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8`
-- ❌ **7th Heaven NO** — HTTP 429  
-  `https://jmp2.uk/plu-6728ca75529ac9000830ab14.m3u8`
+- ❌ **7th Heaven** — HTTP 429  
+  `https://jmp2.uk/plu-6728cab6e482950008b76d8c.m3u8`
 - ❌ **7th Heaven DK** — HTTP 429  
   `https://jmp2.uk/plu-6728c9c85534bb0008b320a4.m3u8`
+- ❌ **7th Heaven NO** — HTTP 429  
+  `https://jmp2.uk/plu-6728ca75529ac9000830ab14.m3u8`
 - ❌ **50 Cent Action (720p)** — HTTP 429  
   `https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8`
+- ❌ **48 Hours CA** — HTTP 429  
+  `https://jmp2.uk/plu-62e925bc68d18a00077bb990.m3u8`
 - ❌ **60 Days In by A&E (1080p)** — HTTP 429  
   `https://jmp2.uk/stvp-USBD42000073E`
-- ❌ **90s Kids TV 2** — HTTP 429  
-  `https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8`
+- ❌ **80s Rewind** — HTTP 429  
+  `https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8`
 - ❌ **90's Kids** — HTTP 429  
   `https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8`
+- ❌ **90s Kids TV 2** — HTTP 429  
+  `https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8`
 - ❌ **90s Throwback** — HTTP 429  
   `https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8`
 - ❌ **2900 Happiness** — HTTP 429  
   `https://jmp2.uk/plu-6720bc6cdaad7f000872a6e2.m3u8`
+- ❌ **AXN Asia Vietnam (720p)** — HTTP 401  
+  `http://antm.dynu.net:14285/rtp/232.84.1.14:8058`
 - ❌ **Acapulco Shore US** — HTTP 429  
   `https://jmp2.uk/plu-64dab1f835425100080e1e7b.m3u8`
-- ❌ **Access 4 PAC (480p)** — HTTP 403  
-  `https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-16/live/stream-4/live.m3u8`
-- ❌ **ABC (1080p)** — HTTP 403  
-  `https://cache0.wonvt.st/live/01qdodh1lghijw0ls22qa/master.m3u8`
 - ❌ **Access 19 (1080p)** — HTTP 403  
   `https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8`
+- ❌ **ABC (1080p)** — HTTP 403  
+  `https://cache0.wonvt.st/live/01qdodh1lghijw0ls22qa/master.m3u8`
+- ❌ **Access 4 PAC (480p)** — HTTP 403  
+  `https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-16/live/stream-4/live.m3u8`
 - ❌ **Access Sacramento Channel 17** — HTTP 403  
   `https://reflect-access-sacramento.cablecast.tv/live-7/live/live.m3u8`
 - ❌ **Access Tuolumne (720p)** — HTTP 403  
@@ -97,48 +103,50 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://cloud.odysee.live/content/fe06b3cdc9412e359368b2455b6ea5e93856e382/master.m3u8`
 - ❌ **Afrique54 TV (720p)** — HTTP 404  
   `https://video1.getstreamhosting.com:1936/8318/8318/playlist.m3u8`
-- ❌ **America's Next Top Model** — HTTP 429  
-  `https://jmp2.uk/plu-68757c45759366af05b3b199.m3u8`
 - ❌ **America's Test Kitchen (720p)** — HTTP 429  
   `https://jmp2.uk/plu-5e84f54a82f05300080e6746.m3u8`
-- ❌ **Andromeda UK** — HTTP 429  
-  `https://jmp2.uk/plu-5e8db96bccae160007c71eec.m3u8`
-- ❌ **Aneflix Live (720p)** — timeout/os error: Remote end closed connection without response  
-  `https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv`
-- ❌ **AXN Asia Vietnam (720p)** — empty response body  
-  `http://antm.dynu.net:14285/rtp/232.84.1.14:8058`
 - ❌ **AnewZ TV** — HTTP 404  
   `http://svln.li/anewz.m3u8`
+- ❌ **Anime x HIDIVE** — HTTP 429  
+  `https://jmp2.uk/plu-6793eaa4bc03978b9bc63db1.m3u8`
 - ❌ **Anthony Bourdain: Parts Unknown** — HTTP 429  
   `https://jmp2.uk/plu-69173ce8abd4703b27f71d44.m3u8`
 - ❌ **AP TV (720p)** — HTTP 404  
   `https://59nyqg8elwap-hls-live.5centscdn.com/APTV/85c20905211659d143febd7c32592ee0.sdp/playlist.m3u8`
-- ❌ **Are You The One?** — HTTP 429  
-  `https://jmp2.uk/plu-61c0ac242bb0cf0007015f89.m3u8`
 - ❌ **Are You The One? DK** — HTTP 429  
   `https://jmp2.uk/plu-61c091c39863900007ac9e8f.m3u8`
+- ❌ **Are You The One?** — HTTP 429  
+  `https://jmp2.uk/plu-61c0ac242bb0cf0007015f89.m3u8`
+- ❌ **Are You The One? NO** — HTTP 429  
+  `https://jmp2.uk/plu-61c1db8ed6d97900076ea15c.m3u8`
 - ❌ **Asia TV (720p)** — connection error: [Errno -2] Name or service not known  
   `https://stream.asiatvnet.com/1/live/master.m3u8`
 - ❌ **ArubaTV +** — HTTP 404  
   `https://rtmpcontrol.com:1936/atvplus/ngrp:atvplus_all/playlist.m3u8`
+- ❌ **Auction Hunters (Germany) GB** — HTTP 429  
+  `https://jmp2.uk/plu-62ac50e92c48f900071444c9.m3u8`
+- ❌ **Auction Hunters (Sweden)** — HTTP 429  
+  `https://jmp2.uk/plu-62da7380478a5b0007e610d9.m3u8`
+- ❌ **Auction Hunters (Sweden) DK** — HTTP 429  
+  `https://jmp2.uk/plu-62da73c4ec46c000070f4cb1.m3u8`
+- ❌ **Auction Hunters (Sweden) NO** — HTTP 429  
+  `https://jmp2.uk/plu-62da7159ca8f220008032730.m3u8`
 - ❌ **AuroraTV (720p)** — HTTP 403  
   `https://reflect-aurora.cablecast.tv/live-8/live/live.m3u8`
-- ❌ **SkyShowtime 2** — timeout/os error: The read operation timed out  
-  `https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm`
-- ❌ **SkyShowtime 1** — timeout/os error: The read operation timed out  
-  `https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm`
 - ❌ **Avatar (Germany)** — HTTP 429  
   `https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8`
 - ❌ **Avatar (Sweden)** — HTTP 429  
   `https://jmp2.uk/plu-61c09b48d6d97900076e91c5.m3u8`
-- ❌ **aurLife HD (614p)** — HTTP 404  
-  `http://124.109.47.101/hls/stream1.m3u8`
 - ❌ **Awkward (Sweden)** — HTTP 429  
   `https://jmp2.uk/plu-61c0925c738ecd000882450a.m3u8`
 - ❌ **AXN CEE Romania** — got HTML/error page instead of stream  
   `https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8`
 - ❌ **AXN CEE Romania HD (1080i)** — HTTP 403  
   `http://92.83.151.161:8808/play/a049/index.m3u8`
+- ❌ **Bar Rescue** — HTTP 429  
+  `https://jmp2.uk/plu-60a3d889a5b3690008dc7fe8.m3u8`
+- ❌ **Bar Rescue CA** — HTTP 429  
+  `https://jmp2.uk/plu-655f2ee6c0fc88000877d26c.m3u8`
 - ❌ **Battlestar Galactica** — HTTP 429  
   `https://jmp2.uk/plu-69d7ebff029c431826bd328e.m3u8`
 - ❌ **BATV (480p)** — HTTP 403  
@@ -149,42 +157,44 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8`
 - ❌ **AXN CEE Bulgary** — connection error: timed out  
   `http://85.11.144.9:4222/AXN`
-- ❌ **Becker (Sweden) NO** — HTTP 429  
-  `https://jmp2.uk/plu-672e1634e482950008c759a5.m3u8`
 - ❌ **Bellator MMA** — HTTP 429  
   `https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8`
-- ❌ **Afaq TV** — timeout/os error: The read operation timed out  
-  `https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8`
+- ❌ **Best of Paradise Hotel: Kyssar & karlek** — HTTP 429  
+  `https://jmp2.uk/plu-65b1077e0d9ab40008245b20.m3u8`
 - ❌ **Best of Paradise Hotel: Finalveckan** — HTTP 429  
   `https://jmp2.uk/plu-65e97d41f7f0af0008da2543.m3u8`
-- ❌ **Best of Paradise Hotel: Skolveckan** — HTTP 429  
-  `https://jmp2.uk/plu-65e97cd118036500082ed0ce.m3u8`
 - ❌ **Best of Paradise Hotel: Pandoras Ask** — HTTP 429  
   `https://jmp2.uk/plu-65e97d760d456100082da660.m3u8`
+- ❌ **Best of Paradise Hotel: Skolveckan** — HTTP 429  
+  `https://jmp2.uk/plu-65e97cd118036500082ed0ce.m3u8`
+- ❌ **Best of The Drew Barrymore Show** — HTTP 429  
+  `https://jmp2.uk/plu-6310cbee5a8ad300070fdb7c.m3u8`
 - ❌ **BET** — HTTP 429  
   `https://jmp2.uk/plu-61c187ef1efe1b0007571711.m3u8`
 - ❌ **BET DK** — HTTP 429  
   `https://jmp2.uk/plu-61c1939b8929e40007ff6382.m3u8`
 - ❌ **BET NO** — HTTP 429  
   `https://jmp2.uk/plu-61dd5bf8db0b8e00080804ff.m3u8`
-- ❌ **ACW UG TV (480p)** — connection error: timed out  
-  `https://live.acwugtv.com/hls/stream.m3u8`
 - ❌ **BET Classics Pluto TV** — HTTP 429  
   `https://jmp2.uk/plu-60f85644a9493e0007a1f035.m3u8`
+- ❌ **BET Pluto TV** — HTTP 429  
+  `https://jmp2.uk/plu-5ca670f6593a5d78f0e85aed.m3u8`
+- ❌ **Afaq TV** — timeout/os error: The read operation timed out  
+  `https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8`
+- ❌ **ACW UG TV (480p)** — connection error: timed out  
+  `https://live.acwugtv.com/hls/stream.m3u8`
 - ❌ **BET Throwbacks** — HTTP 429  
   `https://jmp2.uk/plu-61326275b3c86a00078e4833.m3u8`
 - ❌ **BET Visionaries** — HTTP 429  
   `https://jmp2.uk/plu-663946c1b18d700008d9c168.m3u8`
-- ❌ **AMC Europe Romania (576i)** — timeout/os error: The read operation timed out  
-  `https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/amece/usergenrx3oq1ervvkr.m3u8`
 - ❌ **Beverly Hillbillies** — HTTP 429  
   `https://jmp2.uk/plu-5f7796e470510900070d4e3d.m3u8`
-- ❌ **Beyond Belief: Fact or Fiction** — HTTP 429  
-  `https://jmp2.uk/plu-611f85396abc84000738417b.m3u8`
 - ❌ **Beverly Hills 90210** — HTTP 429  
   `https://jmp2.uk/plu-5f4d83e0a382c00007bc02e7.m3u8`
 - ❌ **Beyond the Gates** — HTTP 429  
   `https://jmp2.uk/plu-687ff00ff6bc08130f16ab81.m3u8`
+- ❌ **Beyond Belief: Fact or Fiction** — HTTP 429  
+  `https://jmp2.uk/plu-611f85396abc84000738417b.m3u8`
 - ❌ **Big Brother** — HTTP 429  
   `https://jmp2.uk/plu-6661f11a41af6400080e90d8.m3u8`
 - ❌ **BIG Civic Channel (1080p)** — HTTP 403  
@@ -199,10 +209,10 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://jmp2.uk/plu-5e46fba0c43b0d00096e5ac1.m3u8`
 - ❌ **Blue Bloods** — HTTP 429  
   `https://jmp2.uk/plu-61b3b8c645b45d0007a9bb8d.m3u8`
-- ❌ **BNN Bloomberg** — HTTP 400  
-  `https://pe-ak-lp01a-9c9media.akamaized.net/live/News1BNNDigi/p/dash/00000001/1bba52dc66e4c68e/manifest.mpd`
 - ❌ **Boligkjop i blinde** — HTTP 429  
   `https://jmp2.uk/plu-63c6a1c46d126a000760b91c.m3u8`
+- ❌ **BNN Bloomberg** — HTTP 400  
+  `https://pe-ak-lp01a-9c9media.akamaized.net/live/News1BNNDigi/p/dash/00000001/1bba52dc66e4c68e/manifest.mpd`
 - ❌ **Boligkob i blinde** — HTTP 429  
   `https://jmp2.uk/plu-63c6a27a4faf1c0007b48f7b.m3u8`
 - ❌ **Bonanza** — HTTP 429  
@@ -213,46 +223,44 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://jmp2.uk/plu-66166989635c7500084105a2.m3u8`
 - ❌ **BPTV (360p)** — HTTP 403  
   `https://buenapark.cablecast.tv/live/stream-1/live.m3u8`
-- ❌ **Britain's Next Top Model** — HTTP 429  
-  `https://jmp2.uk/plu-67a09e5921af38000808900a.m3u8`
-- ❌ **ATL 26** — connection error: timed out  
-  `https://securestream11.champds.com/LIVE/AtlantaGALIVE/AtlantaGALIVE.m3u8`
-- ❌ **Britain's Next Top Model NO** — HTTP 429  
-  `https://jmp2.uk/plu-67a09e25c070cf00083c40fa.m3u8`
 - ❌ **Brevard Government Access TV (720p)** — HTTP 404  
   `https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/brevardfl/G2111_002/playlist.m3u8`
-- ❌ **Broad City DK** — HTTP 429  
-  `https://jmp2.uk/plu-65cba73611ced700082123bc.m3u8`
-- ❌ **Broad City** — HTTP 429  
-  `https://jmp2.uk/plu-65cba7b1ec452d0008acbed8.m3u8`
+- ❌ **ATL 26** — connection error: timed out  
+  `https://securestream11.champds.com/LIVE/AtlantaGALIVE/AtlantaGALIVE.m3u8`
 - ❌ **BTL TV (Netherlands) (1080p)** — HTTP 403  
   `https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8`
+- ❌ **aurLife HD (614p)** — connection error: timed out  
+  `http://124.109.47.101/hls/stream1.m3u8`
 - ❌ **Bull** — HTTP 429  
   `https://jmp2.uk/plu-6964b9e19bf57be1537fc7d7.m3u8`
-- ❌ **Bull DK** — HTTP 429  
-  `https://jmp2.uk/plu-6964b982ca459f9b939da8e6.m3u8`
-- ❌ **BX Culture (720p)** — HTTP 403  
-  `https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8`
-- ❌ **BX Arts (720p)** — HTTP 403  
-  `https://reflect-stream-bronxnet.cablecast.tv/live-19/live/stream-2/live.m3u8`
 - ❌ **Aviation TV (480p)** — connection error: timed out  
   `http://streamer02.nbo1.angani.co:1935/aviationtv/myStream/playlist.m3u8`
+- ❌ **Buying Blind Denmark** — HTTP 429  
+  `https://jmp2.uk/plu-63c6a7544faf1c0007b496d7.m3u8`
+- ❌ **BX Arts (720p)** — HTTP 403  
+  `https://reflect-stream-bronxnet.cablecast.tv/live-19/live/stream-2/live.m3u8`
+- ❌ **BX Culture (720p)** — HTTP 403  
+  `https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8`
 - ❌ **BX Inform (1080p)** — HTTP 403  
   `https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8`
 - ❌ **BX Inspire (720p)** — HTTP 403  
   `https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8`
 - ❌ **BX Omni (720p)** — HTTP 403  
   `https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8`
-- ❌ **Cagney & Lacey** — HTTP 429  
-  `https://jmp2.uk/plu-6960c5a906d76f50db2816dc.m3u8`
+- ❌ **Camp Kulinaris NO** — HTTP 429  
+  `https://jmp2.uk/plu-61c1dce2fb9ae40007d0ac15.m3u8`
 - ❌ **Camp Kulinaris** — HTTP 429  
   `https://jmp2.uk/plu-6400bf66dff38e00083f4ee8.m3u8`
+- ❌ **Car Chase (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-65244c403fd33c0008ffff31.m3u8`
+- ❌ **Caroline in the City NO** — HTTP 429  
+  `https://jmp2.uk/plu-66a7aac9d512590008ab2dcb.m3u8`
 - ❌ **Caroline in the City DK** — HTTP 429  
   `https://jmp2.uk/plu-66a7aa44cd0d31000843942b.m3u8`
+- ❌ **Caroline in the City** — HTTP 429  
+  `https://jmp2.uk/plu-66a7ab4dcd0d3100084395b4.m3u8`
 - ❌ **CBC Television CBOT-DT** — HTTP 503  
   `http://204.15.194.229:5004/auto/v5.1`
-- ❌ **Cartoon Network Asia Vietnam (720p)** — HTTP 401  
-  `http://antm.dynu.net:14285/rtp/232.84.1.16:8070`
 - ❌ **CCX1 (1080p)** — HTTP 403  
   `http://reflect-ccx.cablecast.tv/live-9/live/stream-1/live.m3u8`
 - ❌ **CGTV (720p)** — HTTP 403  
@@ -267,14 +275,16 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://jmp2.uk/plu-65e976ad0d456100082d9b74.m3u8`
 - ❌ **Chappelle's Show NO** — HTTP 429  
   `https://jmp2.uk/plu-65e977a618036500082ec972.m3u8`
-- ❌ **Charterfeber** — HTTP 429  
-  `https://jmp2.uk/plu-61c1dda0fe470d00080f85b8.m3u8`
 - ❌ **Channel S (720p)** — HTTP 404  
   `https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8`
+- ❌ **Charterfeber** — HTTP 429  
+  `https://jmp2.uk/plu-61c1dda0fe470d00080f85b8.m3u8`
 - ❌ **Channels TV** — HTTP 403  
   `https://cs2.push2stream.com/CHANNELSTV-DVR/playlist.m3u8`
-- ❌ **Cine aventura** — HTTP 429  
-  `https://jmp2.uk/plu-60fb2f47c133270007327375.m3u8`
+- ❌ **Cheers** — HTTP 429  
+  `https://jmp2.uk/plu-62bdb7f0db2eb30007376d4d.m3u8`
+- ❌ **Cheers + Frasier** — HTTP 429  
+  `https://jmp2.uk/plu-66ba495ffe11e5000881f049.m3u8`
 - ❌ **City of Loveland TV (1080p)** — HTTP 403  
   `https://reflect-cityofloveland-co.cablecast.tv/live-3/live/live.m3u8`
 - ❌ **City of Monroe Government Channel (1280p)** — HTTP 403  
@@ -285,14 +295,14 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://whittier.cablecast.tv/live/stream-1/live.m3u8`
 - ❌ **Classic TV Comedy** — HTTP 429  
   `https://jmp2.uk/plu-5f15e32b297f96000768f928.m3u8`
-- ❌ **Classic TV: Families CA** — HTTP 429  
-  `https://jmp2.uk/plu-62e91af00c43540007f2bb43.m3u8`
 - ❌ **Classic TV Crime Drama** — HTTP 429  
   `https://jmp2.uk/plu-61325c4f982acd000723287e.m3u8`
-- ❌ **Classica (720p)** — HTTP 429  
-  `https://jmp2.uk/plu-5f779951372da90007fd45e8.m3u8`
+- ❌ **Classic TV Drama** — HTTP 429  
+  `https://jmp2.uk/plu-5f15e3cccf49290007053c67.m3u8`
 - ❌ **Classic TV: Families** — HTTP 429  
   `https://jmp2.uk/plu-61325d18f5166c00081b84e0.m3u8`
+- ❌ **Classica (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-5f779951372da90007fd45e8.m3u8`
 - ❌ **Cloudflare TV (720p)** — HTTP 403  
   `https://cloudflare.tv/hls/live.m3u8`
 - ❌ **cLoveworld TV (480p)** — HTTP 400  
@@ -305,72 +315,84 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-3/live.m3u8`
 - ❌ **CMT Equal Play (720p)** — HTTP 429  
   `https://jmp2.uk/plu-5f68f53eb1e5800007390bf8.m3u8`
-- ❌ **Collier TV (720p)** — HTTP 403  
-  `https://reflect-collier-countyboc.cablecast.tv/live-4/live/stream-1/live.m3u8`
 - ❌ **Comedy Central (Sweden)** — HTTP 429  
   `https://jmp2.uk/plu-61c0b550e0d3a700072b6a2a.m3u8`
+- ❌ **Collier TV (720p)** — HTTP 403  
+  `https://reflect-collier-countyboc.cablecast.tv/live-4/live/stream-1/live.m3u8`
+- ❌ **Comedy Central (Sweden) DK (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-61c0989431084d0007eab12d.m3u8`
+- ❌ **Cartoon Network Asia Vietnam (720p)** — empty response body  
+  `http://antm.dynu.net:14285/rtp/232.84.1.16:8070`
 - ❌ **Comedy Central (United States) CA** — HTTP 429  
   `https://jmp2.uk/plu-64f8a408bd341e000818fcda.m3u8`
+- ❌ **Comedy Central Animation** — HTTP 429  
+  `https://jmp2.uk/plu-64f8a949f5b5e4000862467c.m3u8`
 - ❌ **Comedy Central Pluto TV** — HTTP 429  
   `https://jmp2.uk/plu-5ca671f215a62078d2ec0abf.m3u8`
 - ❌ **Comedy Central Roast** — HTTP 429  
   `https://jmp2.uk/plu-6641fd41b18d700008e7e2b8.m3u8`
-- ❌ **Comedy Central Animation** — HTTP 429  
-  `https://jmp2.uk/plu-64f8a949f5b5e4000862467c.m3u8`
-- ❌ **Community 12TV (720p)** — HTTP 404  
-  `https://lin10.isilive.ca/live/gainesville/live/index.m3u8`
 - ❌ **Concord TV (720p)** — HTTP 403  
   `https://concordca.cablecast.tv/live/stream-2/live.m3u8`
+- ❌ **Community 12TV (720p)** — HTTP 404  
+  `https://lin10.isilive.ca/live/gainesville/live/index.m3u8`
+- ❌ **CNBC Asia HD (1080p)** — HTTP 502  
+  `https://freem3u.xyz/api/live/play.m3u8?vid=9855`
 - ❌ **Cops** — HTTP 429  
   `https://jmp2.uk/plu-6400bc50953da40008b94668.m3u8`
 - ❌ **COStv (1080p)** — HTTP 403  
   `https://irctv.cablecast.tv/live/stream-1/live.m3u8`
-- ❌ **CNBC Asia HD (1080p)** — HTTP 502  
-  `https://freem3u.xyz/api/live/play.m3u8?vid=9855`
 - ❌ **CPAC English (720p)** — HTTP 503  
   `https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8`
+- ❌ **CreaTV Channel 30 (720p)** — HTTP 403  
+  `https://reflect-creatv.cablecast.tv/live-16/live/stream-3/live.m3u8`
+- ❌ **CreaTV Channel 27 (720p)** — HTTP 403  
+  `https://reflect-creatv.cablecast.tv/live-19/live/stream-4/live.m3u8`
 - ❌ **CreaTV Channel 28 (720p)** — HTTP 403  
   `https://reflect-creatv.cablecast.tv/live-14/live/stream-2/live.m3u8`
 - ❌ **CreaTV Channel 15 (720p)** — HTTP 403  
   `https://reflect-creatv.cablecast.tv/live-13/live/stream-1/live.m3u8`
-- ❌ **CreaTV Channel 27 (720p)** — HTTP 403  
-  `https://reflect-creatv.cablecast.tv/live-19/live/stream-4/live.m3u8`
-- ❌ **CreaTV Channel 30 (720p)** — HTTP 403  
-  `https://reflect-creatv.cablecast.tv/live-16/live/stream-3/live.m3u8`
 - ❌ **Crimenes Imperfectos** — HTTP 429  
   `https://jmp2.uk/plu-5e94cd036cc69d0007e8a1ba.m3u8`
+- ❌ **Crunchyroll (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8`
 - ❌ **CSI** — HTTP 429  
   `https://jmp2.uk/plu-5efbd29e4aa26700076c0d06.m3u8`
 - ❌ **CSI: Crime Scene Investigation** — HTTP 429  
   `https://jmp2.uk/plu-6304f8d5ffb61000071ab478.m3u8`
-- ❌ **CSI: NY** — HTTP 429  
-  `https://jmp2.uk/plu-62f54c6439183b000769fb8f.m3u8`
 - ❌ **CSI: Miami** — HTTP 429  
   `https://jmp2.uk/plu-62f54c11b3af68000702c304.m3u8`
-- ❌ **Dating Naked UK** — HTTP 429  
-  `https://jmp2.uk/plu-692edd6bdb8695f63e14f3b9.m3u8`
+- ❌ **CSI: NY** — HTTP 429  
+  `https://jmp2.uk/plu-62f54c6439183b000769fb8f.m3u8`
+- ❌ **Dallas Cowboys Cheerleaders DK** — HTTP 429  
+  `https://jmp2.uk/plu-64e87c6b28cec700088ceb55.m3u8`
+- ❌ **Dallas Cowboys Cheerleaders NO** — HTTP 429  
+  `https://jmp2.uk/plu-64e77016324d190008291c13.m3u8`
+- ❌ **Dallas Cowboys Cheerleaders** — HTTP 429  
+  `https://jmp2.uk/plu-64e7715c4c5ed800081230e4.m3u8`
+- ❌ **DCC: Making the Team** — HTTP 429  
+  `https://jmp2.uk/plu-5d40855b3fb0855028c99b6f.m3u8`
+- ❌ **BTB Info (1080p)** — connection error: timed out  
+  `https://emisja2.btb.j00r.us/iptv/session/4/live.m3u8`
 - ❌ **CTB Perth (720p)** — HTTP 400  
   `https://live.ctbperth.net.au/hls/0/stream.m3u8`
 - ❌ **DanceTV EDM Mainstage (1080p)** — HTTP 404  
   `https://mbit1.worldcast.tv/dancetelevisionseven/multibit.m3u8`
-- ❌ **Detroit Channel 68 (720p)** — HTTP 403  
-  `https://reflect-detroit-vod.cablecast.tv/live-10/live/stream-5/live.m3u8`
-- ❌ **Detroit Channel 22 (720p)** — HTTP 403  
-  `https://reflect-detroit-vod.cablecast.tv/live-3/live/stream-3/live.m3u8`
-- ❌ **Detroit Channel 21 (720p)** — HTTP 403  
-  `https://reflect-detroit-vod.cablecast.tv/live-9/live/stream-4/live.m3u8`
 - ❌ **DanceTV Minimal Tech (1080p)** — HTTP 404  
   `https://mbit1.worldcast.tv/dancetelevisionsix/multibit.m3u8`
+- ❌ **Detroit Channel 21 (720p)** — HTTP 403  
+  `https://reflect-detroit-vod.cablecast.tv/live-9/live/stream-4/live.m3u8`
+- ❌ **Detroit Channel 22 (720p)** — HTTP 403  
+  `https://reflect-detroit-vod.cablecast.tv/live-3/live/stream-3/live.m3u8`
+- ❌ **Detroit Channel 68 (720p)** — HTTP 403  
+  `https://reflect-detroit-vod.cablecast.tv/live-10/live/stream-5/live.m3u8`
 - ❌ **Detroit Channel 10 (720p)** — HTTP 403  
   `https://reflect-detroit-vod.cablecast.tv/live-2/live/stream-6/live.m3u8`
-- ❌ **BTB Info (1080p)** — connection error: timed out  
-  `https://emisja2.btb.j00r.us/iptv/session/4/live.m3u8`
 - ❌ **Distrito Comedia (1080p)** — HTTP 400  
   `http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8`
-- ❌ **Dog the Bounty Hunter (720p)** — HTTP 429  
-  `https://jmp2.uk/plu-6540fee72cf13100085d5a18.m3u8`
 - ❌ **Doc Martin** — HTTP 429  
   `https://jmp2.uk/plu-62e922f6675f71000736db3b.m3u8`
+- ❌ **Dog the Bounty Hunter (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-6540fee72cf13100085d5a18.m3u8`
 - ❌ **Dora TV** — HTTP 429  
   `https://jmp2.uk/plu-62e951258a26d40007b3034c.m3u8`
 - ❌ **ducktv (720p)** — HTTP 429  
@@ -381,8 +403,16 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://stream.ads.ottera.tv/playlist.m3u8?network_id=1544`
 - ❌ **Escambia County TV (720p)** — HTTP 404  
   `https://cpcdn.azureedge.net/ESCAMBIACOFLLIVE1/ESCAMBIACOFLLIVE1/playlist.m3u8`
+- ❌ **Da Vinci Asia Vietnam (1080p)** — HTTP 403  
+  `https://vmttv.dpdns.org/tv360?id=davinci-hd`
+- ❌ **Eventyrlig Oppussing** — HTTP 429  
+  `https://jmp2.uk/plu-61c1de93244e500007581d69.m3u8`
 - ❌ **City 41 (576p)** — connection error: timed out  
   `http://163.61.227.29:8000/play/a02r/index.m3u8`
+- ❌ **Fairground AI Creator TV (1080p)** — HTTP 429  
+  `https://jmp2.uk/rok-b484db42f3d31b6dc2f604d453c694a0.m3u8`
+- ❌ **Familien fra Bryggen** — HTTP 429  
+  `https://jmp2.uk/plu-61c19c8c9863900007acaa57.m3u8`
 - ❌ **FBI Files** — HTTP 429  
   `https://jmp2.uk/plu-62bdaa32a1b2fd00076693e8.m3u8`
 - ❌ **FBoy Island** — HTTP 429  
@@ -397,52 +427,58 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://jmp2.uk/plu-65775af3b3801200084a3aa4.m3u8`
 - ❌ **Fight Network (1080p)** — HTTP 504  
   `https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8`
-- ❌ **Da Vinci Asia Vietnam (1080p)** — HTTP 404  
-  `https://vmttv.dpdns.org/tv360?id=davinci-hd`
+- ❌ **Flicks of Fury** — HTTP 429  
+  `https://jmp2.uk/plu-58e55b14ad8e9c364d55f717.m3u8`
 - ❌ **For laekker til love** — HTTP 429  
   `https://jmp2.uk/plu-6272511cb389bb0007b30b09.m3u8`
 - ❌ **Forsidefruer** — HTTP 429  
   `https://jmp2.uk/plu-61c19dcefbb4b50007d242e1.m3u8`
+- ❌ **Forever Kids** — HTTP 429  
+  `https://jmp2.uk/plu-56171fafada51f8004c4b40f.m3u8`
 - ❌ **Frasier** — HTTP 429  
   `https://jmp2.uk/plu-62f4f90e39183b000769f12b.m3u8`
-- ❌ **Crime and Evidence (720p)** — connection error: timed out  
-  `https://afxporigin.telemedia.co.za/afxp/abr_crimeandevidence/playlist.m3u8`
+- ❌ **Fortis TV** — HTTP 502  
+  `https://stream.fortistv.com/hls/fortis-news/index.m3u8`
 - ❌ **Fox Business Network (576p)** — HTTP 404  
   `https://tvsen6.aynaott.com/foxbusiness/index.m3u8`
+- ❌ **Frusna Vagar** — HTTP 429  
+  `https://jmp2.uk/plu-61c19099bf8c520007a93cff.m3u8`
+- ❌ **Crime and Evidence (720p)** — connection error: timed out  
+  `https://afxporigin.telemedia.co.za/afxp/abr_crimeandevidence/playlist.m3u8`
+- ❌ **Funny AF** — HTTP 429  
+  `https://jmp2.uk/plu-580e87ff497c73ba2f321dd3.m3u8`
 - ❌ **G10TV (1080p)** — HTTP 403  
   `https://reflect-jacksonville.cablecast.tv/live-8/live/live.m3u8`
+- ❌ **Garfield and Friends** — HTTP 429  
+  `https://jmp2.uk/plu-677f927554f43dad4b3258aa.m3u8`
 - ❌ **FYI (1080p)** — HTTP 503  
   `https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NjUiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjIxN18xODFfOTVfMTMyXzEzMzkiLCJ0cyI6MTc5NjkzMzM0NTkwMH0`
 - ❌ **GCO.tv (1080p)** — HTTP 403  
   `https://reflect-golden-co.cablecast.tv/live-3/live/live.m3u8`
-- ❌ **Disney Channel (Japan)** — connection error: timed out  
-  `http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun`
-- ❌ **Ghost Dimension** — HTTP 429  
-  `https://jmp2.uk/plu-619e1bb3e9af5a0007f235ad.m3u8`
 - ❌ **Gex TV (1080p)** — connection error: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)  
   `https://live20.bozztv.com/akamaissh101/ssh101/gextvaccess/playlist.m3u8`
-- ❌ **Disney Junior (Romania) (576i)** — timeout/os error: The read operation timed out  
-  `https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8`
+- ❌ **Ghost Dimension** — HTTP 429  
+  `https://jmp2.uk/plu-619e1bb3e9af5a0007f235ad.m3u8`
+- ❌ **Disney Channel (Japan)** — connection error: timed out  
+  `http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun`
 - ❌ **Disney Channel EMEA (576p)** — timeout/os error: timed out  
   `http://5.57.74.130/Disney/index.m3u8`
-- ❌ **Giggle Mug (576p)** — HTTP 404  
-  `https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8`
 - ❌ **GNF TV (576p)** — HTTP 404  
   `https://oqgdrb8my4rm-hls-live.5centscdn.com/GNF02/bcea197d8b00f79cb716c6288a861000.sdp/playlist.m3u8`
-- ❌ **DreamWorks Channel Asia (1080p)** — timeout/os error: The read operation timed out  
-  `https://cdn12.178.indevs.in/163189/dreamworks`
+- ❌ **Giggle Mug (576p)** — HTTP 404  
+  `https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8`
 - ❌ **Gordon Ramsay's Hell's Kitchen** — HTTP 429  
   `https://jmp2.uk/plu-62ea45010d0611000839868c.m3u8`
+- ❌ **DreamWorks Channel Asia (1080p)** — timeout/os error: The read operation timed out  
+  `https://cdn12.178.indevs.in/163189/dreamworks`
 - ❌ **GTV (Ghana) (540p)** — HTTP 403  
   `https://g2qd3exjy7an-hls-live.5centscdn.com/gtvghana/ghanaweb.stream/playlist.m3u8`
-- ❌ **Gunsmoke** — HTTP 429  
-  `https://jmp2.uk/plu-60f75771dfc72a00071fd0e0.m3u8`
 - ❌ **Gugudde TV (480p)** — HTTP 404  
   `https://jk3lzqq4lw79-hls-live.5centscdn.com/gugudde/c9a1fdac6e082dd89e7173244f34d7b3.sdp/chunks.m3u8`
 - ❌ **Great Commission TV** — HTTP 404  
   `https://stream-server9-jupiter.muxlive.com/hls/gctvghana/index.m3u8`
-- ❌ **Gustav & Linse pa udebane** — HTTP 429  
-  `https://jmp2.uk/plu-69c290eeed1b1f1acb446dd8.m3u8`
+- ❌ **Happy Days** — HTTP 429  
+  `https://jmp2.uk/plu-5f7794162a4559000781fc12.m3u8`
 - ❌ **English Class (1080p)** — connection error: timed out  
   `http://31.148.48.15/English_club_TV_HD/index.m3u8`
 - ❌ **Europa Europa (1080p)** — connection error: timed out  
@@ -457,164 +493,194 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8`
 - ❌ **HBO Signature Latin America** — HTTP 403  
   `https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8`
-- ❌ **FGTV (United States)** — connection error: timed out  
-  `https://securestream11.champds.com/LIVE/FultonCoGALIVE/FultonCoGALIVE.m3u8`
+- ❌ **Highway to Heaven** — HTTP 429  
+  `https://jmp2.uk/plu-68bff9a63efb41cd97562e46.m3u8`
+- ❌ **Hogan's Heroes** — HTTP 429  
+  `https://jmp2.uk/plu-68939e206727ec919bb39061.m3u8`
 - ❌ **HGTV Asia (1080p)** — HTTP 502  
   `https://freem3u.xyz/api/live/play.m3u8?vid=99`
+- ❌ **Hogspanning** — HTTP 429  
+  `https://jmp2.uk/plu-6537abf42cf1310008441686.m3u8`
+- ❌ **FGTV (United States)** — connection error: timed out  
+  `https://securestream11.champds.com/LIVE/FultonCoGALIVE/FultonCoGALIVE.m3u8`
 - ❌ **Hope4Life TV (720p)** — HTTP 404  
   `http://144.217.14.88/hls/hope4life.m3u8`
 - ❌ **Hope Channel Australia (1080p)** — empty response body  
   `https://videodelivery.net/9fb3596948ddf463fde0ec4b85625b24/manifest/video.m3u8`
+- ❌ **Hot Bench (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-6036e6e7ac69c400072afca2.m3u8`
 - ❌ **Hope Channel Ghana (480p)** — empty response body  
   `https://videodelivery.net/dfbdca87f2a6291aa4fdc8fe3290769b/manifest/video.m3u8`
 - ❌ **House of Lies** — HTTP 429  
   `https://jmp2.uk/plu-693ae6bf0ddf7d2a40b7fd35.m3u8`
-- ❌ **Food Network (Romania) (576i)** — timeout/os error: The read operation timed out  
-  `https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8`
+- ❌ **House of Lies NO** — HTTP 429  
+  `https://jmp2.uk/plu-693ae65fab5959c036fa6c1e.m3u8`
+- ❌ **House of Lies DK** — HTTP 429  
+  `https://jmp2.uk/plu-693ae62a43fe00a023e76e0d.m3u8`
 - ❌ **I Love Lucy** — HTTP 429  
   `https://jmp2.uk/plu-634f3011f4fff20007431641.m3u8`
+- ❌ **I Love Lucy CA** — HTTP 429  
+  `https://jmp2.uk/plu-63a2f1dda0d69700078b7cba.m3u8`
 - ❌ **iCarly SD** — HTTP 429  
   `https://jmp2.uk/plu-6450209d939a5900084dba1d.m3u8`
 - ❌ **Hype Visual Radio (1080p)** — HTTP 404  
   `https://streammix.alsolnet.com/hyperadio/live/playlist.m3u8`
 - ❌ **Ink Master** — HTTP 429  
   `https://jmp2.uk/plu-60807fd5db701400078219c2.m3u8`
-- ❌ **Ink Master CA** — HTTP 429  
-  `https://jmp2.uk/plu-655f2d713944b60008bc7e90.m3u8`
-- ❌ **CTV 2 Atlantic (720p)** — connection error: timed out  
-  `http://stream.cammonitorplus.net/1731/index.m3u8`
-- ❌ **CTV (Canada) CFTO-DT (720p)** — connection error: timed out  
-  `http://stream.cammonitorplus.net/1712/index.m3u8`
-- ❌ **Investiga US** — HTTP 429  
-  `https://jmp2.uk/plu-5cf96b8f4f1ca3f0629f4bf1.m3u8`
 - ❌ **Iron Chef** — HTTP 429  
   `https://jmp2.uk/plu-682b385876963fba9abf0f26.m3u8`
 - ❌ **Iris HD (1080p)** — HTTP 403  
   `https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8`
-- ❌ **JAG** — HTTP 429  
-  `https://jmp2.uk/plu-66a105f4a79dea0008aa5e0f.m3u8`
-- ❌ **Jersey Shore** — HTTP 429  
-  `https://jmp2.uk/plu-609bfa51fbecc1000733152e.m3u8`
-- ❌ **Jersey Shore Family Vacation** — HTTP 429  
-  `https://jmp2.uk/plu-6728c8b45534bb0008b31f35.m3u8`
-- ❌ **Jersey Shore Family Vacation DK** — HTTP 429  
-  `https://jmp2.uk/plu-6728c831c7626f0008b28127.m3u8`
+- ❌ **CTV 2 Atlantic (720p)** — connection error: timed out  
+  `http://stream.cammonitorplus.net/1731/index.m3u8`
+- ❌ **CTV (Canada) CFTO-DT (720p)** — connection error: timed out  
+  `http://stream.cammonitorplus.net/1712/index.m3u8`
 - ❌ **Iran Press** — connection error: [Errno -2] Name or service not known  
   `https://live.presstv.ir/hls/presstv_5_482/index.m3u8`
+- ❌ **Judge Judy (Germany)** — HTTP 429  
+  `https://jmp2.uk/plu-622f498d119b4c000719c0b7.m3u8`
 - ❌ **Judge Judy (Sweden)** — HTTP 429  
   `https://jmp2.uk/plu-6380c4ab81c8d2000790fbf3.m3u8`
+- ❌ **Judge Judy (Sweden) DK** — HTTP 429  
+  `https://jmp2.uk/plu-6380c36389eccc000858c50f.m3u8`
+- ❌ **Judge Judy (Sweden) NO** — HTTP 429  
+  `https://jmp2.uk/plu-6380c428dd0f47000799907c.m3u8`
+- ❌ **Kaloopy TV (1080p)** — HTTP 400  
+  `https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPY/index.m3u8`
 - ❌ **Gillette Public Access Television Channel 189** — connection error: timed out  
   `https://securestream11.champds.com/LIVE/GilletteWYLIVE3/GilletteWYLIVE3.m3u8`
 - ❌ **Gillette Public Access Television Channel 190** — connection error: timed out  
   `https://securestream11.champds.com/LIVE/GilletteWYLIVE/GilletteWYLIVE.m3u8`
 - ❌ **Gillette Public Access Television Channel 192** — connection error: timed out  
   `https://securestream11.champds.com/LIVE/GilletteWYLIVE2/GilletteWYLIVE2.m3u8`
-- ❌ **Kaloopy TV (1080p)** — HTTP 400  
-  `https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPY/index.m3u8`
 - ❌ **KBRI-8 (720p)** — HTTP 403  
   `https://brightonco.cablecast.tv/live-4/live/live.m3u8`
 - ❌ **KBEV (1080p)** — HTTP 403  
   `https://s3-us-west-2.amazonaws.com/beverly-hills-high-school.castus-vod/live/ch1/video.m3u8`
 - ❌ **KCAT (1080p)** — HTTP 403  
   `https://reflect-kcat-live.cablecast.tv/live-2/live/live.m3u8`
+- ❌ **Key & Peele** — HTTP 429  
+  `https://jmp2.uk/plu-65cba798d77d450008d056e5.m3u8`
 - ❌ **Key & Peele DK** — HTTP 429  
   `https://jmp2.uk/plu-65cba715dc10a40008034917.m3u8`
+- ❌ **Key & Peele NO** — HTTP 429  
+  `https://jmp2.uk/plu-65cba7573ba51e00084d76e1.m3u8`
 - ❌ **Klovn** — HTTP 429  
   `https://jmp2.uk/plu-65a63ff00d9ab400080b101c.m3u8`
-- ❌ **Koch'en pa toppen** — HTTP 429  
-  `https://jmp2.uk/plu-660d667519ca71000849a1e1.m3u8`
 - ❌ **Kingsview TV (1080p)** — HTTP 503  
   `https://j78dp6reyq5r-hls-live.5centscdn.com/4896_push_1963_001/00cb1f2e4ff89048f2e77e26940c00e6.sdp/playlist.m3u8`
+- ❌ **Koch'en pa toppen** — HTTP 429  
+  `https://jmp2.uk/plu-660d667519ca71000849a1e1.m3u8`
 - ❌ **KIX (1080p)** — HTTP 502  
   `https://freem3u.xyz/api/live/play.m3u8?vid=9901`
 - ❌ **KSTV Uganda** — HTTP 404  
   `https://live.esteem.africa/kstv/hls/0/stream.m3u8`
-- ❌ **LA36 (1080p)** — HTTP 403  
-  `https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/live.m3u8`
 - ❌ **LA CityView 35 (1080p)** — HTTP 403  
   `https://reflect-losangeles.cablecast.tv/live-3/live/live.m3u8`
+- ❌ **LA36 (1080p)** — HTTP 403  
+  `https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/live.m3u8`
 - ❌ **LakeFront TV (720p)** — HTTP 403  
   `https://reflect-lakefront-leesburgflorida.cablecast.tv/live-6/live/live.m3u8`
-- ❌ **Langt fra Bryggen** — HTTP 429  
-  `https://jmp2.uk/plu-654a3fe6986ad20008a42add.m3u8`
 - ❌ **Lakewood Channel 8 (720p)** — HTTP 404  
   `https://live8fd.lakewood.org/live-2/live/live.m3u8`
 - ❌ **Legislative Assembly TV Nunavut** — connection error: [Errno -2] Name or service not known  
   `http://temp2.isilive.ca/live/nunavut/live-eng/index.m3u8`
 - ❌ **LEGO Kids TV** — HTTP 429  
   `https://jmp2.uk/plu-60fb01a24795a6000762fe83.m3u8`
-- ❌ **HSTV (720p)** — HTTP 504  
-  `https://live.castmaxcloud.com/live/hstv.m3u8`
-- ❌ **Laff (576p)** — HTTP 404  
-  `https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8`
 - ❌ **Lex TV (720p)** — HTTP 404  
   `https://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/lfucg/G0264_005/playlist.m3u8`
-- ❌ **Little Stars Universe** — HTTP 429  
-  `https://jmp2.uk/plu-51c75f7bb6f26ba1cd00002f.m3u8`
 - ❌ **Little Guyana TV (1080p)** — HTTP 404  
   `https://video1.getstreamhosting.com:1936/8122/8122/playlist.m3u8`
+- ❌ **Laff (576p)** — HTTP 404  
+  `https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8`
+- ❌ **HSTV (720p)** — timeout/os error: The read operation timed out  
+  `https://live.castmaxcloud.com/live/hstv.m3u8`
 - ❌ **Littleton 8 TV (1080p)** — HTTP 404  
   `https://ch8.littletongov.org/live-2/live/live.m3u8`
 - ❌ **Living Faith TV (540p)** — HTTP 404  
   `https://cdn-unified-hls.streamspot.com/ingest1/0b5c0f18e9/playlist.m3u8?origin=1`
 - ❌ **LLBN His Light (720p)** — HTTP 404  
   `https://brightstar-hislight-pull-secure.akamaized.net/brightstarhislight/stream.m3u8`
+- ❌ **Logo Pluto TV** — HTTP 429  
+  `https://jmp2.uk/plu-5ce5a8954311f992edbe1da2.m3u8`
+- ❌ **Lixdof TV (720p)** — HTTP 404  
+  `https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8`
 - ❌ **Lost Cartoon Treasures (480p)** — HTTP 404  
   `https://playout.vidiyo.com/api/v1/streams/5102dc262c0f002feeae12cb460b930e92c05996e6aab9a08d48a72b103759df/playlist/480p.m3u8`
+- ❌ **Love & Hip Hop** — HTTP 429  
+  `https://jmp2.uk/plu-5d51ddf0369acdb278dfb05e.m3u8`
+- ❌ **Love Nature (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8`
 - ❌ **Lindell TV (720p)** — HTTP 404  
   `https://rumble.com/live-hls/6v67mu/playlist.m3u8`
+- ❌ **Luksusfaelden** — HTTP 429  
+  `https://jmp2.uk/plu-61c19b7785706b00072d421a.m3u8`
 - ❌ **Luksusfellen** — HTTP 429  
   `https://jmp2.uk/plu-61c1e060197fe600073c1ffb.m3u8`
+- ❌ **Luksusfellen Sverige** — HTTP 429  
+  `https://jmp2.uk/plu-61c1e0f1d6d97900076ea16f.m3u8`
+- ❌ **Lyxfallan Danmark** — HTTP 429  
+  `https://jmp2.uk/plu-61c19165decece0007e9b2f3.m3u8`
 - ❌ **Lucas & Friends** — HTTP 404  
   `https://app.viloud.tv/hls/channel/01e3b17a3605b7c0389411ae3d5dfd6e.m3u8`
+- ❌ **Man with a Plan** — HTTP 429  
+  `https://jmp2.uk/plu-6825efbb9eed174f7ffbe5b0.m3u8`
 - ❌ **M Entertainment Channel (720p)** — HTTP 404  
   `https://mmtvs.exliatycl.online/mchannel/stream.m3u8`
+- ❌ **Man with a Plan DK** — HTTP 429  
+  `https://jmp2.uk/plu-678f88bb272ded16b1558c5e.m3u8`
+- ❌ **Man with a Plan NO** — HTTP 429  
+  `https://jmp2.uk/plu-6825eeeeb19ce6d4a34ebb2a.m3u8`
 - ❌ **Married with Children** — HTTP 429  
   `https://jmp2.uk/plu-66bb3212fe11e5000883ea6b.m3u8`
 - ❌ **Mas adrenalina** — HTTP 429  
   `https://jmp2.uk/plu-687fea9a4fa995eff284a1c8.m3u8`
 - ❌ **MasterChef Danmarks storste madtalenter** — HTTP 429  
   `https://jmp2.uk/plu-61c19edbf535220007075c4e.m3u8`
+- ❌ **Matlock** — HTTP 429  
+  `https://jmp2.uk/plu-60f754f98185580007eb0754.m3u8`
 - ❌ **Matlock CA** — HTTP 429  
   `https://jmp2.uk/plu-63da365f60bc8f0008a50f44.m3u8`
 - ❌ **Maldives TV (720p)** — HTTP 403  
   `https://lana.psm.mv/live/mtv.m3u8`
-- ❌ **MBC Loud** — HTTP 403  
-  `https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8`
 - ❌ **Master's TV (720p)** — timeout/os error: Remote end closed connection without response  
   `https://mn-nl.mncdn.com/commectv_live/masterstv/index.m3u8`
+- ❌ **MBC Loud** — HTTP 403  
+  `https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8`
+- ❌ **Fox West (720p)** — connection error: timed out  
+  `http://stream.cammonitorplus.net/1799/index.m3u8`
 - ❌ **Med kniven for struben** — HTTP 429  
   `https://jmp2.uk/plu-63e3b33e8795f300087e6a46.m3u8`
 - ❌ **Medium (Sweden)** — HTTP 429  
   `https://jmp2.uk/plu-68f0f642a25ba0aab3e64e66.m3u8`
 - ❌ **Medium (Sweden) DK** — HTTP 429  
   `https://jmp2.uk/plu-68f0f54ca362b63a8df4d5a9.m3u8`
-- ❌ **Fox West (720p)** — connection error: timed out  
-  `http://stream.cammonitorplus.net/1799/index.m3u8`
+- ❌ **Medium (Sweden) NO** — HTTP 429  
+  `https://jmp2.uk/plu-68f0f602a362b63a8df4efb4.m3u8`
 - ❌ **Mega Extreno HD (720p)** — timeout/os error: Remote end closed connection without response  
   `https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_extremo.flv`
-- ❌ **Merry Christmas from Viafree** — HTTP 429  
-  `https://jmp2.uk/plu-6304854ac6073d0007259fe1.m3u8`
-- ❌ **Mission Impossible** — HTTP 429  
-  `https://jmp2.uk/plu-5f77977bd924d80007eee60c.m3u8`
+- ❌ **Merry Christmas from Viafree NO** — HTTP 429  
+  `https://jmp2.uk/plu-63047bd6b0726b000795341d.m3u8`
+- ❌ **Mission Impossible CA** — HTTP 429  
+  `https://jmp2.uk/plu-62ea43aa0c43540007f2db96.m3u8`
 - ❌ **Mit plastikmareridt** — HTTP 429  
   `https://jmp2.uk/plu-643814ef479f6400086ff043.m3u8`
-- ❌ **MOGPA TV Plus** — HTTP 404  
-  `https://bk7l2r2nyx53-hls-live.5centscdn.com/mogpatvplus/2567a5ec9705eb7ac2c984033e06189d.sdp/playlist.m3u8`
 - ❌ **MOGPA TV** — HTTP 404  
   `https://bk7l2r2nyx53-hls-live.5centscdn.com/ablazetv/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8`
-- ❌ **Monroe Community Media Public Access Channel (1080p)** — HTTP 403  
-  `https://reflect-monroe-public-access.cablecast.tv/live-3/live/stream-1/live.m3u8`
-- ❌ **Monroe Community Media Education Channel (1080p)** — HTTP 403  
-  `https://reflect-monroe-public-access.cablecast.tv/live-4/live/stream-2/live.m3u8`
-- ❌ **Montgomery Channel (1080p)** — HTTP 403  
-  `https://reflect-montgomerycommunitymedia.cablecast.tv/live-11/live/stream-4/live.m3u8`
-- ❌ **Mindanow Network (1080p)** — HTTP 404  
-  `https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8`
-- ❌ **More Pluto TV Comedy** — HTTP 429  
-  `https://jmp2.uk/plu-62e91c3add66e00007eeb24c.m3u8`
+- ❌ **MOGPA TV Plus** — HTTP 404  
+  `https://bk7l2r2nyx53-hls-live.5centscdn.com/mogpatvplus/2567a5ec9705eb7ac2c984033e06189d.sdp/playlist.m3u8`
 - ❌ **MOF TV** — HTTP 404  
   `https://goliveafrica.media:9998/live/6425a6efa15c8/index.m3u8`
+- ❌ **Monroe Community Media Education Channel (1080p)** — HTTP 403  
+  `https://reflect-monroe-public-access.cablecast.tv/live-4/live/stream-2/live.m3u8`
+- ❌ **Mindanow Network (1080p)** — HTTP 404  
+  `https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8`
+- ❌ **Monroe Community Media Public Access Channel (1080p)** — HTTP 403  
+  `https://reflect-monroe-public-access.cablecast.tv/live-3/live/stream-1/live.m3u8`
+- ❌ **Montgomery Channel (1080p)** — HTTP 403  
+  `https://reflect-montgomerycommunitymedia.cablecast.tv/live-11/live/stream-4/live.m3u8`
+- ❌ **More TV Crime** — HTTP 429  
+  `https://jmp2.uk/plu-639b558c73423d00071ce624.m3u8`
 - ❌ **More TV Drama** — HTTP 429  
   `https://jmp2.uk/plu-613260e4bdb71c00070d63fa.m3u8`
 - ❌ **More TV Sitcoms** — HTTP 429  
@@ -631,54 +697,48 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://customer-ujex1meek7koqd9x.cloudflarestream.com/6a46f90ca384c7419efdbef3ff1892a9/manifest/video.m3u8`
 - ❌ **KOCT Channel 19 (720p)** — connection error: timed out  
   `https://securestream10.champds.com/LIVE/KOCTCALIVE2/KOCTCALIVE2.m3u8`
-- ❌ **KOCT Channel 18 (720p)** — connection error: timed out  
-  `https://securestream10.champds.com/LIVE/KOCTCALIVE/KOCTCALIVE.m3u8`
 - ❌ **My Righteous TV** — connection error: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)  
   `https://live20.bozztv.com/ssh101/ssh101/myrighteous/playlist.m3u8`
-- ❌ **Nash Bridges (720p)** — HTTP 429  
-  `https://jmp2.uk/plu-666021cccb3ea10008406866.m3u8`
-- ❌ **Nashville CA** — HTTP 429  
-  `https://jmp2.uk/plu-65cf8d7428730900087c5907.m3u8`
-- ❌ **NCIS: Det bedste med Gibbs** — HTTP 429  
-  `https://jmp2.uk/plu-6901d952ec12c3c759fdc7cd.m3u8`
-- ❌ **NCIS: Det bedste med Tony & Ziva** — HTTP 429  
-  `https://jmp2.uk/plu-68921b2f4fa995eff24df6c8.m3u8`
+- ❌ **KOCT Channel 18 (720p)** — connection error: timed out  
+  `https://securestream10.champds.com/LIVE/KOCTCALIVE/KOCTCALIVE.m3u8`
 - ❌ **Legislative Assembly of British Columbia** — timeout/os error: The read operation timed out  
   `https://cdn3.wowza.com/5/YldIU1hsTlljRWZF/hbs-prim-house-httpo/HouseP.smil/playlist.m3u8`
-- ❌ **NCIS CA** — HTTP 429  
-  `https://jmp2.uk/plu-62f4f5de1c100100075665ef.m3u8`
-- ❌ **NCM Educational & Kids Channel** — HTTP 403  
-  `https://reflect-npa.cablecast.tv/live-9/live/live.m3u8`
 - ❌ **Legislative Assembly of British Columbia Committee A** — timeout/os error: The read operation timed out  
   `https://cdn3.wowza.com/5/YldIU1hsTlljRWZF/hbs-prim-dougfir-httpo/DougFirP.smil/playlist.m3u8`
 - ❌ **NCM Government & Politics Channel** — HTTP 403  
   `https://reflect-npa.cablecast.tv/live-8/live/live.m3u8`
 - ❌ **NCM Main Channel** — HTTP 403  
   `https://reflect-npa.cablecast.tv/live-6/live/live.m3u8`
-- ❌ **NESN (1080p)** — HTTP 404  
-  `http://23.237.104.106:8080/USA_NESN/index.m3u8`
+- ❌ **NCM Educational & Kids Channel** — HTTP 403  
+  `https://reflect-npa.cablecast.tv/live-9/live/live.m3u8`
 - ❌ **NCTV79 (1080p)** — HTTP 404  
   `https://livestream.telvue.com/nctv791/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8`
+- ❌ **NESN (1080p)** — HTTP 404  
+  `http://23.237.104.106:8080/USA_NESN/index.m3u8`
 - ❌ **New Vision TV (360p)** — HTTP 404  
   `https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_027/Stream/playlist.m3u8`
 - ❌ **Luxe TV (1080p)** — connection error: timed out  
   `http://103.154.3.101:5001/live/1736.m3u8`
-- ❌ **Nick Jr. (Germany)** — HTTP 403  
-  `http://94.130.48.67:8042/stream/111/index.m3u8`
 - ❌ **NHK World-Japan HD (1080p)** — HTTP 502  
   `https://freem3u.xyz/api/live/play.m3u8?vid=106`
+- ❌ **Nick Jr. (Germany)** — HTTP 403  
+  `http://94.130.48.67:8042/stream/111/index.m3u8`
+- ❌ **Nicktoons (United States) CA** — HTTP 429  
+  `https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8`
 - ❌ **NonStop Kung Fu** — HTTP 429  
   `https://jmp2.uk/plu-6728d33f030a2c0008edf4be.m3u8`
 - ❌ **NonStop Kung Fu DK** — HTTP 429  
   `https://jmp2.uk/plu-6728d2be529ac9000830dc15.m3u8`
 - ❌ **NonStop Kung Fu NO** — HTTP 429  
   `https://jmp2.uk/plu-6728d30cdaad7f000881d979.m3u8`
+- ❌ **Nickelodeon (Netherlands) HD (1080i)** — HTTP 403  
+  `https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071`
+- ❌ **MMA TV (576p)** — connection error: timed out  
+  `http://31.148.48.15/M1_Global/index.m3u8`
 - ❌ **Nordisk krim fra Viaplay** — HTTP 429  
   `https://jmp2.uk/plu-64eca23c9c1e390008524ae6.m3u8`
 - ❌ **Nosey UK** — HTTP 429  
   `https://jmp2.uk/plu-5dc2ba1a9c91420009db4858.m3u8`
-- ❌ **MMA TV (576p)** — connection error: timed out  
-  `http://31.148.48.15/M1_Global/index.m3u8`
 - ❌ **NW Info 2 (576p)** — HTTP 403  
   `https://hls.newworldtv.com/nw-info-2/video/live.m3u8`
 - ❌ **NYXT (1080p)** — HTTP 403  
@@ -687,48 +747,54 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://hls-live-media-gc.cdn01.net/mpegts/232076_1278310/gNLf8P8wQsQG5Xo6J_cBuA/1796195571/media_mpegts_0.m3u8`
 - ❌ **Oireachtas TV Committee Room 1 (720p)** — HTTP 403  
   `https://d33zah5htxvoxb.cloudfront.net/el/live/cr1/hls.m3u8`
-- ❌ **Oireachtas TV Committee Room 3 (720p)** — HTTP 403  
-  `https://d33zah5htxvoxb.cloudfront.net/el/live/cr3/hls.m3u8`
 - ❌ **Oireachtas TV Committee Room 2 (720p)** — HTTP 403  
   `https://d33zah5htxvoxb.cloudfront.net/el/live/cr2/hls.m3u8`
+- ❌ **Oireachtas TV Committee Room 3 (720p)** — HTTP 403  
+  `https://d33zah5htxvoxb.cloudfront.net/el/live/cr3/hls.m3u8`
 - ❌ **Oireachtas TV Committee Room 4 (720p)** — HTTP 403  
   `https://d33zah5htxvoxb.cloudfront.net/el/live/cr4/hls.m3u8`
 - ❌ **Oireachtas TV Dail Eireann (720p)** — HTTP 403  
   `https://d33zah5htxvoxb.cloudfront.net/el/live/dail/hls.m3u8`
 - ❌ **Oireachtas TV Seanad Eireann (720p)** — HTTP 403  
   `https://d33zah5htxvoxb.cloudfront.net/el/live/seanad/hls.m3u8`
-- ❌ **Omid e Iran TV** — HTTP 404  
-  `https://oitnhls.wns.live/hls/stream.m3u8`
 - ❌ **OSBC TV (480p)** — HTTP 403  
   `https://cloud.odysee.live/content/0edfb4b7fb52d2d5ae30e052ce6b61d376fcd662/master.m3u8`
-- ❌ **One 31 (720p)** — HTTP 403  
-  `https://lb1-live-mv.v2h-cdn.com/hls/ffba/yogvfi/yogvfi.m3u8`
 - ❌ **Overcomers TV (720p)** — HTTP 404  
   `https://glorystartv.live/Overcomers/index.m3u8`
 - ❌ **MuzzOne** — connection error: timed out  
   `https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8`
 - ❌ **Overtime (1080p)** — HTTP 502  
   `https://d1a8aq6t30gkqj.cloudfront.net/v1/amc_overtime_1/samsungheadend_us/latest/main/hls/playlist_hd.m3u8`
-- ❌ **Paradise Hotel: Under lagnerne** — HTTP 429  
-  `https://jmp2.uk/plu-662b71658dd8160008fc3abf.m3u8`
 - ❌ **Paramount+ Picks** — HTTP 429  
   `https://jmp2.uk/plu-5ff8c708653d080007361b14.m3u8`
+- ❌ **Paranormal State** — HTTP 429  
+  `https://jmp2.uk/plu-60804d85858bd00007c5d591.m3u8`
+- ❌ **PBR RidePass (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-60d39387706fe50007fda8e8.m3u8`
 - ❌ **PBC TV Channel 20 (720p)** — HTTP 404  
   `https://pbcvideostreams1.pbc.gov/memfs/1af49f9a-6b90-4ec2-a640-7f65ceebed4a.m3u8`
-- ❌ **Perry Mason** — HTTP 429  
-  `https://jmp2.uk/plu-6197086891ddd4000739941a.m3u8`
+- ❌ **One 31 (720p)** — HTTP 403  
+  `https://lb1-live-mv.v2h-cdn.com/hls/ffba/yogvfi/yogvfi.m3u8`
+- ❌ **Myanmar International TV** — connection error: _ssl.c:994: The handshake operation timed out  
+  `https://mrtvott.com/cache/MITV/master.m3u8`
 - ❌ **Peppa Pig** — HTTP 429  
   `https://jmp2.uk/plu-5d14fb6c84dd37df3b4290c5.m3u8`
+- ❌ **Perry Mason** — HTTP 429  
+  `https://jmp2.uk/plu-6197086891ddd4000739941a.m3u8`
 - ❌ **Perry Mason CA** — HTTP 429  
   `https://jmp2.uk/plu-63e20bd160bc8f0008b4c949.m3u8`
+- ❌ **PFL MMA (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8`
 - ❌ **Pluto TV Action** — HTTP 429  
   `https://jmp2.uk/plu-561d7d484dc7c8770484914a.m3u8`
+- ❌ **Pluto TV Adventure** — HTTP 429  
+  `https://jmp2.uk/plu-69d7ebb726eeec84158e28cb.m3u8`
 - ❌ **Pluto TV Adventure CA** — HTTP 429  
   `https://jmp2.uk/plu-653bdb0fbdf3cf00089cc395.m3u8`
-- ❌ **Pluto TV American True Crime** — HTTP 429  
-  `https://jmp2.uk/plu-692ebafce72f03e07e7df985.m3u8`
 - ❌ **Pluto TV Alien Invasion (Germany)** — HTTP 429  
   `https://jmp2.uk/plu-6462190b7cb4b1000862dd60.m3u8`
+- ❌ **Pluto TV American True Crime** — HTTP 429  
+  `https://jmp2.uk/plu-692ebafce72f03e07e7df985.m3u8`
 - ❌ **Pluto TV Animation** — HTTP 429  
   `https://jmp2.uk/plu-612f761008a9e50007984ba0.m3u8`
 - ❌ **Pluto TV Anime** — HTTP 429  
@@ -743,22 +809,24 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://jmp2.uk/plu-65b915b1dc10a40008d53797.m3u8`
 - ❌ **Pluto TV Bud & Terence (Sweden) NO** — HTTP 429  
   `https://jmp2.uk/plu-65b916ec3af63d00084c5841.m3u8`
-- ❌ **Pluto TV Buskis** — HTTP 429  
-  `https://jmp2.uk/plu-660d5f2a635c75000828855f.m3u8`
 - ❌ **Pluto TV Classic TV Variety** — HTTP 429  
   `https://jmp2.uk/plu-68d25c623175a2780d051d3a.m3u8`
 - ❌ **Pluto TV Comedy** — HTTP 429  
   `https://jmp2.uk/plu-5a4d3a00ad95e4718ae8d8db.m3u8`
 - ❌ **Pluto TV Comedy CA** — HTTP 429  
   `https://jmp2.uk/plu-62e92178946c8000079a3160.m3u8`
-- ❌ **Pluto TV Crime Drama** — HTTP 429  
-  `https://jmp2.uk/plu-5f31fd1b4c510e00071c3103.m3u8`
+- ❌ **Pluto TV Competition** — HTTP 429  
+  `https://jmp2.uk/plu-603fde9026ecbf0007752c2c.m3u8`
+- ❌ **Pluto TV Conspiracy** — HTTP 429  
+  `https://jmp2.uk/plu-5d4ae94ef1a1bbb350ca41bb.m3u8`
 - ❌ **Pluto TV Crime Drama CA** — HTTP 429  
   `https://jmp2.uk/plu-62e92708a7ce600007b2676a.m3u8`
 - ❌ **Pluto TV Dokumentar** — HTTP 429  
   `https://jmp2.uk/plu-62b1e2498261390007f25c98.m3u8`
-- ❌ **Nickelodeon Asia Indonesia (720p)** — connection error: timed out  
-  `http://103.165.207.108:8000/play/a00v/index.m3u8`
+- ❌ **Pluto TV Dokumentar DK** — HTTP 429  
+  `https://jmp2.uk/plu-62b30b0060a9ca0007d628b4.m3u8`
+- ❌ **Pluto TV Drama** — HTTP 429  
+  `https://jmp2.uk/plu-5b4e92e4694c027be6ecece1.m3u8`
 - ❌ **Pluto TV Fantastic** — HTTP 429  
   `https://jmp2.uk/plu-5b64a245a202b3337f09e51d.m3u8`
 - ❌ **Pluto TV Fantasy & Horror** — HTTP 429  
@@ -769,6 +837,8 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://jmp2.uk/plu-5ddf930548ff9b00090d5686.m3u8`
 - ❌ **Pluto TV Franchise Favorites** — HTTP 429  
   `https://jmp2.uk/plu-68fbf8101d26140175db8b58.m3u8`
+- ❌ **Nickelodeon Asia Indonesia (720p)** — connection error: timed out  
+  `http://103.165.207.108:8000/play/a00v/index.m3u8`
 - ❌ **Pluto TV Game Shows** — HTTP 429  
   `https://jmp2.uk/plu-6036e7c385749f00075dbd3b.m3u8`
 - ❌ **Pluto TV Handboll Highlights** — HTTP 429  
@@ -781,16 +851,20 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://jmp2.uk/plu-68c01afa3efb41cd9759dafb.m3u8`
 - ❌ **Pluto TV Harlequin NO** — HTTP 429  
   `https://jmp2.uk/plu-68c01b9a6bdcf3b9a64febcc.m3u8`
-- ❌ **Pluto TV Hometown Drama** — HTTP 429  
-  `https://jmp2.uk/plu-69d6c7befde57cd5ba0160c3.m3u8`
 - ❌ **Pluto TV Horror** — HTTP 429  
   `https://jmp2.uk/plu-569546031a619b8f07ce6e25.m3u8`
+- ❌ **Pluto TV Hometown Drama** — HTTP 429  
+  `https://jmp2.uk/plu-69d6c7befde57cd5ba0160c3.m3u8`
+- ❌ **Pluto TV Horror CA** — HTTP 429  
+  `https://jmp2.uk/plu-62ea3f8a38acc80007072d26.m3u8`
 - ❌ **Pluto TV Icons** — HTTP 429  
   `https://jmp2.uk/plu-64b585f84ea480000838e446.m3u8`
-- ❌ **Pluto TV John Wayne** — HTTP 429  
-  `https://jmp2.uk/plu-655caaaac0fc8800086f5d99.m3u8`
+- ❌ **Pluto TV Investigation** — HTTP 429  
+  `https://jmp2.uk/plu-63808dc806aa4700075f319a.m3u8`
 - ❌ **Pluto TV John Wayne DK** — HTTP 429  
   `https://jmp2.uk/plu-655ca7aa635c3c000855d655.m3u8`
+- ❌ **Pluto TV John Wayne** — HTTP 429  
+  `https://jmp2.uk/plu-655caaaac0fc8800086f5d99.m3u8`
 - ❌ **Pluto TV John Wayne NO** — HTTP 429  
   `https://jmp2.uk/plu-655ca99dfbc15b00081f209c.m3u8`
 - ❌ **Pluto TV Juniorklubben (720p)** — HTTP 429  
@@ -801,6 +875,8 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://jmp2.uk/plu-61c1d459fbb4b50007d24647.m3u8`
 - ❌ **Pluto TV Komedi** — HTTP 429  
   `https://jmp2.uk/plu-61c0b36d18447e000717d686.m3u8`
+- ❌ **Pluto TV Lives** — HTTP 429  
+  `https://jmp2.uk/plu-5d8beeb39b5d5d5f8c672530.m3u8`
 - ❌ **Pluto TV Military** — HTTP 429  
   `https://jmp2.uk/plu-5bb3fea0f711fd76340eebff.m3u8`
 - ❌ **Pluto TV Motor (Sweden)** — HTTP 429  
@@ -811,66 +887,86 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://jmp2.uk/plu-68ac52b05190a45dc990ee39.m3u8`
 - ❌ **Pluto TV Paranormal** — HTTP 429  
   `https://jmp2.uk/plu-5adf96e3e738977e2c31cb04.m3u8`
+- ❌ **Pluto TV Paranormal CA** — HTTP 429  
+  `https://jmp2.uk/plu-62e92a58f3e4290007290c96.m3u8`
+- ❌ **Pluto TV PetrolHeads** — HTTP 429  
+  `https://jmp2.uk/plu-65a7b0814a10d800085ff2df.m3u8`
+- ❌ **Pluto TV Reaction** — HTTP 429  
+  `https://jmp2.uk/plu-617b37b361e0fd0008cfd8c5.m3u8`
+- ❌ **Pluto TV Reality** — HTTP 429  
+  `https://jmp2.uk/plu-69fa3faab9c0f0d444e64de3.m3u8`
+- ❌ **Pluto TV Reality CA** — HTTP 429  
+  `https://jmp2.uk/plu-67922858b83355184c699699.m3u8`
+- ❌ **Pluto TV Retro Crime Action** — HTTP 429  
+  `https://jmp2.uk/plu-69aee8a1acb7eb0bb68df641.m3u8`
+- ❌ **Pluto TV Retro Crime Drama** — HTTP 429  
+  `https://jmp2.uk/plu-630f1e6073bd1800082107f0.m3u8`
+- ❌ **Pluto TV Retro Kid** — HTTP 429  
+  `https://jmp2.uk/plu-6408b41b83f58900081d91ad.m3u8`
+- ❌ **Pluto TV Retro Toons GB** — HTTP 429  
+  `https://jmp2.uk/plu-5c5c2b9d8002db3c3e0b1c6d.m3u8`
+- ❌ **Pluto TV Romance** — HTTP 429  
+  `https://jmp2.uk/plu-5a66795ef91fef2c7031c599.m3u8`
 - ❌ **Pluto TV Romantik** — HTTP 429  
   `https://jmp2.uk/plu-63a19da6847a090007f230da.m3u8`
 - ❌ **Pluto TV Romantik DK** — HTTP 429  
   `https://jmp2.uk/plu-63a1c954d3897300079fcb12.m3u8`
 - ❌ **Pluto TV Sanctuary** — HTTP 429  
   `https://jmp2.uk/plu-63eb57d6c111bc0008fe2658.m3u8`
-- ❌ **Pluto TV Sci-fi Series** — HTTP 429  
-  `https://jmp2.uk/plu-619247c34a270700077c8415.m3u8`
+- ❌ **Pluto TV Sci-Fi CA** — HTTP 429  
+  `https://jmp2.uk/plu-66166cb1307fa30008f275e7.m3u8`
+- ❌ **Pluto TV Science** — HTTP 429  
+  `https://jmp2.uk/plu-563a970aa1a1f7fe7c9daad7.m3u8`
 - ❌ **Pluto TV Sherlock** — HTTP 429  
   `https://jmp2.uk/plu-5dc2c00abfed110009d97243.m3u8`
 - ❌ **Pluto TV Sitcoms GB** — HTTP 429  
   `https://jmp2.uk/plu-62f53dc6ee9a0400071dc22b.m3u8`
 - ❌ **Pluto TV Snooker 900 (Sweden) (720p)** — HTTP 429  
   `https://jmp2.uk/plu-68ac56363efb41cd979a8005.m3u8`
+- ❌ **Pluto TV Snooker 900 (Sweden) DK (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-68ac55bb3efb41cd979a65ec.m3u8`
 - ❌ **Pluto TV Snooker 900 (Sweden) NO (720p)** — HTTP 429  
   `https://jmp2.uk/plu-68ac55fe3efb41cd979a6877.m3u8`
 - ❌ **Pluto TV Snooker 900 (United States)** — HTTP 429  
   `https://jmp2.uk/plu-639b4f75d3d35c0007d37b30.m3u8`
 - ❌ **Pluto TV Space (Germany) GB** — HTTP 429  
   `https://jmp2.uk/plu-5dbc2f98777f2e0009934ae7.m3u8`
-- ❌ **Pluto TV Staff Picks** — HTTP 429  
-  `https://jmp2.uk/plu-5f4d863b98b41000076cd061.m3u8`
 - ❌ **Pluto TV Spotlight** — HTTP 429  
   `https://jmp2.uk/plu-5ba3fb9c4b078e0f37ad34e8.m3u8`
+- ❌ **Pluto TV Staff Picks** — HTTP 429  
+  `https://jmp2.uk/plu-5f4d863b98b41000076cd061.m3u8`
 - ❌ **Pluto TV Storage Wars (720p)** — HTTP 429  
   `https://jmp2.uk/plu-6887aaf4e3703b7d42b71a1e.m3u8`
-- ❌ **Pluto TV Tecknat (720p)** — HTTP 429  
-  `https://jmp2.uk/plu-61c0b6f028e94c000782684a.m3u8`
-- ❌ **Pluto TV Terror** — HTTP 429  
-  `https://jmp2.uk/plu-5c6dc88fcd232425a6e0f06e.m3u8`
 - ❌ **Pluto TV Tecknade klassiker (720p)** — HTTP 429  
   `https://jmp2.uk/plu-67f5095a3481170e6843d95d.m3u8`
+- ❌ **Pluto TV Tecknat (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-61c0b6f028e94c000782684a.m3u8`
 - ❌ **Pluto TV The Twilight Zone** — HTTP 429  
   `https://jmp2.uk/plu-67352ed93a61d4000881f9fa.m3u8`
-- ❌ **Pluto TV Thrillers** — HTTP 429  
-  `https://jmp2.uk/plu-5b4e69e08291147bd04a9fd7.m3u8`
 - ❌ **Pluto TV Tough Jobs** — HTTP 429  
   `https://jmp2.uk/plu-600acaff5f2d6e000745effb.m3u8`
-- ❌ **Pluto TV Trending Now** — HTTP 429  
-  `https://jmp2.uk/plu-673247127d5da5000817b4d6.m3u8`
+- ❌ **Pluto TV Thrillers** — HTTP 429  
+  `https://jmp2.uk/plu-5b4e69e08291147bd04a9fd7.m3u8`
 - ❌ **Pluto TV True Crime** — HTTP 429  
   `https://jmp2.uk/plu-5812be1c249444e05d09cc50.m3u8`
-- ❌ **Pluto TV True Crime CA** — HTTP 429  
-  `https://jmp2.uk/plu-62e9289f8d467f0007fbc701.m3u8`
+- ❌ **Pluto TV Trending Now** — HTTP 429  
+  `https://jmp2.uk/plu-673247127d5da5000817b4d6.m3u8`
 - ❌ **Pluto TV Ungdomsserier (720p)** — HTTP 429  
   `https://jmp2.uk/plu-67f3fc1707d2ba4121bd34a8.m3u8`
+- ❌ **Pluto TV True Crime CA** — HTTP 429  
+  `https://jmp2.uk/plu-62e9289f8d467f0007fbc701.m3u8`
 - ❌ **Pluto TV Ungdomsserier DK (720p)** — HTTP 429  
   `https://jmp2.uk/plu-67f3fb1cdea1c5e0d588ac1b.m3u8`
 - ❌ **Pluto TV Ungdomsserier NO (720p)** — HTTP 429  
   `https://jmp2.uk/plu-67f3fb7d07d2ba4121bd0c8b.m3u8`
 - ❌ **Pluto TV Varldskrigen** — HTTP 429  
   `https://jmp2.uk/plu-677d3ad04bd63600082f7c54.m3u8`
-- ❌ **Pluto TV Westerns** — HTTP 429  
-  `https://jmp2.uk/plu-5b4e94282d4ec87bdcbb87cd.m3u8`
 - ❌ **Pluto TV Verdenskrigene NO** — HTTP 429  
   `https://jmp2.uk/plu-677d3a424bd63600082f7baf.m3u8`
+- ❌ **Pluto TV Westerns** — HTTP 429  
+  `https://jmp2.uk/plu-5b4e94282d4ec87bdcbb87cd.m3u8`
 - ❌ **Pluto TV Westerns CA** — HTTP 429  
   `https://jmp2.uk/plu-62bdacc96a3751000811842d.m3u8`
-- ❌ **NBC (1080p)** — connection error: timed out  
-  `http://stream.cammonitorplus.net/1785/index.m3u8`
 - ❌ **Pluto TV Wild West** — HTTP 429  
   `https://jmp2.uk/plu-68c017bf337652ee75db201f.m3u8`
 - ❌ **Pluto TV Wild West DK** — HTTP 429  
@@ -879,12 +975,14 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://jmp2.uk/plu-68c01785b3900870ec7480e4.m3u8`
 - ❌ **Pluto TV Wipeout** — HTTP 429  
   `https://jmp2.uk/plu-6909e5c3a3a4b49706b8373b.m3u8`
-- ❌ **NBC West (720p)** — connection error: timed out  
-  `http://stream.cammonitorplus.net/1800/index.m3u8`
 - ❌ **PokerGo** — HTTP 429  
   `https://jmp2.uk/plu-5fc54366b04b2300072e31af.m3u8`
+- ❌ **NBC (1080p)** — connection error: timed out  
+  `http://stream.cammonitorplus.net/1785/index.m3u8`
 - ❌ **Pomona Internet Streaming Channel (720p)** — HTTP 403  
   `https://reflect-pomona.cablecast.tv/live-1/live/live.m3u8`
+- ❌ **NBC West (720p)** — connection error: timed out  
+  `http://stream.cammonitorplus.net/1800/index.m3u8`
 - ❌ **Press TV (720p)** — HTTP 403  
   `https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/master.m3u8`
 - ❌ **PSD TV (720p)** — HTTP 403  
@@ -893,40 +991,58 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://storage.sardius.media/archives/-KyMV-J0vDqnClcSXs8p/events/site_1a4721d3BA/playlist.m3u8`
 - ❌ **Puto TV Classic TV Crime Drama** — HTTP 429  
   `https://jmp2.uk/plu-696e61287d2afdec4ff2cb75.m3u8`
-- ❌ **Public 4K TV HD** — connection error: [Errno 111] Connection refused  
-  `http://103.180.240.141:8080/hls/main1/playlist.m3u8`
 - ❌ **Phenomenal Life TV (1080p)** — connection error: timed out  
   `https://5be80bd118c27.streamlock.net:433/phenomenaltv/phenomenal/playlist.m3u8`
+- ❌ **r8Dio TV** — HTTP 429  
+  `https://jmp2.uk/plu-698ddf5a8c21a5f2d64c14a8.m3u8`
+- ❌ **Public 4K TV HD** — connection error: [Errno 111] Connection refused  
+  `http://103.180.240.141:8080/hls/main1/playlist.m3u8`
 - ❌ **Radio Tele Puissance** — HTTP 403  
   `https://video1.getstreamhosting.com:1936/8560/8560/playlist.m3u8`
+- ❌ **Rawhide CA** — HTTP 429  
+  `https://jmp2.uk/plu-65660223635c3c00086c2578.m3u8`
+- ❌ **Rararadio (720p)** — HTTP 404  
+  `https://58c04fb1d143f.streamlock.net/rararadio/rararadio/playlist.m3u8`
 - ❌ **Real America's Voice (1080p)** — connection error: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)  
   `https://stream.weathernationtv.com/RAVStirr_poekxujeisurekugzezyg/O1/playlistSCTE35.m3u8`
+- ❌ **Reno 911** — HTTP 429  
+  `https://jmp2.uk/plu-65e9781a2873090008b48d8a.m3u8`
+- ❌ **Reno 911 NO** — HTTP 429  
+  `https://jmp2.uk/plu-65e977874e01740008c9fb4c.m3u8`
+- ❌ **Resurrection TV (720p)** — HTTP 404  
+  `https://1681360479.rsc.cdn77.org/1681360479/index.m3u8`
 - ❌ **RFD-TV** — HTTP 503  
   `https://rfdtv-jw.cdn.vustreams.com/live/7cba1a3b-318a-4097-8492-374478370b91/live.isml/7cba1a3b-318a-4097-8492-374478370b91.m3u8`
-- ❌ **Ridiculousness: Nya avsnitt** — HTTP 429  
-  `https://jmp2.uk/plu-68dfa1e7fae18f8db6218703.m3u8`
-- ❌ **Robinson Ekspeditionen** — HTTP 429  
-  `https://jmp2.uk/plu-63a42df60cc44a0007dd47f8.m3u8`
-- ❌ **Rocky Hill Channel 16 (480p)** — HTTP 404  
-  `https://securestream9.champds.com/LIVE/RockyHillCTLIVE/RockyHillCTLIVE.m3u8`
+- ❌ **Ridiculousness** — HTTP 429  
+  `https://jmp2.uk/plu-6996296087742204bff43147.m3u8`
+- ❌ **Ridiculousness: Nye afsnit** — HTTP 429  
+  `https://jmp2.uk/plu-68dfa160cc3c6cd90404d798.m3u8`
+- ❌ **Ridiculousness: Nye episoder** — HTTP 429  
+  `https://jmp2.uk/plu-68dfa1a7fae18f8db6218222.m3u8`
 - ❌ **RTB Go (720p)** — HTTP 403  
   `https://d1211whpimeups.cloudfront.net/smil:rtbgo/playlist.m3u8`
 - ❌ **RTB Sukmaindera (720p)** — HTTP 403  
   `https://d1211whpimeups.cloudfront.net/smil:rtb1/playlist.m3u8`
 - ❌ **Runtime (720p)** — HTTP 429  
   `https://jmp2.uk/plu-6086d3f420fc8500075f8dbf.m3u8`
-- ❌ **RugbyPass TV (720p)** — HTTP 429  
-  `https://jmp2.uk/plu-66f137cb483d460008ece053.m3u8`
+- ❌ **Sabrina The Teenage Witch** — HTTP 429  
+  `https://jmp2.uk/plu-66276091cee0d900085fe053.m3u8`
 - ❌ **Sabrina the Teenage Witch** — HTTP 429  
   `https://jmp2.uk/plu-6512d72b473a540008592be5.m3u8`
 - ❌ **Sabrina the Teenage Witch DK** — HTTP 429  
   `https://jmp2.uk/plu-6512ecf63a0d700008db506a.m3u8`
-- ❌ **RTNB Divertissement** — HTTP 503  
-  `https://tv2-stream.rtnb.bi/hls/master.m3u8`
+- ❌ **Sabrina the Teenage Witch NO** — HTTP 429  
+  `https://jmp2.uk/plu-6512d3c96a84140008513ff5.m3u8`
 - ❌ **Salt TV** — HTTP 403  
   `https://stream.salttelevision.com/hls/stream.m3u8`
+- ❌ **RTNB Divertissement** — HTTP 503  
+  `https://tv2-stream.rtnb.bi/hls/master.m3u8`
+- ❌ **Scorpion** — HTTP 429  
+  `https://jmp2.uk/plu-63a1c9c2847a090007f248da.m3u8`
 - ❌ **Scorpion DK** — HTTP 429  
   `https://jmp2.uk/plu-63a1caefc8d285000799e8af.m3u8`
+- ❌ **Scorpion NO** — HTTP 429  
+  `https://jmp2.uk/plu-63a1c959d9dd51000825d659.m3u8`
 - ❌ **Sensing Murder** — HTTP 429  
   `https://jmp2.uk/plu-5e9ed47c26ebb000074af566.m3u8`
 - ❌ **SCVTV (1080p)** — HTTP 403  
@@ -935,54 +1051,58 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://reflect-bayarea.cablecast.tv/live-5/live/live.m3u8`
 - ❌ **SF Commons 76 (480p)** — HTTP 403  
   `https://reflect-bayarea.cablecast.tv/live-6/live/live.m3u8`
-- ❌ **Radio Stad den Haag (720p)** — HTTP 523  
-  `https://rsdh.cloud-streams.com/rsdh/rsdh/playlist.m3u8`
-- ❌ **SGTV (1080p)** — HTTP 404  
-  `https://live.seminolecountyfl.gov/live-2/live/stream-1/live.m3u8`
 - ❌ **Shin-chan (720p)** — connection error: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)  
   `https://live20.bozztv.com/giatvplayout7/giatv-210780/index.m3u8`
+- ❌ **SGTV (1080p)** — HTTP 404  
+  `https://live.seminolecountyfl.gov/live-2/live/stream-1/live.m3u8`
 - ❌ **Sitcom Legends** — HTTP 429  
   `https://jmp2.uk/plu-633354b63df9700007f6a1b7.m3u8`
 - ❌ **Sketchy AF** — HTTP 429  
   `https://jmp2.uk/plu-67882c1c7b11714b795c2008.m3u8`
 - ❌ **Skjonnhetsfellen Danmark** — HTTP 429  
   `https://jmp2.uk/plu-643810f2e8a4aa0008ccf575.m3u8`
+- ❌ **Radio Stad den Haag (720p)** — HTTP 523  
+  `https://rsdh.cloud-streams.com/rsdh/rsdh/playlist.m3u8`
 - ❌ **Skonhetsfallan Danmark** — HTTP 429  
   `https://jmp2.uk/plu-643808dce0789d00084797f6.m3u8`
 - ❌ **Skonne ombygninger** — HTTP 429  
   `https://jmp2.uk/plu-61c19d329b8260000744331b.m3u8`
+- ❌ **Smithsonian Channel Selects** — HTTP 429  
+  `https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8`
+- ❌ **South Park** — HTTP 429  
+  `https://jmp2.uk/plu-62bdb1c5e25122000798ac79.m3u8`
+- ❌ **South Park Armageddon** — HTTP 429  
+  `https://jmp2.uk/plu-660bff7dc8311c0008b4bdb4.m3u8`
+- ❌ **South Park Armageddon DK** — HTTP 429  
+  `https://jmp2.uk/plu-660bff28516d260008479e23.m3u8`
+- ❌ **South Park Armageddon NO** — HTTP 429  
+  `https://jmp2.uk/plu-660bff5724e1d000085b7c07.m3u8`
 - ❌ **Smash TV (720p)** — HTTP 406  
   `https://stream.smashmalta.com:25463/live/webplayer/livestream/47.m3u8`
-- ❌ **South Park: Butters Collection (Sweden) DK** — HTTP 429  
-  `https://jmp2.uk/plu-65d87a66ec9fda0008a5ac11.m3u8`
+- ❌ **South Park Rockin' Out** — HTTP 429  
+  `https://jmp2.uk/plu-664f13aff9992200084a3532.m3u8`
+- ❌ **South Park Rockin' Out NO** — HTTP 429  
+  `https://jmp2.uk/plu-664f1370f78a8500092df452.m3u8`
+- ❌ **South Park: Butters Collection (Sweden)** — HTTP 429  
+  `https://jmp2.uk/plu-65d881d566eec8000887f6bb.m3u8`
 - ❌ **South Park: Butters Collection (Sweden) NO** — HTTP 429  
   `https://jmp2.uk/plu-65d87fcb66eec8000887f4aa.m3u8`
-- ❌ **Soundcity TV** — HTTP 403  
-  `https://cs2.push2stream.com/SOUNDCITY/playlist.m3u8`
 - ❌ **South Park: Cartman Collection** — HTTP 429  
   `https://jmp2.uk/plu-65df4934f7f0af0008c32545.m3u8`
-- ❌ **South Park: Kyle Collection** — HTTP 429  
-  `https://jmp2.uk/plu-65df49b30d45610008172c5b.m3u8`
+- ❌ **Soundcity TV** — HTTP 403  
+  `https://cs2.push2stream.com/SOUNDCITY/playlist.m3u8`
 - ❌ **South Park: Stan Collection** — HTTP 429  
   `https://jmp2.uk/plu-65df48ba28730900089f8480.m3u8`
-- ❌ **South Park: Into the Stars NO** — HTTP 429  
-  `https://jmp2.uk/plu-664f0ecc41af640008e37b43.m3u8`
-- ❌ **South Park: Welcome to Canada!** — HTTP 429  
-  `https://jmp2.uk/plu-663115d923e24f000843b49c.m3u8`
+- ❌ **Spike Outdoors** — HTTP 429  
+  `https://jmp2.uk/plu-5c393cad2de254456f7ef8c2.m3u8`
 - ❌ **Spike Pluto TV** — HTTP 429  
   `https://jmp2.uk/plu-5812bcc8237a6ff45d16c407.m3u8`
 - ❌ **SpongeBob SquarePants (720p)** — HTTP 429  
   `https://jmp2.uk/plu-63f87d057533d80008ab9549.m3u8`
-- ❌ **Star Trek US** — HTTP 429  
-  `https://jmp2.uk/plu-5efbd39f8c4ce900075d7698.m3u8`
 - ❌ **St Lucie Public Schools** — HTTP 403  
   `https://reflect-stlucie-ps-fl.cablecast.tv/live-1/live/stream-1/WIFI-1896k-720p.m3u8`
-- ❌ **Star Trek: Deep Space Nine** — HTTP 429  
-  `https://jmp2.uk/plu-65c69bbfd77d450008c7ffee.m3u8`
-- ❌ **Star Trek: The Next Generation** — HTTP 429  
-  `https://jmp2.uk/plu-695c32e61ca20bb8ca802eb9.m3u8`
-- ❌ **Star Trek: The Original Series (Sweden)** — HTTP 429  
-  `https://jmp2.uk/plu-693ade4d569386f93f235bb6.m3u8`
+- ❌ **Star Trek US** — HTTP 429  
+  `https://jmp2.uk/plu-5efbd39f8c4ce900075d7698.m3u8`
 - ❌ **Star Trek: The Original Series (Sweden) NO** — HTTP 429  
   `https://jmp2.uk/plu-693addd62bf6cf7414c4b2fc.m3u8`
 - ❌ **Star Trek: Voyager** — HTTP 429  
@@ -991,14 +1111,14 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://jmp2.uk/plu-61c18ec6ac860c0007684981.m3u8`
 - ❌ **Supernatural Drama** — HTTP 429  
   `https://jmp2.uk/plu-5f24662bebe0f0000767de32.m3u8`
-- ❌ **Stryk TV (1080p)** — connection error: [Errno -2] Name or service not known  
-  `https://fffffff110156200.tvustream.com:8298/ryfy.m3u8`
 - ❌ **SvampBob Fyrkant (720p)** — HTTP 429  
   `https://jmp2.uk/plu-61c0ba0816e2fd00086cb6b1.m3u8`
 - ❌ **SvampeBob Firkant (720p)** — HTTP 429  
   `https://jmp2.uk/plu-61c09ac98a80a4000703f992.m3u8`
 - ❌ **SvampeBob Firkant NO (720p)** — HTTP 429  
   `https://jmp2.uk/plu-61c1d59a244e500007581861.m3u8`
+- ❌ **Stryk TV (1080p)** — connection error: [Errno -2] Name or service not known  
+  `https://fffffff110156200.tvustream.com:8298/ryfy.m3u8`
 - ❌ **Svenska Hollywoodfruar** — HTTP 429  
   `https://jmp2.uk/plu-61c1921610d254000727eebd.m3u8`
 - ❌ **Svenska Truckers** — HTTP 429  
@@ -1015,34 +1135,62 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://jmp2.uk/plu-6127e12ed140e900077e7b6f.m3u8`
 - ❌ **Tele Pam (1080p)** — connection error: [Errno -2] Name or service not known  
   `https://watch.haitilive.net/app/2020/telepam/index.fmp4.m3u8`
+- ❌ **Telemundo Telenovelas Clasicas** — HTTP 429  
+  `https://jmp2.uk/plu-5cf96cc422df39f1a338d165.m3u8`
 - ❌ **TCT (1080p)** — HTTP 404  
   `https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8`
 - ❌ **Temecula TV (1080p)** — HTTP 403  
   `https://reflect-temecula.cablecast.tv/live-2/live/stream-1/live.m3u8`
+- ❌ **That's 70s (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-69ef53e12f4d2b4f9c582e76.m3u8`
+- ❌ **That's 80s (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-69ef54f3c700cf0140272def.m3u8`
 - ❌ **The Addams Family** — HTTP 429  
   `https://jmp2.uk/plu-5d81607ab737153ea3c1c80e.m3u8`
+- ❌ **The Andy Griffith Show** — HTTP 429  
+  `https://jmp2.uk/plu-60f75178e7f8aa0007e9c259.m3u8`
+- ❌ **The Andy Griffith Show CA** — HTTP 429  
+  `https://jmp2.uk/plu-62e9145ec07f2a00070e68dc.m3u8`
 - ❌ **The Beverly Hillbillies** — HTTP 429  
   `https://jmp2.uk/plu-6565fefdc917a50008485cc6.m3u8`
-- ❌ **The Challenge** — HTTP 429  
-  `https://jmp2.uk/plu-5d48685da7e9f476aa8a1888.m3u8`
-- ❌ **The Conners** — HTTP 429  
-  `https://jmp2.uk/plu-66e2a94d167a8b000813485d.m3u8`
 - ❌ **The Burbank Channel (720p)** — HTTP 404  
   `https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/burbank/G0240_009/playlist.m3u8`
+- ❌ **The Challenge** — HTTP 429  
+  `https://jmp2.uk/plu-5d48685da7e9f476aa8a1888.m3u8`
+- ❌ **The Challenge CA** — HTTP 429  
+  `https://jmp2.uk/plu-64f8a22a3efb510008245df0.m3u8`
+- ❌ **The Conners** — HTTP 429  
+  `https://jmp2.uk/plu-66e2a94d167a8b000813485d.m3u8`
+- ❌ **The Daily Show** — HTTP 429  
+  `https://jmp2.uk/plu-65c0978360eb870008bc9d5b.m3u8`
 - ❌ **The Daily Show DK** — HTTP 429  
   `https://jmp2.uk/plu-65c096d23ba51e0008305a75.m3u8`
+- ❌ **The Daily Show NO** — HTTP 429  
+  `https://jmp2.uk/plu-65c0973311ced7000808d255.m3u8`
 - ❌ **The Judge Judy Channel (720p)** — HTTP 429  
   `https://jmp2.uk/plu-6283d51144ad8f0007fa382d.m3u8`
+- ❌ **The Judge Judy Channel CA** — HTTP 429  
+  `https://jmp2.uk/plu-62e92e536f28870007fa9b3a.m3u8`
+- ❌ **The L Word** — HTTP 429  
+  `https://jmp2.uk/plu-693ae4ee25e9a6646b198fb0.m3u8`
 - ❌ **The L Word DK** — HTTP 429  
   `https://jmp2.uk/plu-693ae48864476d678e9b6235.m3u8`
 - ❌ **The L Word NO** — HTTP 429  
   `https://jmp2.uk/plu-693ae4b616c2bba998852c21.m3u8`
+- ❌ **The Love Boat** — HTTP 429  
+  `https://jmp2.uk/plu-5f7794a788d29000079d2f07.m3u8`
+- ❌ **The Millers** — HTTP 429  
+  `https://jmp2.uk/plu-69afef4b0306b277744de1e4.m3u8`
+- ❌ **The Millers DK** — HTTP 429  
+  `https://jmp2.uk/plu-69afeefa0a7f2095e768401c.m3u8`
+- ❌ **The Millers NO** — HTTP 429  
+  `https://jmp2.uk/plu-69afef233bd16a4ed07108e9.m3u8`
 - ❌ **The Nanny** — HTTP 429  
   `https://jmp2.uk/plu-6391cef9edb23c0008598cee.m3u8`
-- ❌ **The New Detectives CA** — HTTP 429  
-  `https://jmp2.uk/plu-62bdabbc5611f2000761ca30.m3u8`
 - ❌ **The New Detectives** — HTTP 429  
   `https://jmp2.uk/plu-5aea40b35126c2157123aa64.m3u8`
+- ❌ **The New Detectives CA** — HTTP 429  
+  `https://jmp2.uk/plu-62bdabbc5611f2000761ca30.m3u8`
 - ❌ **The Price Is Right CA (720p)** — HTTP 429  
   `https://jmp2.uk/plu-64c2214c2a7f2200089a0c4b.m3u8`
 - ❌ **The Price Is Right** — HTTP 429  
@@ -1053,90 +1201,100 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://jmp2.uk/plu-5e825550e758c700077b0aef.m3u8`
 - ❌ **The Twilight Zone** — HTTP 429  
   `https://jmp2.uk/plu-6512d6c92ce8e40008bd5c81.m3u8`
+- ❌ **Rocky Hill Channel 16 (480p)** — connection error: timed out  
+  `https://securestream9.champds.com/LIVE/RockyHillCTLIVE/RockyHillCTLIVE.m3u8`
+- ❌ **RT HD (1080p)** — connection error: timed out  
+  `http://31.148.48.15/RT_HD/index.m3u8`
 - ❌ **The Twilight Zone DK** — HTTP 429  
   `https://jmp2.uk/plu-6512ec9f3a0d700008db4f0c.m3u8`
-- ❌ **The Wild Wild West** — HTTP 429  
-  `https://jmp2.uk/plu-664e640a0120f40008be4582.m3u8`
-- ❌ **Thornton 8 (1080p)** — HTTP 403  
-  `https://reflect-thornton.cablecast.tv/live-4/live/live.m3u8`
+- ❌ **RTG TV (720p)** — connection error: timed out  
+  `http://31.148.48.15/RTG_HD/index.m3u8`
 - ❌ **Three's Company** — HTTP 429  
   `https://jmp2.uk/plu-5ef3977e5d773400077de284.m3u8`
 - ❌ **Three's Company CA (720p)** — HTTP 429  
   `https://jmp2.uk/plu-64ca723a2bc49300081a8966.m3u8`
+- ❌ **Thornton 8 (1080p)** — HTTP 403  
+  `https://reflect-thornton.cablecast.tv/live-4/live/live.m3u8`
 - ❌ **Til julefrokost hos r8Dio** — HTTP 429  
   `https://jmp2.uk/plu-69256bd7db5cc2f81d8a1a08.m3u8`
 - ❌ **Til Middag Hos** — HTTP 429  
   `https://jmp2.uk/plu-61c1a05ef30f5d0007e562f3.m3u8`
-- ❌ **RT HD (1080p)** — connection error: timed out  
-  `http://31.148.48.15/RT_HD/index.m3u8`
-- ❌ **RTG TV (720p)** — connection error: timed out  
-  `http://31.148.48.15/RTG_HD/index.m3u8`
 - ❌ **Toon Time (576p)** — HTTP 404  
   `https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8`
 - ❌ **Tortues Ninja TV (720p)** — HTTP 429  
   `https://jmp2.uk/plu-62e9566e27ce19000732ec85.m3u8`
-- ❌ **Thrill (540p)** — HTTP 403  
-  `https://cdn10jtedge.indihometv.com/atm/DASH/thrill/manifest.mpd`
-- ❌ **Totally Turtles** — HTTP 429  
-  `https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8`
 - ❌ **Tosh.0** — HTTP 429  
   `https://jmp2.uk/plu-5dae084727c8af0009fe40a4.m3u8`
-- ❌ **Tough Jobs** — HTTP 429  
-  `https://jmp2.uk/plu-65c69bf23ef47d0008583967.m3u8`
+- ❌ **Totally Turtles** — HTTP 429  
+  `https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8`
 - ❌ **Totally Turtles CA (720p)** — HTTP 429  
   `https://jmp2.uk/plu-62e95265c9fd030007268fb9.m3u8`
+- ❌ **Tough Jobs** — HTTP 429  
+  `https://jmp2.uk/plu-65c69bf23ef47d0008583967.m3u8`
 - ❌ **TODAY All Day (1080p)** — HTTP 502  
   `https://d37kx062o4ii0p.cloudfront.net/master.m3u8`
-- ❌ **Trace Jama (1080p)** — HTTP 403  
-  `https://channels.trace.plus/Traceprod/JAMA_hd/index.m3u8`
-- ❌ **Trace Gospel Nigeria and East Africa (1080p)** — HTTP 403  
-  `https://channels.trace.plus/Traceprod/GOSPEL_ROA_hd/index.m3u8`
 - ❌ **Trace Christmas (1080p)** — HTTP 403  
   `https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS_hd/index.m3u8`
-- ❌ **Trace Mziki (1080p)** — HTTP 403  
-  `https://channels.trace.plus/Traceprod/MZIKI_hd/index.m3u8`
-- ❌ **Trace Naija (1080p)** — HTTP 403  
-  `https://channels.trace.plus/Traceprod/NAIJA_hd/index.m3u8`
+- ❌ **Thrill (540p)** — HTTP 403  
+  `https://cdn10jtedge.indihometv.com/atm/DASH/thrill/manifest.mpd`
+- ❌ **Trace Gospel Nigeria and East Africa (1080p)** — HTTP 403  
+  `https://channels.trace.plus/Traceprod/GOSPEL_ROA_hd/index.m3u8`
 - ❌ **Trace Africa (1080p)** — HTTP 403  
   `https://channels.trace.plus/Traceprod/AFRICA_FR_hd/index.m3u8`
-- ❌ **Trace Ngoma (1080p)** — HTTP 403  
-  `https://channels.trace.plus/Traceprod/AFRICA_EN_hd/index.m3u8`
+- ❌ **Trace Mziki (1080p)** — HTTP 403  
+  `https://channels.trace.plus/Traceprod/MZIKI_hd/index.m3u8`
+- ❌ **Trace Jama (1080p)** — HTTP 403  
+  `https://channels.trace.plus/Traceprod/JAMA_hd/index.m3u8`
 - ❌ **Trace UK (1080p)** — HTTP 403  
   `https://channels.trace.plus/Traceprod/UK_FAST_hd/index.m3u8`
-- ❌ **Trace Urban HD (1080p)** — HTTP 403  
-  `https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8`
+- ❌ **Trace Naija (1080p)** — HTTP 403  
+  `https://channels.trace.plus/Traceprod/NAIJA_hd/index.m3u8`
+- ❌ **Trace Ngoma (1080p)** — HTTP 403  
+  `https://channels.trace.plus/Traceprod/AFRICA_EN_hd/index.m3u8`
 - ❌ **Trace Urban International HD (1080p)** — HTTP 403  
   `https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8`
+- ❌ **Trace Urban HD (1080p)** — HTTP 403  
+  `https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8`
 - ❌ **TNN16 (720p)** — HTTP 403  
   `https://lb1-live-mv.v2h-cdn.com/hls/ffdc/mugvhogvho/mugvhogvho.m3u8`
 - ❌ **TRT Belgesel (720p)** — HTTP 403  
   `https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8`
+- ❌ **TV Land Sitcoms** — HTTP 429  
+  `https://jmp2.uk/plu-5c2d64ffbdf11b71587184b8.m3u8`
 - ❌ **TV Maldives** — empty response body  
   `https://customer-ujex1meek7koqd9x.cloudflarestream.com/9e93379c0d46ee588b99263d95bd9c42/manifest/video.m3u8`
-- ❌ **UTV Africa (720p)** — HTTP 403  
-  `https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestreamUTV/8f263182c36c7e5c56a986bf770091e3.sdp/playlist.m3u8`
-- ❌ **Uvagut TV (1080p)** — HTTP 403  
-  `https://hls.uvagut.tv/hls/uvagut/playlist.m3u8`
 - ❌ **Universal Comedy (1080p)** — HTTP 403  
   `http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8`
+- ❌ **Uvagut TV (1080p)** — HTTP 403  
+  `https://hls.uvagut.tv/hls/uvagut/playlist.m3u8`
+- ❌ **UTV Africa (720p)** — HTTP 403  
+  `https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestreamUTV/8f263182c36c7e5c56a986bf770091e3.sdp/playlist.m3u8`
 - ❌ **Universal Crime (1080p)** — HTTP 403  
   `http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcrime/playlist.m3u8`
-- ❌ **Vantage Dance (720p)** — connection error: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)  
-  `https://cdn-backup.lulzy.eu/vdance_stream/index.m3u8`
 - ❌ **Vantage Classic (720p)** — connection error: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)  
   `https://cdn-backup.lulzy.eu/vclassic_stream/index.m3u8`
-- ❌ **Vevo Country** — HTTP 429  
-  `https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8`
+- ❌ **Vantage Dance (720p)** — connection error: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)  
+  `https://cdn-backup.lulzy.eu/vdance_stream/index.m3u8`
 - ❌ **Vantage Xmas** — HTTP 404  
   `https://hls.lulzy.eu/vxmas_1080/index.m3u8`
-- ❌ **TVSA Public Channel (720p)** — HTTP 404  
-  `https://edge-f.swagit.com/live/sanantoniotx/live-2-a/playlist.m3u8`
+- ❌ **Viasat Kino (Ukraine)** — HTTP 500  
+  `http://138.201.201.47/playlist.php?id=viasat_kino`
+- ❌ **Viasat Kino Action** — HTTP 500  
+  `http://138.201.201.47/playlist.php?id=viasat_action`
+- ❌ **Viasat Kino Comedy** — HTTP 500  
+  `http://138.201.201.47/playlist.php?id=viasat_comedy`
 - ❌ **Viasat Kino (Ukraine) Balkan (1080p)** — HTTP 403  
   `http://176.61.157.250/TV1000/index.m3u8`
 - ❌ **VIP TV (720p)** — HTTP 404  
   `https://ed5ov1.live.opencaster.com/bkyqeDgfaukC/index.m3u8`
 - ❌ **VSCTV (1080p)** — HTTP 403  
   `https://reflect-vsctv.cablecast.tv/live-3/live/live.m3u8`
+- ❌ **TVSA Public Channel (720p)** — HTTP 404  
+  `https://edge-f.swagit.com/live/sanantoniotx/live-2-a/playlist.m3u8`
+- ❌ **Vietnam Today (1080p)** — connection error: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)  
+  `https://live.tvon.vn/s8/hls/vntoday/index.m3u8`
+- ❌ **Weeds & Nurse Jackie (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-688a44cf5d73ec0a3f49718b.m3u8`
 - ❌ **Western TV** — HTTP 429  
   `https://jmp2.uk/plu-5e8df4bc16e34700077e77d3.m3u8`
 - ❌ **Wild 'N Out** — HTTP 429  
@@ -1145,8 +1303,8 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://jmp2.uk/plu-60817936fd2d70000763d2b2.m3u8`
 - ❌ **Wildfire** — HTTP 429  
   `https://jmp2.uk/plu-62beb0de371e6c000775930c.m3u8`
-- ❌ **Vietnam Today (1080p)** — connection error: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)  
-  `https://live.tvon.vn/s8/hls/vntoday/index.m3u8`
+- ❌ **Wildfire DK** — HTTP 429  
+  `https://jmp2.uk/plu-62b9b63d3bbe9000073c0a2d.m3u8`
 - ❌ **Wildfire NO** — HTTP 429  
   `https://jmp2.uk/plu-62beb7d7fbf54600076abc7b.m3u8`
 - ❌ **Willamette Falls Media Center (1080p)** — HTTP 403  
@@ -1165,48 +1323,54 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `http://200.32.231.178/USA_NETWORK/index.m3u8`
 - ❌ **VCAT (480p)** — connection error: timed out  
   `https://vallejo.cablecast.tv/live-3/live/live.m3u8`
-- ❌ **Trigger** — connection error: [Errno -3] Temporary failure in name resolution  
-  `https://origin2.afxp.telemedia.co.za/abr/trigger/playlist.m3u8`
+- ❌ **Vyas Channel (576p)** — timeout/os error: The read operation timed out  
+  `https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8`
 - ❌ **Yuma77** — connection error: timed out  
   `https://securestream10.champds.com/LIVE/YumaCoAZLIVE/YumaCoAZLIVE.m3u8`
 - ❌ **HBO Mundi Latin America** — HTTP 403  
   `https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cinemax.stream/chunks.m3u8`
 - ❌ **CNBC Indonesia** — connection error: _ssl.c:994: The handshake operation timed out  
   `https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8`
+- ❌ **Trigger** — connection error: [Errno -3] Temporary failure in name resolution  
+  `https://origin2.afxp.telemedia.co.za/abr/trigger/playlist.m3u8`
 - ❌ **AXN (Portugal) (1080p)** — connection error: timed out  
   `http://188.115.15.121:8000/play/a02z`
 - ❌ **HBO Xtreme Latin America** — connection error: timed out  
   `http://181.78.61.202:8000/play/a02a`
 
-## English - Lifestyle (193/287 working)
-- ❌ **Viasat History** — connection error: timed out  
-  `http://141.94.193.53:80/Viasat_History_HD/index.m3u8`
+## English - Lifestyle (192/287 working)
 - ❌ **Nat Geo** — connection error: timed out  
   `http://141.94.193.53:80/Nat_Geo_HD/index.m3u8`
+- ❌ **Viasat History** — connection error: timed out  
+  `http://141.94.193.53:80/Viasat_History_HD/index.m3u8`
 - ❌ **History (Poland) (576i) Ⓢ** — connection error: timed out  
   `http://92.114.85.87:8015/play/a00c/index.m3u8`
 - ❌ **Nat Geo People (576i) Ⓢ** — connection error: timed out  
   `http://92.114.85.87:8016/play/a003/index.m3u8`
 - ❌ **Military History** — connection error: [Errno -2] Name or service not known  
   `https://fl3.moveonjoy.com/Military_History/index.m3u8`
+- ❌ **Asharq Discovery (1080p)** — HTTP 404  
+  `https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8`
+- ❌ **Discovery Turbo Latin America (1080p)** — HTTP 404  
+  `http://38.134.250.110:8000/play/a01y/index.m3u8`
 - ❌ **9Gem (720p) [Geo-blocked]** — HTTP 400  
   `https://9now-livestreams.akamaized.net/hls/live/2008311/gem-syd/master.m3u8`
-- ❌ **9Go! (720p) [Geo-blocked]** — HTTP 400  
-  `https://9now-livestreams.akamaized.net/hls/live/2008312/go-syd/master.m3u8`
 - ❌ **9Life (720p) [Geo-blocked]** — HTTP 400  
   `https://9now-livestreams.akamaized.net/hls/live/2008313/life-syd/master.m3u8`
+- ❌ **9Go! (720p) [Geo-blocked]** — HTTP 400  
+  `https://9now-livestreams.akamaized.net/hls/live/2008312/go-syd/master.m3u8`
 - ❌ **Blaze (576p) [Geo-blocked]** — HTTP 403  
   `https://live-blaze-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-live-broadcast-scte/index.m3u8`
 - ❌ **ANIMAL KINGDOM (720p)** — connection error: timed out  
   `https://cdn6.goprimetime.info/feed/202306140918/LC18/index.m3u8`
 - ❌ **Bravo (New Zealand) (576p) [Geo-blocked]** — HTTP 403  
   `https://sky-bravo-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-bravo-prod-v1/751c01e0-26a3-4ede-b230-c6f707f9a9a0/0.m3u8`
+- ❌ **CBC Television CBCT-DT (720p) [Geo-blocked]** — HTTP 403  
+  `https://cbcrclinear-tor.akamaized.net/hls/live/2042756/CBCRCLINEAR_TOR_2/master5.m3u8`
 - ❌ **CBC Television CBAT-DT (720p) [Geo-blocked]** — HTTP 403  
   `https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8`
 - ❌ **CBC Television CBET-DT (720p) [Geo-blocked]** — HTTP 403  
   `https://cbcrclinear-tor.akamaized.net/hls/live/2042759/CBCRCLINEAR_TOR_5/master5.m3u8`
-- ❌ **CBC Television CBCT-DT (720p) [Geo-blocked]** — HTTP 403  
-  `https://cbcrclinear-tor.akamaized.net/hls/live/2042756/CBCRCLINEAR_TOR_2/master5.m3u8`
 - ❌ **CBC Television CBHT-DT (720p) [Geo-blocked]** — HTTP 403  
   `https://cbcrclinear-tor.akamaized.net/hls/live/2042758/CBCRCLINEAR_TOR_4/master5.m3u8`
 - ❌ **CBC Television CBKT-DT (720p) [Geo-blocked]** — HTTP 403  
@@ -1215,28 +1379,28 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8`
 - ❌ **CBC Television CBMT-DT (720p) [Geo-blocked]** — HTTP 403  
   `https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8`
+- ❌ **CBC Television CBRT-DT (720p) [Geo-blocked]** — HTTP 403  
+  `https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8`
 - ❌ **CBC Television CBNT-DT (720p) [Geo-blocked]** — HTTP 403  
   `https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8`
 - ❌ **CBC Television CBUT-DT (720p) [Geo-blocked]** — HTTP 403  
   `https://cbcrclinear-tor.akamaized.net/hls/live/2042768/CBCRCLINEAR_TOR_14/master5.m3u8`
-- ❌ **CBC Television CBRT-DT (720p) [Geo-blocked]** — HTTP 403  
-  `https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8`
 - ❌ **CBC Television CBWT-DT (720p) [Geo-blocked]** — HTTP 403  
   `https://cbcrclinear-tor.akamaized.net/hls/live/2042767/CBCRCLINEAR_TOR_13/master5.m3u8`
-- ❌ **CBC Television CBXT-DT (720p) [Geo-blocked]** — HTTP 403  
-  `https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8`
 - ❌ **CBC Television CFYK-DT (720p) [Geo-blocked]** — HTTP 403  
   `https://cbcrclinear-tor.akamaized.net/hls/live/2042766/CBCRCLINEAR_TOR_12/master5.m3u8`
+- ❌ **CBC Television CBXT-DT (720p) [Geo-blocked]** — HTTP 403  
+  `https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8`
 - ❌ **CBeebies (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/iptv_hd_abr_v1.mpd`
-- ❌ **Channel 9 (Australia) Adelaide (720p) [Geo-blocked]** — got HTML/error page instead of stream  
-  `https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/adl/ch9/hls/r1/index.m3u8`
+- ❌ **Channel 9 (Australia) Perth (720p) [Geo-blocked]** — got HTML/error page instead of stream  
+  `https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/per/ch9/hls/r1/index.m3u8`
 - ❌ **Channel 9 (Australia) (720p) [Geo-blocked]** — got HTML/error page instead of stream  
   `https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/syd/ch9/hls/r1/index.m3u8`
 - ❌ **Channel 9 (Australia) Brisbane (720p) [Geo-blocked]** — got HTML/error page instead of stream  
   `https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/bne/ch9/hls/r1/index.m3u8`
-- ❌ **Channel 9 (Australia) Perth (720p) [Geo-blocked]** — got HTML/error page instead of stream  
-  `https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/per/ch9/hls/r1/index.m3u8`
+- ❌ **Channel 9 (Australia) Adelaide (720p) [Geo-blocked]** — got HTML/error page instead of stream  
+  `https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/adl/ch9/hls/r1/index.m3u8`
 - ❌ **CHCO-TV (720p) [Geo-blocked]** — connection error: [Errno -2] Name or service not known  
   `https://temp4.isilive.ca/live/CHCOTV/live/index.m3u8`
 - ❌ **City of Fairfield Channel 26 (720p) [Geo-blocked]** — HTTP 403  
@@ -1255,20 +1419,22 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/etswadesh/etswadesh_master.m3u8`
 - ❌ **FX (Turkiye) [Geo-blocked]** — HTTP 401  
   `https://saran-live.ercdn.net/fx/index.m3u8`
+- ❌ **Geordie Shore (Germany) GB** — HTTP 429  
+  `https://jmp2.uk/plu-65c4960d11ced7000812c433.m3u8`
+- ❌ **Geordie Shore (Sweden) NO** — HTTP 429  
+  `https://jmp2.uk/plu-64424a1d5a0cd500083ed27c.m3u8`
 - ❌ **Discovery Asia Taiwan (1080p)** — connection error: timed out  
   `http://125.227.210.55:1004/VideoInput/play.ts`
 - ❌ **Glendale TV (720p) [Geo-blocked]** — HTTP 403  
   `https://reflect-gtv6-glendale.cablecast.tv/live-2/live/live.m3u8`
-- ❌ **Hallmark Mystery (720p) [Geo-blocked]** — HTTP 404  
-  `http://41.205.93.154/HALLMARK/index.m3u8`
-- ❌ **Fashion&LifeStyle (1080p)** — connection error: timed out  
-  `http://31.148.48.15/Fashion_One_HD/index.m3u8`
 - ❌ **HKTV (1080p) [Geo-blocked]** — HTTP 403  
   `https://reflect-hktv.cablecast.tv/live-3/live/live.m3u8`
-- ❌ **Hong Kong International Business Channel (1080p) [Geo-blocked]** — HTTP 403  
-  `https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8`
+- ❌ **Fashion&LifeStyle (1080p)** — connection error: timed out  
+  `http://31.148.48.15/Fashion_One_HD/index.m3u8`
 - ❌ **History Asia (720p)** — HTTP 502  
   `https://freem3u.xyz/api/live/play.m3u8?vid=9856`
+- ❌ **Hong Kong International Business Channel (1080p) [Geo-blocked]** — HTTP 403  
+  `https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8`
 - ❌ **Iris [Geo-blocked]** — connection error: [Errno -2] Name or service not known  
   `https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(ki)/index.m3u8`
 - ❌ **KFON TV (720p) [Geo-blocked]** — HTTP 403  
@@ -1297,24 +1463,24 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://amg01753-amg01753c9-samsung-gb-8005.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeuk-popup-samsunggb/playlist.m3u8`
 - ❌ **Republic Business (576p) [Geo-blocked]** — HTTP 403  
   `https://rbusiness.cdn.runn.tv/amg01218c8/hls.m3u8`
+- ❌ **RTHK TV 33 (1080p) [Geo-blocked]** — HTTP 403  
+  `https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8`
 - ❌ **RTHK TV 32 (1080p) [Geo-blocked]** — HTTP 403  
   `https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8`
 - ❌ **RTHK TV 34 (1080p) [Geo-blocked]** — HTTP 403  
   `https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8`
 - ❌ **RTHK TV 35 (1080p) [Geo-blocked]** — HTTP 403  
   `https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8`
-- ❌ **RTHK TV 33 (1080p) [Geo-blocked]** — HTTP 403  
-  `https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8`
 - ❌ **Rush (576p) [Geo-blocked]** — HTTP 403  
   `https://sky-rush-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-rush-prod-v1/87d528c4-aa34-40c6-a827-29420b7e625d/0.m3u8`
 - ❌ **S4C (1080p) [Geo-blocked]** — HTTP 403  
   `https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-dvb.mpd`
-- ❌ **SABC 2 [Geo-blocked]** — HTTP 403  
-  `https://sabctwota.cdn.mangomolo.com/sabc2/smil:sabc2.stream.smil/master.m3u8`
-- ❌ **SABC 3 (576i) [Geo-blocked]** — HTTP 403  
-  `https://sabctreta.cdn.mangomolo.com/sabc3/smil:sabc3.stream.smil/master.m3u8`
 - ❌ **SABC 1 (720p) [Geo-blocked]** — HTTP 403  
   `https://sabconeta.cdn.mangomolo.com/sabc1/smil:sabc1.stream.smil/master.m3u8`
+- ❌ **SABC 3 (576i) [Geo-blocked]** — HTTP 403  
+  `https://sabctreta.cdn.mangomolo.com/sabc3/smil:sabc3.stream.smil/master.m3u8`
+- ❌ **SABC 2 [Geo-blocked]** — HTTP 403  
+  `https://sabctwota.cdn.mangomolo.com/sabc2/smil:sabc2.stream.smil/master.m3u8`
 - ❌ **Shalom World Australia (1080p) [Geo-blocked]** — HTTP 403  
   `https://broadcaster-1.cclouds.in/srt-3/channel3_abr/playlist.m3u8`
 - ❌ **Sky Open (576p) [Geo-blocked]** — HTTP 403  
@@ -1337,82 +1503,82 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://deltatesttatasky.akamaized.net/out/i/968284.m3u8`
 - ❌ **Travel+Adventure HD (1080p)** — HTTP 404  
   `http://77.232.131.211/TravelAdventureHD/index.m3u8`
-- ❌ **TVNZ 1 [Geo-blocked]** — connection error: [Errno -5] No address associated with hostname  
-  `https://d2ce82tpc3p734.cloudfront.net/v1/master/b1f4432f8f95be9e629d97baabfed15b8cacd1f8/TVNZ_1/master.m3u8`
 - ❌ **TVNZ 2 [Geo-blocked]** — connection error: [Errno -5] No address associated with hostname  
   `https://duoak7vltfob0.cloudfront.net/v1/master/b1f4432f8f95be9e629d97baabfed15b8cacd1f8/TVNZ_2/master.m3u8`
-- ❌ **TVM (Malta) [Geo-blocked]** — HTTP 401  
-  `http://80.79.6.221:25461/smash/public/19`
 - ❌ **TVNZ DUKE [Geo-blocked]** — connection error: [Errno -5] No address associated with hostname  
   `https://dayqb844napyo.cloudfront.net/v1/master/b1f4432f8f95be9e629d97baabfed15b8cacd1f8/TVNZ_Duke/master.m3u8`
+- ❌ **TVNZ 1 [Geo-blocked]** — connection error: [Errno -5] No address associated with hostname  
+  `https://d2ce82tpc3p734.cloudfront.net/v1/master/b1f4432f8f95be9e629d97baabfed15b8cacd1f8/TVNZ_1/master.m3u8`
+- ❌ **TVM (Malta) [Geo-blocked]** — HTTP 401  
+  `http://80.79.6.221:25461/smash/public/19`
 - ❌ **Travel+Adventure (1080p)** — connection error: timed out  
   `http://31.148.48.15/Travel_Adventure_HD/index.m3u8`
 - ❌ **HBO 3 Central Europe HD (1080p) [Geo-blocked]** — connection error: timed out  
   `http://141.94.193.53/HBO3_HD/index.m3u8`
-- ❌ **TLC Latin America (1080p)** — HTTP 404  
-  `http://38.134.250.110:8000/play/a00n/index.m3u8`
 - ❌ **History 2 Latin America Brazil (720p)** — connection error: timed out  
   `http://45.177.114.114/HISTORY_2/index.m3u8`
 - ❌ **History (Brazil) (720p)** — connection error: timed out  
   `http://45.177.114.114/HISTORY/index.m3u8`
-- ❌ **Suspilne. Khmelnytskyi [Geo-blocked]** — HTTP 404  
-  `https://cdn15.live-tv.cloud/suspilne/susphmel-abr/playlist.m3u8`
 - ❌ **Suspilne. Kropyvnytskyi [Geo-blocked]** — HTTP 404  
   `https://cdn15.live-tv.cloud/suspilne/suspkrop-abr/playlist.m3u8`
+- ❌ **Suspilne. Khmelnytskyi [Geo-blocked]** — HTTP 404  
+  `https://cdn15.live-tv.cloud/suspilne/susphmel-abr/playlist.m3u8`
 - ❌ **History (Slovenia) (1080p)** — connection error: timed out  
   `https://streamer12.xploretv.si/__cl/cg:prod/__c/A1_SI_HISTORYHD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true`
-- ❌ **History Latin America (1080p)** — timeout/os error: timed out  
-  `http://15.204.246.24:8080/HistoryHD/index.m3u8`
 - ❌ **History2 Ukraine (360p)** — connection error: timed out  
   `http://dtv.vol.net.ua/H2-HD/index.m3u8`
 - ❌ **History Ukraine** — connection error: timed out  
   `http://dtv.vol.net.ua/History_HD/index.m3u8`
 
-## English - Movies (58/96 working)
+## English - Movies (56/96 working)
+- ❌ **70s Cinema** — HTTP 429  
+  `https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8`
 - ❌ **CND Film Discovery Channel (576p)** — connection error: timed out  
   `http://125.210.152.18:9090/live/FXZL_750.m3u8`
 - ❌ **BET Cinema** — HTTP 429  
   `https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8`
 - ❌ **BET Comedy Movies** — HTTP 429  
   `https://jmp2.uk/plu-68c32d88f56983aba40052bd.m3u8`
-- ❌ **Classic Movie Westerns** — HTTP 429  
-  `https://jmp2.uk/plu-61f33318210549000806a530.m3u8`
-- ❌ **Classic Movies Channel** — HTTP 429  
-  `https://jmp2.uk/plu-561c5b0dada51f8004c4d855.m3u8`
 - ❌ **CTB Perth Movies Channel (720p)** — connection error: [Errno 111] Connection refused  
   `https://movies.ctbperth.net.au/hls/stream.m3u8`
-- ❌ **Girlfriends Films** — HTTP 429  
-  `https://jmp2.uk/plu-66ba1e4446762a000855cd87.m3u8`
+- ❌ **CinemaWorld Vietnam (720p)** — empty response body  
+  `http://antm.dynu.net:14285/rtp/232.84.1.44:8244`
+- ❌ **Kids Movie Club** — HTTP 429  
+  `https://jmp2.uk/plu-5db0ad56edc89300090d2ebb.m3u8`
 - ❌ **Movies! (480p)** — HTTP 403  
   `https://bozztv.com/dvrfl03/hdirect/hdirect-ovair1-movies!/index.m3u8`
+- ❌ **MovieSphere CA** — HTTP 429  
+  `https://jmp2.uk/plu-64a3d96f060e830008af6745.m3u8`
 - ❌ **Movies Now HD (576p)** — HTTP 404  
   `http://27.124.71.27/Movies_Now/index.m3u8`
 - ❌ **My Cinema [Geo-blocked]** — connection error: [Errno -5] No address associated with hostname  
   `https://op-group1-swiftservehd-1.dens.tv/h/h192/index.m3u8`
 - ❌ **My Cinema Europe [Geo-blocked]** — connection error: [Errno -5] No address associated with hostname  
   `https://op-group1-swiftservehd-1.dens.tv/h/h18/index.m3u8`
-- ❌ **Paramount Movie Channel** — HTTP 429  
-  `https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8`
 - ❌ **Pluto Classic Movie Westerns** — HTTP 429  
   `https://jmp2.uk/plu-66dad50215d2c60008d7afbd.m3u8`
+- ❌ **Pluto TV Action Movies** — HTTP 429  
+  `https://jmp2.uk/plu-62ea3c2e4823db00072788ed.m3u8`
 - ❌ **Pluto TV Anime Movies** — HTTP 429  
   `https://jmp2.uk/plu-67ed8f7e443f0671bc2b2368.m3u8`
 - ❌ **Pluto TV Comedy Movies** — HTTP 429  
   `https://jmp2.uk/plu-62ea3d24b8e02600071fa296.m3u8`
 - ❌ **Pluto TV Crime Movies** — HTTP 429  
   `https://jmp2.uk/plu-5f4d8594eb979c0007706de7.m3u8`
-- ❌ **Pluto TV Cult Films (Germany)** — HTTP 429  
-  `https://jmp2.uk/plu-5c5c31f2f21b553c1f673fb0.m3u8`
 - ❌ **Pluto TV Cult Films (United States)** — HTTP 429  
   `https://jmp2.uk/plu-5c665db3e6c01b72c4977bc2.m3u8`
+- ❌ **Pluto TV Cult Films (Germany)** — HTTP 429  
+  `https://jmp2.uk/plu-5c5c31f2f21b553c1f673fb0.m3u8`
 - ❌ **Pluto TV Family Movie Club** — HTTP 429  
   `https://jmp2.uk/plu-5dc3fc6b9133f500099c7d98.m3u8`
+- ❌ **Pluto TV Drama Movies** — HTTP 429  
+  `https://jmp2.uk/plu-62bdb0bcd707b9000739d2e5.m3u8`
 - ❌ **Pluto TV Film (Sweden)** — HTTP 429  
   `https://jmp2.uk/plu-61c0afa0a09bbe00078f8378.m3u8`
-- ❌ **Pluto TV Film (Sweden) NO** — HTTP 429  
-  `https://jmp2.uk/plu-61c1e1e55deef000075aed0c.m3u8`
 - ❌ **Pluto TV Film (Sweden) DK** — HTTP 429  
   `https://jmp2.uk/plu-61c09515fbb4b50007d221f5.m3u8`
+- ❌ **Pluto TV Film (Sweden) NO** — HTTP 429  
+  `https://jmp2.uk/plu-61c1e1e55deef000075aed0c.m3u8`
 - ❌ **Pluto TV Kultfilmer** — HTTP 429  
   `https://jmp2.uk/plu-63dbe8c8a9957100087798a3.m3u8`
 - ❌ **Pluto TV Kultfilmer NO** — HTTP 429  
@@ -1421,14 +1587,14 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://jmp2.uk/plu-5ad8d3a31b95267e225e4e09.m3u8`
 - ❌ **Pluto TV Retro Action Movies** — HTTP 429  
   `https://jmp2.uk/plu-69a9ae4d3bd16a4ed04240d7.m3u8`
-- ❌ **Pluto TV Tegnefilm NO (720p)** — HTTP 429  
-  `https://jmp2.uk/plu-61c1e914bf8c520007a93ff1.m3u8`
 - ❌ **Star Trek Movies NO** — HTTP 429  
   `https://jmp2.uk/plu-6400c228498393000878a9b7.m3u8`
 - ❌ **Star Trek Movies** — HTTP 429  
   `https://jmp2.uk/plu-6400c2a6cb41a40008dbe5bc.m3u8`
 - ❌ **TVS Film Noir Network (720p)** — HTTP 404  
   `https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8`
+- ❌ **Viafree Movies** — HTTP 429  
+  `https://jmp2.uk/plu-62f64ec9eb1045000728cad6.m3u8`
 - ❌ **Viafree Movies DK** — HTTP 429  
   `https://jmp2.uk/plu-62bebc3459624e00078209c3.m3u8`
 - ❌ **Viafree Movies NO** — HTTP 429  
@@ -1446,13 +1612,13 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
 - ❌ **Sky Cinema Uno** — HTTP 403  
   `http://109.169.87.42:8080/stream/2/index.m3u8`
 
-## English - Music (90/125 working)
+## English - Music (70/125 working)
 - ❌ **MTV Azerbaijan Ⓢ Ⓨ** — got HTML/error page instead of stream  
   `https://www.youtube.com/@MTVAzerbaijan/live`
-- ❌ **GMTV (1080p)** — HTTP 404  
-  `https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341`
 - ❌ **MTV2 (720p)** — connection error: [Errno -2] Name or service not known  
   `https://fl5.moveonjoy.com/MTV_2/index.m3u8`
+- ❌ **GMTV (1080p)** — HTTP 404  
+  `https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341`
 - ❌ **MTV Classic (360p)** — connection error: [Errno -2] Name or service not known  
   `https://fl5.moveonjoy.com/MTV_CLASSIC/index.m3u8`
 - ❌ **MTV East** — connection error: [Errno -2] Name or service not known  
@@ -1471,10 +1637,22 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://jmp2.uk/plu-632afc466699570007ed1106.m3u8`
 - ❌ **HMTV (Nigeria) (720p)** — empty response body  
   `https://customer-yzxu6n447dx2x45h.cloudflarestream.com/f255a1e5ef17a8277e15e5f409951e98/manifest/video.m3u8`
-- ❌ **Live Music** — HTTP 429  
-  `https://jmp2.uk/plu-5873fc21cad696fb37aa9054.m3u8`
+- ❌ **MTV Biggest Pop (1080p)** — HTTP 429  
+  `https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8`
+- ❌ **MTV Biggest Pop CA (1080p)** — HTTP 429  
+  `https://jmp2.uk/plu-65410176770cf1000866bf31.m3u8`
+- ❌ **MTV Catfish** — HTTP 429  
+  `https://jmp2.uk/plu-64f8a2a23a0d700008a6ed7b.m3u8`
 - ❌ **MTV (India) International (576p)** — HTTP 403  
   `https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8`
+- ❌ **MTV Classic CA (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-654100b4bdf3cf0008aa49c7.m3u8`
+- ❌ **MTV Dating CA** — HTTP 429  
+  `https://jmp2.uk/plu-64f8a0c230ab3300084369b8.m3u8`
+- ❌ **MTV en Espanol** — HTTP 429  
+  `https://jmp2.uk/plu-5cf96d351652631e36d4331f.m3u8`
+- ❌ **MTV Ex On The Beach** — HTTP 429  
+  `https://jmp2.uk/plu-61c09072a09bbe00078f5692.m3u8`
 - ❌ **MTV Ex On The Beach NO** — HTTP 429  
   `https://jmp2.uk/plu-61c1d66518447e000717e4c2.m3u8`
 - ❌ **MTV Flow Latino (720p)** — HTTP 429  
@@ -1487,38 +1665,66 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://jmp2.uk/plu-64f89fcfd661bb00081ba45c.m3u8`
 - ❌ **MTV Ridiculousness CA** — HTTP 429  
   `https://jmp2.uk/plu-64f9cccf110545000837912e.m3u8`
-- ❌ **MTV Spankin' New (1080p)** — HTTP 429  
-  `https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8`
 - ❌ **MTV Spankin' New CA (1080p)** — HTTP 429  
   `https://jmp2.uk/plu-6541010f770cf1000866be98.m3u8`
+- ❌ **MTV Spankin' New (1080p)** — HTTP 429  
+  `https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8`
 - ❌ **MTV The Hills** — HTTP 429  
   `https://jmp2.uk/plu-61c08d7c73bdb800070eef0a.m3u8`
 - ❌ **MTV The Hills NO** — HTTP 429  
   `https://jmp2.uk/plu-61c1d56f28e94c0007827bdb.m3u8`
 - ❌ **MTV (Japan)** — connection error: timed out  
   `http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun`
+- ❌ **The Amazing Race** — HTTP 429  
+  `https://jmp2.uk/plu-5f21e8a6e2f12b000755afdb.m3u8`
 - ❌ **VH1 Queens of Reality** — HTTP 429  
   `https://jmp2.uk/plu-66abefe5d2d50d00082c7d12.m3u8`
 - ❌ **MTV Uutiset (720p)** — HTTP 404  
   `https://live.streaming.a2d.tv/asset/20025962.isml/.m3u8`
 - ❌ **JapanimTV (1080p)** — connection error: timed out  
   `https://foxkidstv.be:3369/stream/play.m3u8`
+- ❌ **MTV Com o Ex** — HTTP 429  
+  `https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8`
+- ❌ **MTV Dating** — HTTP 429  
+  `https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8`
+- ❌ **MTV Drag** — HTTP 429  
+  `https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8`
+- ❌ **MTV Jovens e Maes (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-620fdc7d8a36fc000710e3ba.m3u8`
+- ❌ **MTV Pluto TV BR** — HTTP 429  
+  `https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8`
 - ❌ **MTV Reality (720p)** — HTTP 429  
   `https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8`
 - ❌ **MTV Rocks** — HTTP 429  
   `https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8`
 - ❌ **MTV Shore** — HTTP 429  
   `https://jmp2.uk/plu-625463563b8ddc0007134aeb.m3u8`
+- ❌ **MTV Dating LatAm (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-6851b909954170e0128bc71d.m3u8`
+- ❌ **MTV Drag LatAm** — HTTP 429  
+  `https://jmp2.uk/plu-64510d3ad3fdde00080951f2.m3u8`
+- ❌ **MTV Embarazada a los 16** — HTTP 429  
+  `https://jmp2.uk/plu-5f98537a5a4341000733aefe.m3u8`
+- ❌ **MTV Flow Latino LatAm (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8`
+- ❌ **MTV Jerseys** — HTTP 429  
+  `https://jmp2.uk/plu-62ac3d7dc23b400008ae5b5a.m3u8`
+- ❌ **MTV Originals** — HTTP 429  
+  `https://jmp2.uk/plu-5f1aadf373bed3000794d1d7.m3u8`
 - ❌ **MTV Pluto TV LatAm (720p)** — HTTP 429  
   `https://jmp2.uk/plu-5fab088b3279760007d4e4fd.m3u8`
 - ❌ **MTV Reality LatAm (720p)** — HTTP 429  
   `https://jmp2.uk/plu-5de91b7ea86ee60009d89e75.m3u8`
 - ❌ **MTV Ridiculousness LatAm (720p)** — HTTP 429  
   `https://jmp2.uk/plu-5e98a911c881310007d7aae2.m3u8`
+- ❌ **MTV Rocks LatAm** — HTTP 429  
+  `https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8`
+- ❌ **MTV Teen Mom (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-620fd9f4afb9a80007a9c6d5.m3u8`
 - ❌ **MTV Verguenza ajena (720p)** — HTTP 429  
   `https://jmp2.uk/plu-63eb9495a8b227000841bf64.m3u8`
 
-## English - News (249/428 working)
+## English - News (250/428 working)
 - ❌ **CNN-News18** — HTTP 451  
   `https://nw18live.cdn.jio.com/bpk-tv/CNN_News18_NW18_MOB/output01/index.m3u8`
 - ❌ **Sky TG24 Ⓖ** — HTTP 403  
@@ -1527,10 +1733,10 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://sktv.mxnticek.eu/new/stream.php?ch=PrimaNews`
 - ❌ **CNN Indonesia** — timeout/os error: Remote end closed connection without response  
   `http://live.cnnindonesia.com/livecnn/smil:cnntv.smil/playlist.m3u8`
-- ❌ **BBC One Ⓖ** — HTTP 403  
-  `https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_yorks/iptv_hd_abr_v1.m3u8`
 - ❌ **BBC Two Ⓖ** — HTTP 403  
   `https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_hd/iptv_hd_abr_v1.m3u8`
+- ❌ **BBC One Ⓖ** — HTTP 403  
+  `https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_yorks/iptv_hd_abr_v1.m3u8`
 - ❌ **BBC Alba Ⓖ** — HTTP 403  
   `https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/iptv_hd_abr_v1.m3u8`
 - ❌ **BBC Four Ⓖ** — HTTP 403  
@@ -1549,12 +1755,12 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://cbsnews.akamaized.net/hls/live/2020607/cbsnlineup_8/master.m3u8`
 - ❌ **Sky News (UK) Ⓨ** — got HTML/error page instead of stream  
   `https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ/live`
-- ❌ **WION Ⓨ** — got HTML/error page instead of stream  
-  `https://www.youtube.com/channel/UC_gUM8rL-Lrg6O3adPW9K1g/live`
 - ❌ **BBC News Ⓖ** — HTTP 403  
   `https://vs-hls-push-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/iptv_hd_abr_v1.m3u8`
 - ❌ **Sky News Now (AU)** — HTTP 404  
   `https://i.mjh.nz/sky-news-now.m3u8`
+- ❌ **WION Ⓨ** — got HTML/error page instead of stream  
+  `https://www.youtube.com/channel/UC_gUM8rL-Lrg6O3adPW9K1g/live`
 - ❌ **BBC Doctor Who** — connection error: [Errno -2] Name or service not known  
   `https://bbceu-doctorwho-1-it.samsung.wurl.tv/playlist.m3u8`
 - ❌ **I24 News English (720p)** — HTTP 400  
@@ -1565,18 +1771,18 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/africanews/africanews-en.m3u8`
 - ❌ **BBC News (1080p)** — HTTP 404  
   `https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/iptv_mse_v0_hevc.mpd`
-- ❌ **CGTN العربية** — timeout/os error: The read operation timed out  
-  `https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8`
 - ❌ **BBC America** — HTTP 403  
   `https://dvrfl04.tulix.tv/teleup-bbca/index.m3u8`
 - ❌ **CBS News Chicago (720p)** — HTTP 403  
   `https://cbsn-chi.cbsnstream.cbsnews.com/out/v1/b2fc0d5715d54908adf07f97d2616646/master.m3u8`
-- ❌ **CBS News Pittsburgh (720p)** — HTTP 403  
-  `https://cbsn-pit.cbsnstream.cbsnews.com/out/v1/6966dabf8150405ab26f854e3cd6a2b8/master.m3u8`
 - ❌ **CBS News Philadelphia (720p)** — HTTP 403  
   `https://cbsn-phi.cbsnstream.cbsnews.com/out/v1/5c9ad3e215984b0e9ad845b335216b72/master.m3u8`
+- ❌ **CBS News Pittsburgh (720p)** — HTTP 403  
+  `https://cbsn-pit.cbsnstream.cbsnews.com/out/v1/6966dabf8150405ab26f854e3cd6a2b8/master.m3u8`
 - ❌ **Fox News Channel (720p)** — HTTP 404  
   `http://23.237.104.106:8080/USA_FOX_NEWS/index.m3u8`
+- ❌ **CGTN العربية** — timeout/os error: The read operation timed out  
+  `https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8`
 - ❌ **CGTN Français (1080p) [Not 24/7]** — timeout/os error: The read operation timed out  
   `https://francais-livews.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8`
 - ❌ **BBC News Asia Pacific (1080p)** — connection error: timed out  
@@ -1621,10 +1827,10 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_south_east/pc_hd_abr_v2.mpd`
 - ❌ **BBC One South West (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_south_west/pc_hd_abr_v2.mpd`
-- ❌ **BBC One West (720p) [Geo-blocked]** — HTTP 403  
-  `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_west/pc_hd_abr_v2.mpd`
 - ❌ **BBC One Wales (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_wales_hd/pc_hd_abr_v2.mpd`
+- ❌ **BBC One West (720p) [Geo-blocked]** — HTTP 403  
+  `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_west/pc_hd_abr_v2.mpd`
 - ❌ **BBC One West Midlands (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_west_midlands/pc_hd_abr_v2.mpd`
 - ❌ **BBC One Yorkshire (720p) [Geo-blocked]** — HTTP 403  
@@ -1633,8 +1839,8 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east_yorkshire/pc_hd_abr_v2.mpd`
 - ❌ **BBC Parliament (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_parliament/iptv_hd_abr_v1.mpd`
-- ❌ **3ABN TV Uganda (720p) [Not 24/7]** — timeout/os error: The read operation timed out  
-  `https://3abn.bozztv.com/3abn/3abn_uganda_live/index.m3u8`
+- ❌ **BBC Red Button 1 (720p) [Geo-blocked]** — HTTP 403  
+  `https://vs-cmaf-pushb-uk.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:red_button_one/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 2 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_002/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 3 (720p) [Geo-blocked]** — HTTP 403  
@@ -1645,14 +1851,14 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_005/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 6 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_006/iptv_hd_abr_v1.mpd`
-- ❌ **BBC Red Button 7 (720p) [Geo-blocked]** — HTTP 403  
-  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_007/iptv_hd_abr_v1.mpd`
-- ❌ **BBC Red Button 1 (720p) [Geo-blocked]** — HTTP 403  
-  `https://vs-cmaf-pushb-uk.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:red_button_one/iptv_hd_abr_v1.mpd`
-- ❌ **BBC Red Button 8 (720p) [Geo-blocked]** — HTTP 403  
-  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_008/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 9 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_009/iptv_hd_abr_v1.mpd`
+- ❌ **3ABN TV Uganda (720p) [Not 24/7]** — timeout/os error: The read operation timed out  
+  `https://3abn.bozztv.com/3abn/3abn_uganda_live/index.m3u8`
+- ❌ **BBC Red Button 8 (720p) [Geo-blocked]** — HTTP 403  
+  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_008/iptv_hd_abr_v1.mpd`
+- ❌ **BBC Red Button 7 (720p) [Geo-blocked]** — HTTP 403  
+  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_007/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 10 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_010/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 11 (720p) [Geo-blocked]** — HTTP 403  
@@ -1667,22 +1873,22 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_015/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 16 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_016/iptv_hd_abr_v1.mpd`
+- ❌ **BBC Red Button 18 (720p) [Geo-blocked]** — HTTP 403  
+  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_018/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 17 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_017/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 19 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_019/iptv_hd_abr_v1.mpd`
-- ❌ **BBC Red Button 18 (720p) [Geo-blocked]** — HTTP 403  
-  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_018/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 20 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_020/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 21 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_021/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 22 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_022/iptv_hd_abr_v1.mpd`
-- ❌ **BBC Red Button 23 (720p) [Geo-blocked]** — HTTP 403  
-  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_023/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Red Button 24 (720p) [Geo-blocked]** — HTTP 403  
   `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_024/iptv_hd_abr_v1.mpd`
+- ❌ **BBC Red Button 23 (720p) [Geo-blocked]** — HTTP 403  
+  `https://ve-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:uk_bbc_stream_023/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Scotland (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/iptv_hd_abr_v1.mpd`
 - ❌ **BBC Two Northern Ireland (540p) [Geo-blocked]** — HTTP 403  
@@ -1701,8 +1907,8 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://webstreaming-3.viewmedia.tv/web_031/Stream/playlist.m3u8`
 - ❌ **CBBC (720p) [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/iptv_hd_abr_v1.mpd`
-- ❌ **CAtv (1080p) [Not 24/7]** — HTTP 403  
-  `https://video2.getstreamhosting.com:19360/8216/8216.m3u8`
+- ❌ **CBC TV8 (1080p) [Not 24/7]** — HTTP 404  
+  `https://1740288887.rsc.cdn77.org/1740288887/index.m3u8`
 - ❌ **Channels 24** — connection error: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)  
   `https://live20.bozztv.com/dvrfl06/astv/astv-channel24africa/index.m3u8`
 - ❌ **100% Auto Moto TV (406p) [Not 24/7]** — connection error: [Errno 101] Network is unreachable  
@@ -1733,16 +1939,16 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun`
 - ❌ **Foursquare TV (360p) [Not 24/7]** — connection error: [Errno -2] Name or service not known  
   `https://webstreaming-3.viewmedia.tv/web_033/Stream/playlist.m3u8`
-- ❌ **Fox News Channel** — HTTP 403  
-  `https://p14.usnlive.com/stream/foxnews.m3u8`
 - ❌ **Free Stuff (576p) [Not 24/7]** — connection error: [Errno -2] Name or service not known  
   `https://31u.duckdns.org/hls/stream.m3u8`
+- ❌ **Fox News Channel** — HTTP 403  
+  `https://p14.usnlive.com/stream/foxnews.m3u8`
 - ❌ **Galaxy TV (Uganda) (720p) [Not 24/7]** — HTTP 403  
   `https://stream.castr.com/6463248048d6cd3e143655b2/live_43351ad0f3b411ed81c78fcc31887c54/index.fmp4.m3u8`
-- ❌ **DHA (720p) [Not 24/7]** — connection error: _ssl.c:994: The handshake operation timed out  
-  `https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8`
 - ❌ **GBS TV (720p) [Not 24/7]** — HTTP 404  
   `https://goliveafrica.media:9998/live/647460ac1ddd6/index.m3u8`
+- ❌ **DHA (720p) [Not 24/7]** — connection error: _ssl.c:994: The handshake operation timed out  
+  `https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8`
 - ❌ **GTN TV (1080p) [Not 24/7]** — HTTP 404  
   `https://goliveafrica.media:9998/live/644e07abdc1d3/index.m3u8`
 - ❌ **Hard Knocks (1080p) [Not 24/7]** — HTTP 403  
@@ -1753,18 +1959,16 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://goliveafrica.media:9998/live/627d06e001aaf/index.m3u8`
 - ❌ **ICTV (480p) [Not 24/7]** — HTTP 404  
   `https://goliveafrica.media:9998/live/659a7f33bed3f/index.m3u8`
-- ❌ **Islam Channel (576p) [Not 24/7]** — HTTP 403  
-  `https://live.islamchannel.tv/live11/islamtv_english/bitrate1.isml/live.m3u8`
 - ❌ **Galveston County TV (720p) [Not 24/7]** — timeout/os error: The read operation timed out  
   `https://edge-f.swagit.com/live/galvestontx/smil:hd-16x9-1-a/playlist.m3u8`
+- ❌ **Islam Channel (576p) [Not 24/7]** — HTTP 403  
+  `https://live.islamchannel.tv/live11/islamtv_english/bitrate1.isml/live.m3u8`
 - ❌ **Jamaica Online TV (1080p) [Not 24/7]** — connection error: [Errno -2] Name or service not known  
   `https://tvsw7-hls.secdn.net/tvsw7-chorigin/play/prod-bb11dd0e11ca45229a3f58aeff5213d8/playlist.m3u8`
 - ❌ **JCM TV (720p) [Not 24/7]** — HTTP 404  
   `https://goliveafrica.media:9998/live/646c92d07b16c/index.m3u8`
 - ❌ **Kass TV (720p) [Not 24/7]** — HTTP 404  
   `https://goliveafrica.media:9998/live/62f643cdca8cf/index.m3u8`
-- ❌ **King TV (720p) [Not 24/7]** — HTTP 404  
-  `https://streamer12.vdn.dstreamone.net/kingtv/kingtv/playlist.m3u8`
 - ❌ **Le Monde en 24h** — HTTP 404  
   `https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8`
 - ❌ **LN247 (1080p)** — HTTP 404  
@@ -1785,28 +1989,28 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://goliveafrica.media:9998/live/64ada04aa7678/index.m3u8`
 - ❌ **Njata TV (576p) [Not 24/7]** — HTTP 404  
   `https://goliveafrica.media:9998/live/625816e585a2b/index.m3u8`
-- ❌ **NTA International (576p) [Not 24/7]** — HTTP 404  
-  `https://api.visionip.tv/live/ASHTTP/visiontvuk-entertainment-ntai-hsslive-25f-4x3-MB/playlist.m3u8`
 - ❌ **News12+ New York (1080p) [Geo-blocked]** — HTTP 408  
   `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NYC_A1/index_new.m3u8`
+- ❌ **News12 Connecticut (1080p) [Geo-blocked]** — HTTP 408  
+  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12CH_FFLD_MILF_A1/index_new.m3u8?omap=https`
+- ❌ **NTA International (576p) [Not 24/7]** — HTTP 404  
+  `https://api.visionip.tv/live/ASHTTP/visiontvuk-entertainment-ntai-hsslive-25f-4x3-MB/playlist.m3u8`
+- ❌ **News12+ New Jersey (1080p) [Geo-blocked]** — HTTP 408  
+  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NJ_A1/index_new.m3u8`
+- ❌ **News12 Bronx (1080p) [Geo-blocked]** — HTTP 408  
+  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12XH_A1/index_new.m3u8?omap=https`
+- ❌ **News12 New Jersey (1080p) [Geo-blocked]** — HTTP 408  
+  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12JH_CENT_A1/index_new.m3u8?omap=https`
+- ❌ **News12 Brooklyn (720p) [Geo-blocked]** — HTTP 408  
+  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12KH_A1/index_new.m3u8?omap=https`
 - ❌ **News12 Long Island (1080p) [Geo-blocked]** — HTTP 408  
   `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8?omap=https`
 - ❌ **News12+ Connecticut (1080p) [Geo-blocked]** — HTTP 408  
   `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_CT_A1/index_new.m3u8`
-- ❌ **News12+ New Jersey (1080p) [Geo-blocked]** — HTTP 408  
-  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NJ_A1/index_new.m3u8`
-- ❌ **News12 Brooklyn (720p) [Geo-blocked]** — HTTP 408  
-  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12KH_A1/index_new.m3u8?omap=https`
-- ❌ **News12+ Hudson Valley (1080p) [Geo-blocked]** — HTTP 408  
-  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_WC_A1/index_new.m3u8`
-- ❌ **News12 New Jersey (1080p) [Geo-blocked]** — HTTP 408  
-  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12JH_CENT_A1/index_new.m3u8?omap=https`
-- ❌ **News12 Bronx (1080p) [Geo-blocked]** — HTTP 408  
-  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12XH_A1/index_new.m3u8?omap=https`
 - ❌ **News12 Hudson Valley (1080p) [Geo-blocked]** — HTTP 408  
   `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12HH_A1/index_new.m3u8?omap=https`
-- ❌ **News12 Connecticut (1080p) [Geo-blocked]** — HTTP 408  
-  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12CH_FFLD_MILF_A1/index_new.m3u8?omap=https`
+- ❌ **News12+ Hudson Valley (1080p) [Geo-blocked]** — HTTP 408  
+  `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_WC_A1/index_new.m3u8`
 - ❌ **News12 Westchester (1080p) [Geo-blocked]** — HTTP 408  
   `https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12WH_A1/index_new.m3u8?omap=https`
 - ❌ **PBS KHET (1080p) [Not 24/7]** — empty response body  
@@ -1821,46 +2025,46 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://customer-ujex1meek7koqd9x.cloudflarestream.com/21262545317dadfa20dab4f9bd37c7c2/manifest/video.m3u8`
 - ❌ **Plus TV Africa (720p) [Not 24/7]** — connection error: timed out  
   `https://5c0740dba62b3.streamlock.net/plustv/myStream/playlist.m3u8`
+- ❌ **Raia TV (720p) [Not 24/7]** — HTTP 404  
+  `https://goliveafrica.media:9998/live/64873b6222c93/index.m3u8`
 - ❌ **Quest TV (240p) [Not 24/7]** — HTTP 404  
   `https://media2.streambrothers.com:19360/8028/8028.m3u8`
 - ❌ **RLW TV (576p) [Not 24/7]** — connection error: [Errno -2] Name or service not known  
   `https://webstreaming-8.viewmedia.tv/web_119/Stream/playlist.m3u8`
-- ❌ **Raia TV (720p) [Not 24/7]** — HTTP 404  
-  `https://goliveafrica.media:9998/live/64873b6222c93/index.m3u8`
 - ❌ **Seraphim TV [Not 24/7]** — connection error: [Errno -2] Name or service not known  
   `https://restream.churchtv247.co.za/Apostle/Hggc@24/1.m3u8`
 - ❌ **Sport (Kyrgyzstan) (480p) [Not 24/7]** — HTTP 403  
   `https://st2.mediabay.tv/KG_KTRK-Sport/index.m3u8`
 - ❌ **Telearuba (1080p) [Not 24/7]** — HTTP 503  
   `https://backend-server-dot-telearuba-app.appspot.com/media/livestream13/playlist.m3u8`
-- ❌ **The Parliamentary Channel (720p) [Not 24/7]** — HTTP 404  
-  `https://zns-edge1.streamcomedia.cloud/abr_parliamentarychannel/abr-parliament_streams/playlist.m3u8`
 - ❌ **QTV Gambia (720p) [Not 24/7]** — connection error: timed out  
   `https://player.qtv.gm/hls/live.stream.m3u8`
+- ❌ **The Parliamentary Channel (720p) [Not 24/7]** — HTTP 404  
+  `https://zns-edge1.streamcomedia.cloud/abr_parliamentarychannel/abr-parliament_streams/playlist.m3u8`
 - ❌ **Shine Star TV (720p) [Not 24/7]** — timeout/os error: The read operation timed out  
   `https://f-tx-edge-87.christianworldmedia.com/shinetvpak2/mp4:shinetvpak2/playlist.m3u8`
 - ❌ **Trinity TV (480p) [Not 24/7]** — connection error: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)  
   `https://5d00db0e0fcd5.streamlock.net/7410/7410/playlist.m3u8`
 - ❌ **TV-WEST (720p) [Not 24/7]** — connection error: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)  
   `https://tv-west.lg.mncdn.com/tv_west/tv_west.stream/playlist.m3u8`
-- ❌ **TV3 (Samoa) (720p) [Not 24/7]** — HTTP 404  
-  `https://customer-ezarl905qqr949qs.cloudflarestream.com/856e914abd09e036ce9ce4fa649278b2/manifest/video.m3u8`
 - ❌ **TVCARiB (720p) [Not 24/7]** — HTTP 404  
   `https://cdn.mycloudstream.io/hls/live/broadcast/s6nitpvn/index.m3u8`
-- ❌ **Urejesho TV Africa (360p) [Not 24/7]** — HTTP 404  
-  `https://goliveafrica.media:9998/live/64a26e4dd21a3/index.m3u8`
+- ❌ **TV3 (Samoa) (720p) [Not 24/7]** — HTTP 404  
+  `https://customer-ezarl905qqr949qs.cloudflarestream.com/856e914abd09e036ce9ce4fa649278b2/manifest/video.m3u8`
 - ❌ **UTV (Kenya) (240p) [Not 24/7]** — HTTP 404  
   `https://goliveafrica.media:9998/live/62580d78ac508/index.m3u8`
+- ❌ **Urejesho TV Africa (360p) [Not 24/7]** — HTTP 404  
+  `https://goliveafrica.media:9998/live/64a26e4dd21a3/index.m3u8`
 - ❌ **Tele Haiti (1088p) [Not 24/7]** — connection error: timed out  
   `http://66.175.238.147:1935/live/myStream/playlist.m3u8`
 - ❌ **WIMN-TV (1080p) [Not 24/7]** — HTTP 404  
   `https://video2.getstreamhosting.com:1936/8040/8040/playlist.m3u8`
 - ❌ **WITN22 (1080p) [Not 24/7]** — HTTP 404  
   `https://witn.cablecast.tv/live-4/live/live.m3u8`
-- ❌ **Wairarapa TV (1080p) [Not 24/7]** — got HTML/error page instead of stream  
-  `https://stream1.np.co.nz/WAITVABR/WAITVABR/playlist.m3u8`
 - ❌ **BBC Alba [Geo-blocked]** — HTTP 403  
   `https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/hevc_iptv_mse_v0.mpd`
+- ❌ **Wairarapa TV (1080p) [Not 24/7]** — got HTML/error page instead of stream  
+  `https://stream1.np.co.nz/WAITVABR/WAITVABR/playlist.m3u8`
 - ❌ **Sky Sport News** — HTTP 403  
   `http://94.130.48.67:8042/stream/49/index.m3u8`
 - ❌ **TV 16 Toronto (720p) [Not 24/7]** — timeout/os error: timed out  
@@ -1878,11 +2082,11 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
 - ❌ **CNN Brasil (1080p)** — timeout/os error: The read operation timed out  
   `https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8`
 
-## English - Sports (47/73 working)
-- ❌ **CBS Sports Network USA** — connection error: [Errno -2] Name or service not known  
-  `https://fl3.moveonjoy.com/CBS_SPORTS_NETWORK/index.m3u8`
+## English - Sports (48/73 working)
 - ❌ **CBS Sports Golazo Network** — HTTP 404  
   `https://dai.google.com/linear/hls/event/GxrCGmwST0ixsrc_QgB6qw/master.m3u8`
+- ❌ **CBS Sports Network USA** — connection error: [Errno -2] Name or service not known  
+  `https://fl3.moveonjoy.com/CBS_SPORTS_NETWORK/index.m3u8`
 - ❌ **Fox Sports 2 (720p)** — HTTP 404  
   `http://23.237.104.106:8080/USA_FS2/index.m3u8`
 - ❌ **Fox Sports en Espanol (720p)** — connection error: [Errno -2] Name or service not known  
@@ -1895,24 +2099,22 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://jmp2.uk/plu-61c1dc21b9587d0007e3fc15.m3u8`
 - ❌ **CBS Sports HQ (720p)** — HTTP 429  
   `https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8`
-- ❌ **Fubo Sports Network HD (1080p)** — HTTP 404  
-  `http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test`
 - ❌ **Golf Channel (United States) (576p)** — HTTP 404  
   `https://tvsen6.aynaott.com/golfchannel/index.m3u8`
 - ❌ **Marquee Sports Network (576p)** — HTTP 404  
   `https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8`
-- ❌ **MLB (720p)** — HTTP 429  
-  `https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8`
-- ❌ **One Golf (720p)** — connection error: timed out  
-  `http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8`
 - ❌ **Pluto TV Sport (Sweden)** — HTTP 429  
   `https://jmp2.uk/plu-62cd74e38f6f0d000798cd93.m3u8`
 - ❌ **Pluto TV Sport (Sweden) DK** — HTTP 429  
   `https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8`
 - ❌ **Pluto TV Sport (Sweden) NO** — HTTP 429  
   `https://jmp2.uk/plu-6357f33cb51d2d00077927c6.m3u8`
+- ❌ **One Golf (720p)** — connection error: timed out  
+  `http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8`
 - ❌ **Sharjah Sports (1080p) [Geo-blocked]** — HTTP 403  
   `https://svs.itworkscdn.net/smc4sportslive/smc4tv.smil/playlist.m3u8`
+- ❌ **Tennis Channel +2 (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8`
 - ❌ **Trace Sport Stars SD** — HTTP 403  
   `https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_sd/index.m3u8`
 - ❌ **Videoland Sports** — HTTP 404  
@@ -1923,20 +2125,20 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `http://94.130.48.67:8042/stream/56/index.m3u8`
 - ❌ **Sky Sport Mix** — HTTP 403  
   `http://94.130.48.67:8042/stream/53/index.m3u8`
-- ❌ **Sky Sport Top Event** — HTTP 403  
-  `http://94.130.48.67:8042/stream/50/index.m3u8`
 - ❌ **Sky Sport Tennis** — HTTP 403  
   `http://94.130.48.67:8042/stream/55/index.m3u8`
+- ❌ **Sky Sport Top Event** — HTTP 403  
+  `http://94.130.48.67:8042/stream/50/index.m3u8`
 - ❌ **Fox Sports HD** — HTTP 404  
   `http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8`
 - ❌ **Sky Sports 2 (1080p)** — HTTP 404  
   `http://200.115.120.1:8000/play/ca82266/index.m3u8`
 
 ## Hindi - Devotional (19/20 working)
-- ❌ **God Stands TV Hindi** — empty response body  
+- ❌ **God Stands TV Hindi** — connection error: timed out  
   `https://online.godstands.tv:5443/WebRTCApp/streams/HindiStreaming.m3u8`
 
-## Hindi - Entertainment (310/365 working)
+## Hindi - Entertainment (311/365 working)
 - ❌ **CStar** — HTTP 403  
   `http://145.239.5.177/361/index.m3u8`
 - ❌ **DD National Ⓨ** — got HTML/error page instead of stream  
@@ -1951,26 +2153,28 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://www.youtube.com/watch?v=sYZtOFzM78M`
 - ❌ **India TV Ⓨ** — got HTML/error page instead of stream  
   `https://www.youtube.com/watch?v=e1FIApIafWE`
+- ❌ **Star Channel Finland** — timeout/os error: Remote end closed connection without response  
+  `https://live-fi.tvkaista.net/star-channel/live.m3u8?src=freetv`
 - ❌ **Video Star Tv Sicilia** — HTTP 404  
   `https://stream9.xdevel.com/video0s976556-1321/stream/playlist.m3u8`
 - ❌ **Zee One (720p)** — HTTP 504  
   `https://89ec2d15e090480bb419d940b8793b9c.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_ZeeWorld-1/playlist.m3u8`
 - ❌ **Stars TV (1080p)** — connection error: timed out  
   `http://92.114.85.87:8001/play/a00o/index.m3u8`
-- ❌ **Start TV** — connection error: [Errno -2] Name or service not known  
-  `https://fl3.moveonjoy.com/Start_Tv/index.m3u8`
-- ❌ **Starz East** — connection error: [Errno -2] Name or service not known  
-  `https://fl3.moveonjoy.com/STARZ/index.m3u8`
-- ❌ **Starz Encore Classic East** — connection error: [Errno -2] Name or service not known  
-  `https://fl5.moveonjoy.com/STARZ_ENCORE_CLASSIC/index.m3u8`
 - ❌ **Sony Canal Novelas** — HTTP 504  
   `https://a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/CanelaTV_SonyCanalNovelas/playlist.m3u8`
-- ❌ **Sony Kal (1080p)** — connection error: [Errno -2] Name or service not known  
-  `https://spt-sonykal-1-us.lg.wurl.tv/playlist.m3u8`
+- ❌ **Start TV** — connection error: [Errno -2] Name or service not known  
+  `https://fl3.moveonjoy.com/Start_Tv/index.m3u8`
+- ❌ **Starz Encore Classic East** — connection error: [Errno -2] Name or service not known  
+  `https://fl5.moveonjoy.com/STARZ_ENCORE_CLASSIC/index.m3u8`
+- ❌ **Starz East** — connection error: [Errno -2] Name or service not known  
+  `https://fl3.moveonjoy.com/STARZ/index.m3u8`
 - ❌ **Starz West** — connection error: [Errno -2] Name or service not known  
   `https://fl3.moveonjoy.com/STARZ_WEST/index.m3u8`
 - ❌ **Shemaroo Bollywood (1080p)** — HTTP 500  
   `https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8`
+- ❌ **Sony Kal (1080p)** — connection error: [Errno -2] Name or service not known  
+  `https://spt-sonykal-1-us.lg.wurl.tv/playlist.m3u8`
 - ❌ **Sony Channel** — connection error: [Errno -2] Name or service not known  
   `https://fl3.moveonjoy.com/Sony_Movie_Channel/index.m3u8`
 - ❌ **The Q India (1080p)** — HTTP 504  
@@ -1987,10 +2191,6 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://5e2b3e3114872.streamlock.net:1443/lozlive/smil:lozlive/playlist.m3u8`
 - ❌ **Trace Urban Caribbean And Indian Ocean (1080p)** — HTTP 403  
   `https://channels.trace.plus/Traceprod/URBAN_DOM_hd/index.m3u8`
-- ❌ **Pluto TV Star Trek (Germany)** — HTTP 429  
-  `https://jmp2.uk/plu-6152ee71bf99590007893a11.m3u8`
-- ❌ **Pluto TV Star Trek: Animation** — HTTP 429  
-  `https://jmp2.uk/plu-69492467ae33e24d916e56cf.m3u8`
 - ❌ **Star Trek: The Original Series (Germany)** — HTTP 429  
   `https://jmp2.uk/plu-69776b58036e883f39e5ab8a.m3u8`
 - ❌ **Bollygold (1080p)** — HTTP 429  
@@ -2003,12 +2203,12 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://techtraveleat.in/stream.m3u8?id=foodxp`
 - ❌ **LLBN TV South Asia (480p)** — HTTP 404  
   `https://brightstar-southasia-pull-secure.akamaized.net/brightstarsouthasia/stream.m3u8`
+- ❌ **Sindh TV (720p)** — HTTP 404  
+  `https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8`
 - ❌ **Soham TV (576p)** — HTTP 403  
   `https://mumt03.tangotv.in/Dsly5z3HSOHAMTV/index.m3u8`
 - ❌ **SRK TV (1080p)** — HTTP 404  
   `https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8`
-- ❌ **Sindh TV (720p)** — HTTP 404  
-  `https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8`
 - ❌ **Zee Cine Classic (1080p)** — HTTP 403  
   `https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c8-amgplt0173/playlist.m3u8`
 - ❌ **Zee Comedy Nation (1080p)** — HTTP 403  
@@ -2019,18 +2219,18 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://amg00862-amg00862c7-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c7-amgplt0173/playlist.m3u8`
 - ❌ **Zee South Flix (1080p)** — HTTP 403  
   `https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8`
+- ❌ **Star Trek** — HTTP 429  
+  `https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8`
 - ❌ **START Air (1080p)** — HTTP 404  
   `http://176.118.197.101/START_AIR/index.m3u8`
 - ❌ **Jus Hindi (1080p)** — connection error: timed out  
   `http://103.154.3.101:5001/live/960.m3u8`
-- ❌ **Start Triumf (1080p)** — HTTP 403  
-  `https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8`
 - ❌ **Jus One (1080p)** — connection error: timed out  
   `http://103.154.3.101:5001/live/961.m3u8`
+- ❌ **Start Triumf (1080p)** — HTTP 403  
+  `https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8`
 - ❌ **Republica TV (720p)** — HTTP 404  
   `https://rds3.desdeparaguay.net/republicatv/republicatv/playlist.m3u8`
-- ❌ **Star Trek LatAm** — HTTP 429  
-  `https://jmp2.uk/plu-5ec5761aabe4690007f6e047.m3u8`
 - ❌ **STAR RADIO SHOW TV (1080p)** — HTTP 403  
   `https://novacasthd.com/hls/straradioshowtv/index.m3u8`
 - ❌ **Telecentro (Dominican Republic) (1080p)** — HTTP 403  
@@ -2054,7 +2254,7 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
 - ❌ **Al Jazeera Documentary (1080p) [Geo-blocked]** — HTTP 403  
   `https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8`
 
-## Hindi - Movies (24/29 working)
+## Hindi - Movies (25/29 working)
 - ❌ **Goldmines 2 (576p)** — HTTP 403  
   `https://mumt03.tangotv.in/Dsly5z3HGOLDMINES2/index.m3u8`
 - ❌ **Goldmines Bollywood (576p)** — HTTP 403  
@@ -2063,59 +2263,61 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8`
 - ❌ **Sony Movies (Brazil) (720p)** — connection error: timed out  
   `http://45.177.114.115/SONY_MOVIES/index.m3u8`
-- ❌ **Sony Movies Latin America (720p)** — timeout/os error: timed out  
-  `http://15.204.246.24:8080/SonyMoviesHD/index.m3u8`
 
 ## Hindi - Music (11/11 working)
 - ✅ all working
 
-## Hindi - News (126/152 working)
+## Hindi - News (124/152 working)
 - ❌ **DD News Ⓨ** — got HTML/error page instead of stream  
   `https://www.youtube.com/c/ddnews/live`
 - ❌ **DD Bharati Ⓨ** — got HTML/error page instead of stream  
   `https://www.youtube.com/@ddbharati/live`
 - ❌ **Aaj Tak Ⓨ** — got HTML/error page instead of stream  
   `https://www.youtube.com/watch?v=Nq2wYlWFucg`
-- ❌ **TV9 Bharatvarsh Ⓨ** — got HTML/error page instead of stream  
-  `https://www.youtube.com/watch?v=nSpwwcHVp80`
 - ❌ **Republic Bharat Ⓨ** — got HTML/error page instead of stream  
   `https://www.youtube.com/@RepublicBharat/live`
-- ❌ **ZEE News Ⓨ** — got HTML/error page instead of stream  
-  `https://www.youtube.com/@ZEENews/live`
+- ❌ **TV9 Bharatvarsh Ⓨ** — got HTML/error page instead of stream  
+  `https://www.youtube.com/watch?v=nSpwwcHVp80`
 - ❌ **News18 India Ⓨ** — HTTP 451  
   `https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8`
-- ❌ **DD India Ⓨ** — got HTML/error page instead of stream  
-  `https://www.youtube.com/channel/UCGDQNvybfDDeGTf4GtigXaw/live`
+- ❌ **ZEE News Ⓨ** — got HTML/error page instead of stream  
+  `https://www.youtube.com/@ZEENews/live`
 - ❌ **NDTV 24x7 Ⓨ** — got HTML/error page instead of stream  
   `https://www.youtube.com/channel/UCZFMm1mMw0F81Z37aaEzTUA/live`
-- ❌ **Ekamra Bharat Odia (400p)** — HTTP 404  
+- ❌ **DD India Ⓨ** — got HTML/error page instead of stream  
+  `https://www.youtube.com/channel/UCGDQNvybfDDeGTf4GtigXaw/live`
+- ❌ **TV7 Bharat (1080p)** — HTTP 503  
+  `https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/797fcff8-10d6-4c9c-a409-8d0c4fa5c8dd/index.m3u8`
+- ❌ **Ekamra Bharat Odia (400p)** — timeout/os error: The read operation timed out  
   `https://live.ekamraott.com/bharat/bharat/index.m3u8`
 - ❌ **Aaj Tak (720p)** — HTTP 404  
   `https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-791258/master.m3u8`
 - ❌ **Bharat Samachar (576p)** — HTTP 403  
   `https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8`
-- ❌ **Ind 24 (720p)** — HTTP 404  
-  `https://livestream.jswk.online/ind24/live/index.m3u8`
-- ❌ **HNN 24x7 (576p)** — HTTP 403  
-  `https://mumt07.tangotv.in/zHjX9OFlHNN24X7/index.m3u8`
 - ❌ **KBC News (1080p)** — HTTP 404  
   `https://stream.ottlive.co.in/kbcnews/index.m3u8`
+- ❌ **HNN 24x7 (576p)** — HTTP 403  
+  `https://mumt07.tangotv.in/zHjX9OFlHNN24X7/index.m3u8`
+- ❌ **Ind 24 (720p)** — HTTP 404  
+  `https://livestream.jswk.online/ind24/live/index.m3u8`
 - ❌ **News Hour (576p)** — HTTP 404  
   `https://mumt07.tangotv.in/zHjX9OFlNEWSHOUR/index.m3u8`
-- ❌ **Non Stop Bharat (576p)** — HTTP 403  
-  `https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8`
 - ❌ **News Nation 81 (1080p)** — HTTP 404  
   `https://live.newsnation81.com/newsnation81/newsnation81/index.m3u8`
+- ❌ **Non Stop Bharat (576p)** — HTTP 403  
+  `https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8`
 - ❌ **Only Bharat (576p)** — HTTP 403  
   `https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8`
 - ❌ **Pratham News (576p)** — HTTP 403  
   `https://mumt03.tangotv.in/Dsly5z3HPRATHAMNEWS/index.m3u8`
+- ❌ **Prime News (1080p)** — HTTP 404  
+  `https://stream.ottlive.co.in/primenews/index.m3u8`
 - ❌ **Sadhna Plus News (576p)** — HTTP 403  
   `https://mumt03.tangotv.in/Dsly5z3HSADHNAPLUSNEWS/index.m3u8`
 - ❌ **Sahana News (576p)** — HTTP 403  
   `https://mumt03.tangotv.in/Dsly5z3HSAHANANEWS/index.m3u8`
-- ❌ **Prime News (1080p)** — HTTP 404  
-  `https://stream.ottlive.co.in/primenews/index.m3u8`
+- ❌ **Steelbird Music (720p) [Not 24/7]** — HTTP 404  
+  `https://cdn2.in/SteelbirdMusicTVhls/live.m3u8`
 - ❌ **Star Plus Televizija (1080p) [Not 24/7]** — connection error: [Errno -2] Name or service not known  
   `https://live.muzickatv.mk/live/StarMusic2.m3u8`
 - ❌ **Telefuturo (Dominican Republic) (480p) [Not 24/7]** — HTTP 424  
@@ -2129,7 +2331,7 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
 ## Nepali - Devotional (3/3 working)
 - ✅ all working
 
-## Nepali - Entertainment (46/65 working)
+## Nepali - Entertainment (45/65 working)
 - ❌ **NTV Kenya Ⓨ** — got HTML/error page instead of stream  
   `https://www.youtube.com/c/NTVKenyaOnline/live`
 - ❌ **CGNTV South Korea (1080p)** — connection error: [Errno -5] No address associated with hostname  
@@ -2146,6 +2348,8 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://lenz.splus.ir/PLTV/88888888/224/3221226415/index.m3u8`
 - ❌ **NTV (Bangladesh) (720p)** — HTTP 404  
   `https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8`
+- ❌ **PONTV (720p)** — timeout/os error: timed out  
+  `http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8`
 - ❌ **Kantipur TV** — HTTP 404  
   `https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8`
 - ❌ **EmanTv (1080p)** — HTTP 404  
@@ -2158,10 +2362,10 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
   `https://np.truestreamz.com/broadcaster/INDIGENOUSmob.stream/playlist.m3u8`
 - ❌ **NTV (Russia) (576p)** — HTTP 404  
   `http://176.118.197.101/NTV/index.m3u8`
-- ❌ **ANTV (Venezuela) (720p)** — HTTP 404  
-  `http://181.78.8.199:8000/play/a0fo/index.m3u8`
 - ❌ **ANTV (Indonesia) (720p)** — HTTP 401  
   `http://103.58.160.157:8278/720-ANTV/playlist.m3u8`
+- ❌ **ANTV (Venezuela) (720p)** — HTTP 404  
+  `http://181.78.8.199:8000/play/a0fo/index.m3u8`
 - ❌ **Nuestra Imagen TV (720p)** — HTTP 404  
   `https://live.tvcontrolcp.com:1936/tvnitelevision/tvnitelevision/playlist.m3u8`
 - ❌ **NTV (Cambodia)** — connection error: timed out  
@@ -2182,13 +2386,15 @@ Checked **3864** streams — **2793 working**, **1071 dead** (27.7% dead).
 ## Nepali - Music (1/1 working)
 - ✅ all working
 
-## Nepali - News (15/20 working)
+## Nepali - News (14/20 working)
 - ❌ **Silverbird News 24** — HTTP 404  
   `https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8`
 - ❌ **City TV Capital City Connection [Not 24/7]** — HTTP 403  
   `https://capitalcityconnection.cablecast.tv/live/stream-1/live.m3u8`
 - ❌ **LenTV24** — got HTML/error page instead of stream  
   `https://player.smotrim.ru/iframe/stream/live_id/3e95d201-f87d-4ac1-8897-db2c66bb9657`
+- ❌ **CBS News 24/7 (720p)** — HTTP 429  
+  `https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8`
 - ❌ **Rai News 24 (720p)** — HTTP 403  
   `https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8`
 - ❌ **Capital 21 (1080p) [Not 24/7]** — connection error: timed out  
